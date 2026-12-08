@@ -1,5 +1,5 @@
 {
-  "snapshot_at": "2026-12-08T18:32:24.467942+00:00",
+  "snapshot_at": "2026-12-08T19:35:26.784893+00:00",
   "schema_version": "v1.4",
   "tabs": {
     "24h": {
@@ -964,28 +964,6 @@
             "maturity_stage": "风险冒头期",
             "content_type": "opinion_analysis",
             "reason": "文章以加密升级（后量子密码迁移）为切入点，指出缺乏强制期限导致组织难以应对，并主张 AI 监管势在必行。主题部分对齐 AI 治理（T1），但核心是密码学迁移与网络安全工程，AI 监管仅为结尾主张，属擦边相关。A1=12，无高权重关切议题命中，A2=2（泛泛提及监管必要性）→ A=14；风险冒头期 B=20；产业可借鉴性中性 E=5；中文世界报道稀少 F=7。"
-          },
-          {
-            "id": 3233,
-            "url": "https://fpf.org/blog/the-next-decade-of-data-protection-insights-from-the-10th-edition-of-the-brussels-privacy-symposium/",
-            "title": "The Next Decade of Data Protection: Insights from the 10th edition of the Brussels Privacy Symposium",
-            "title_cn": "布鲁塞尔隐私研讨会十周年：数据保护未来十年展望",
-            "summary": "Co-author: Valentina Curatella Editors: Bianca-Ioana Marcu and Gabriela Zanfir-Fortuna This year’s Brussels Privacy Symposium, held on 13 October 2026, marked a decade of discussion and scholarship on data protection. Jointly organized by Future of Privacy Forum and the Brussels Privacy Hub of the Vrije Universiteit Brussels, the 10th edition brought together voices from academia, regulators, [&#8230;]",
-            "source_name": "Future of Privacy Forum",
-            "source_tier": "A",
-            "published_at": "2026-12-03T18:34:16+00:00",
-            "score_a": 14,
-            "score_b": 8,
-            "score_c": 12,
-            "score_d": 3,
-            "score_e": 5,
-            "score_f": 7,
-            "total_score": 49,
-            "fingerprint": "Brussels-Privacy-Symposium-10th-anniversary-data-protection-2026",
-            "anxiety_hits": [],
-            "maturity_stage": "规则成形期",
-            "content_type": "opinion_analysis",
-            "reason": "文章是对布鲁塞尔隐私研讨会十周年的回顾与观点总结，主题属于数据与隐私（T3），但属于会议综述而非具体监管动态，主题对齐度中等（A1=14，无关切议题加分 A2=0）。内容为对既有规则的讨论与展望，属规则成形期的评论（B=8）。海外学术讨论对国内借鉴意义中性（E=5），中文世界无相关报道（F=7）。"
           },
           {
             "id": 3265,
@@ -5234,13 +5212,13 @@
       "source_name": "OII",
       "feed_url": "https://www.oii.ox.ac.uk/news-events/news/feed",
       "source_tier": "C",
-      "last_attempt_at": "2026-12-08T18:32:09.592494+00:00",
+      "last_attempt_at": "2026-12-08T19:35:26.668254+00:00",
       "last_success_at": "2026-06-04T10:13:12.070378+00:00",
       "last_error": "XML parse error: not well-formed (invalid token): line 14, column 131",
       "last_article_count": 10,
-      "consecutive_fails": 372,
+      "consecutive_fails": 373,
       "recent_7d_success": 0,
-      "recent_7d_total": 13,
+      "recent_7d_total": 14,
       "latest_article_at": "2026-05-08T15:38:51+00:00",
       "stale_days": 214,
       "status": "dead"
@@ -5384,13 +5362,13 @@
       "source_name": "Platformer",
       "feed_url": "https://www.platformer.news/feed",
       "source_tier": "C",
-      "last_attempt_at": "2026-12-08T18:32:09.592494+00:00",
-      "last_success_at": "2026-12-08T18:32:09.592494+00:00",
+      "last_attempt_at": "2026-12-08T19:35:26.668254+00:00",
+      "last_success_at": "2026-12-08T19:35:26.668254+00:00",
       "last_error": null,
       "last_article_count": 2,
       "consecutive_fails": 0,
-      "recent_7d_success": 13,
-      "recent_7d_total": 13,
+      "recent_7d_success": 14,
+      "recent_7d_total": 14,
       "latest_article_at": "2026-11-04T01:34:20+00:00",
       "stale_days": 34,
       "status": "stale"
@@ -5399,13 +5377,13 @@
       "source_name": "IAPP Daily Dashboard (KtN)",
       "feed_url": "https://kill-the-newsletter.com/feeds/9v0c5wjcqvoklno87tca.xml",
       "source_tier": "A",
-      "last_attempt_at": "2026-12-08T18:32:09.592494+00:00",
-      "last_success_at": "2026-12-08T18:32:09.592494+00:00",
+      "last_attempt_at": "2026-12-08T19:35:26.668254+00:00",
+      "last_success_at": "2026-12-08T19:35:26.668254+00:00",
       "last_error": null,
       "last_article_count": 0,
       "consecutive_fails": 0,
-      "recent_7d_success": 13,
-      "recent_7d_total": 13,
+      "recent_7d_success": 14,
+      "recent_7d_total": 14,
       "latest_article_at": "2026-05-06T13:18:40.669000+00:00",
       "stale_days": 216,
       "status": "stale"
@@ -5414,13 +5392,13 @@
       "source_name": "HAI Stanford (KtN)",
       "feed_url": "https://kill-the-newsletter.com/feeds/n4hhyacgt1an1008eea6.xml",
       "source_tier": "A",
-      "last_attempt_at": "2026-12-08T18:32:09.592494+00:00",
-      "last_success_at": "2026-12-08T18:32:09.592494+00:00",
+      "last_attempt_at": "2026-12-08T19:35:26.668254+00:00",
+      "last_success_at": "2026-12-08T19:35:26.668254+00:00",
       "last_error": null,
-      "last_article_count": 4,
+      "last_article_count": 3,
       "consecutive_fails": 0,
-      "recent_7d_success": 13,
-      "recent_7d_total": 13,
+      "recent_7d_success": 14,
+      "recent_7d_total": 14,
       "latest_article_at": "2026-11-22T14:00:45.370000+00:00",
       "stale_days": 16,
       "status": "stale"
@@ -5429,13 +5407,13 @@
       "source_name": "OAIC (KtN)",
       "feed_url": "https://kill-the-newsletter.com/feeds/4n2ehrjdddcz86rcari4.xml",
       "source_tier": "S",
-      "last_attempt_at": "2026-12-08T18:32:09.592494+00:00",
-      "last_success_at": "2026-12-08T18:32:09.592494+00:00",
+      "last_attempt_at": "2026-12-08T19:35:26.668254+00:00",
+      "last_success_at": "2026-12-08T19:35:26.668254+00:00",
       "last_error": null,
       "last_article_count": 0,
       "consecutive_fails": 0,
-      "recent_7d_success": 13,
-      "recent_7d_total": 13,
+      "recent_7d_success": 14,
+      "recent_7d_total": 14,
       "latest_article_at": "2026-10-29T01:21:10.812000+00:00",
       "stale_days": 40,
       "status": "stale"
@@ -5444,28 +5422,43 @@
       "source_name": "AI Now",
       "feed_url": "https://ainowinstitute.org/feed",
       "source_tier": "C",
-      "last_attempt_at": "2026-12-08T18:32:09.592494+00:00",
-      "last_success_at": "2026-12-08T18:32:09.592494+00:00",
+      "last_attempt_at": "2026-12-08T19:35:26.668254+00:00",
+      "last_success_at": "2026-12-08T19:35:26.668254+00:00",
       "last_error": null,
       "last_article_count": 10,
       "consecutive_fails": 0,
-      "recent_7d_success": 13,
-      "recent_7d_total": 13,
+      "recent_7d_success": 14,
+      "recent_7d_total": 14,
       "latest_article_at": "2026-12-01T19:49:52+00:00",
       "stale_days": 6,
+      "status": "warn"
+    },
+    {
+      "source_name": "Future of Privacy Forum",
+      "feed_url": "https://fpf.org/feed",
+      "source_tier": "A",
+      "last_attempt_at": "2026-12-08T19:35:26.668254+00:00",
+      "last_success_at": "2026-12-08T19:35:26.668254+00:00",
+      "last_error": null,
+      "last_article_count": 10,
+      "consecutive_fails": 0,
+      "recent_7d_success": 14,
+      "recent_7d_total": 14,
+      "latest_article_at": "2026-12-03T18:34:16+00:00",
+      "stale_days": 5,
       "status": "warn"
     },
     {
       "source_name": "FTC",
       "feed_url": "https://www.ftc.gov/feeds/press-release.xml",
       "source_tier": "S",
-      "last_attempt_at": "2026-12-08T18:32:09.592494+00:00",
-      "last_success_at": "2026-12-08T18:32:09.592494+00:00",
+      "last_attempt_at": "2026-12-08T19:35:26.668254+00:00",
+      "last_success_at": "2026-12-08T19:35:26.668254+00:00",
       "last_error": null,
       "last_article_count": 10,
       "consecutive_fails": 0,
-      "recent_7d_success": 13,
-      "recent_7d_total": 13,
+      "recent_7d_success": 14,
+      "recent_7d_total": 14,
       "latest_article_at": "2026-12-02T12:00:00+00:00",
       "stale_days": 6,
       "status": "warn"
@@ -5474,13 +5467,13 @@
       "source_name": "CNIL (KtN)",
       "feed_url": "https://kill-the-newsletter.com/feeds/jh7gg5otvnfka6k2pfcp.xml",
       "source_tier": "S",
-      "last_attempt_at": "2026-12-08T18:32:09.592494+00:00",
-      "last_success_at": "2026-12-08T18:32:09.592494+00:00",
+      "last_attempt_at": "2026-12-08T19:35:26.668254+00:00",
+      "last_success_at": "2026-12-08T19:35:26.668254+00:00",
       "last_error": null,
       "last_article_count": 1,
       "consecutive_fails": 0,
-      "recent_7d_success": 13,
-      "recent_7d_total": 13,
+      "recent_7d_success": 14,
+      "recent_7d_total": 14,
       "latest_article_at": "2026-11-30T18:13:52.851000+00:00",
       "stale_days": 8,
       "status": "warn"
@@ -5489,13 +5482,13 @@
       "source_name": "Import AI (Substack)",
       "feed_url": "https://jack-clark.net/feed",
       "source_tier": "D",
-      "last_attempt_at": "2026-12-08T18:32:09.592494+00:00",
-      "last_success_at": "2026-12-08T18:32:09.592494+00:00",
+      "last_attempt_at": "2026-12-08T19:35:26.668254+00:00",
+      "last_success_at": "2026-12-08T19:35:26.668254+00:00",
       "last_error": null,
       "last_article_count": 10,
       "consecutive_fails": 0,
-      "recent_7d_success": 13,
-      "recent_7d_total": 13,
+      "recent_7d_success": 14,
+      "recent_7d_total": 14,
       "latest_article_at": "2026-12-07T14:02:45+00:00",
       "stale_days": 1,
       "status": "ok"
@@ -5504,13 +5497,13 @@
       "source_name": "Tech Policy Press",
       "feed_url": "https://www.techpolicy.press/feed",
       "source_tier": "A",
-      "last_attempt_at": "2026-12-08T18:32:09.592494+00:00",
-      "last_success_at": "2026-12-08T18:32:09.592494+00:00",
+      "last_attempt_at": "2026-12-08T19:35:26.668254+00:00",
+      "last_success_at": "2026-12-08T19:35:26.668254+00:00",
       "last_error": null,
       "last_article_count": 0,
       "consecutive_fails": 0,
-      "recent_7d_success": 13,
-      "recent_7d_total": 13,
+      "recent_7d_success": 14,
+      "recent_7d_total": 14,
       "latest_article_at": null,
       "stale_days": null,
       "status": "ok"
@@ -5519,13 +5512,13 @@
       "source_name": "The Register",
       "feed_url": "https://www.theregister.com/headlines.atom",
       "source_tier": "C",
-      "last_attempt_at": "2026-12-08T18:32:09.592494+00:00",
-      "last_success_at": "2026-12-08T18:32:09.592494+00:00",
+      "last_attempt_at": "2026-12-08T19:35:26.668254+00:00",
+      "last_success_at": "2026-12-08T19:35:26.668254+00:00",
       "last_error": null,
       "last_article_count": 5,
       "consecutive_fails": 0,
-      "recent_7d_success": 13,
-      "recent_7d_total": 13,
+      "recent_7d_success": 14,
+      "recent_7d_total": 14,
       "latest_article_at": "2026-12-08T14:00:00+00:00",
       "stale_days": 0,
       "status": "ok"
@@ -5534,13 +5527,13 @@
       "source_name": "EPIC",
       "feed_url": "https://epic.org/feed",
       "source_tier": "C",
-      "last_attempt_at": "2026-12-08T18:32:09.592494+00:00",
-      "last_success_at": "2026-12-08T18:32:09.592494+00:00",
+      "last_attempt_at": "2026-12-08T19:35:26.668254+00:00",
+      "last_success_at": "2026-12-08T19:35:26.668254+00:00",
       "last_error": null,
       "last_article_count": 10,
       "consecutive_fails": 0,
-      "recent_7d_success": 13,
-      "recent_7d_total": 13,
+      "recent_7d_success": 14,
+      "recent_7d_total": 14,
       "latest_article_at": "2026-12-03T19:39:40+00:00",
       "stale_days": 4,
       "status": "ok"
@@ -5549,43 +5542,28 @@
       "source_name": "DLA Piper",
       "feed_url": "https://privacymatters.dlapiper.com/feed",
       "source_tier": "A",
-      "last_attempt_at": "2026-12-08T18:32:09.592494+00:00",
-      "last_success_at": "2026-12-08T18:32:09.592494+00:00",
+      "last_attempt_at": "2026-12-08T19:35:26.668254+00:00",
+      "last_success_at": "2026-12-08T19:35:26.668254+00:00",
       "last_error": null,
       "last_article_count": 10,
       "consecutive_fails": 0,
-      "recent_7d_success": 13,
-      "recent_7d_total": 13,
+      "recent_7d_success": 14,
+      "recent_7d_total": 14,
       "latest_article_at": "2026-12-07T15:29:24+00:00",
       "stale_days": 1,
-      "status": "ok"
-    },
-    {
-      "source_name": "Future of Privacy Forum",
-      "feed_url": "https://fpf.org/feed",
-      "source_tier": "A",
-      "last_attempt_at": "2026-12-08T18:32:09.592494+00:00",
-      "last_success_at": "2026-12-08T18:32:09.592494+00:00",
-      "last_error": null,
-      "last_article_count": 10,
-      "consecutive_fails": 0,
-      "recent_7d_success": 13,
-      "recent_7d_total": 13,
-      "latest_article_at": "2026-12-03T18:34:16+00:00",
-      "stale_days": 4,
       "status": "ok"
     },
     {
       "source_name": "NIST",
       "feed_url": "https://www.nist.gov/news-events/news/rss.xml",
       "source_tier": "S",
-      "last_attempt_at": "2026-12-08T18:32:09.592494+00:00",
-      "last_success_at": "2026-12-08T18:32:09.592494+00:00",
+      "last_attempt_at": "2026-12-08T19:35:26.668254+00:00",
+      "last_success_at": "2026-12-08T19:35:26.668254+00:00",
       "last_error": null,
       "last_article_count": 40,
       "consecutive_fails": 0,
-      "recent_7d_success": 13,
-      "recent_7d_total": 13,
+      "recent_7d_success": 14,
+      "recent_7d_total": 14,
       "latest_article_at": "2026-12-08T12:00:00+00:00",
       "stale_days": 0,
       "status": "ok"
@@ -5594,13 +5572,13 @@
       "source_name": "Inside Privacy (Covington)",
       "feed_url": "https://www.insideprivacy.com/feed",
       "source_tier": "A",
-      "last_attempt_at": "2026-12-08T18:32:09.592494+00:00",
-      "last_success_at": "2026-12-08T18:32:09.592494+00:00",
+      "last_attempt_at": "2026-12-08T19:35:26.668254+00:00",
+      "last_success_at": "2026-12-08T19:35:26.668254+00:00",
       "last_error": null,
       "last_article_count": 10,
       "consecutive_fails": 0,
-      "recent_7d_success": 13,
-      "recent_7d_total": 13,
+      "recent_7d_success": 14,
+      "recent_7d_total": 14,
       "latest_article_at": "2026-12-08T18:26:16+00:00",
       "stale_days": 0,
       "status": "ok"
@@ -5609,13 +5587,13 @@
       "source_name": "TechCrunch",
       "feed_url": "https://techcrunch.com/feed/",
       "source_tier": "C",
-      "last_attempt_at": "2026-12-08T18:32:09.592494+00:00",
-      "last_success_at": "2026-12-08T18:32:09.592494+00:00",
+      "last_attempt_at": "2026-12-08T19:35:26.668254+00:00",
+      "last_success_at": "2026-12-08T19:35:26.668254+00:00",
       "last_error": null,
       "last_article_count": 6,
       "consecutive_fails": 0,
-      "recent_7d_success": 13,
-      "recent_7d_total": 13,
+      "recent_7d_success": 14,
+      "recent_7d_total": 14,
       "latest_article_at": "2026-12-08T17:00:38+00:00",
       "stale_days": 0,
       "status": "ok"
@@ -5624,13 +5602,13 @@
       "source_name": "Politico EU Tech",
       "feed_url": "https://www.politico.eu/section/technology/feed",
       "source_tier": "B",
-      "last_attempt_at": "2026-12-08T18:32:09.592494+00:00",
-      "last_success_at": "2026-12-08T18:32:09.592494+00:00",
+      "last_attempt_at": "2026-12-08T19:35:26.668254+00:00",
+      "last_success_at": "2026-12-08T19:35:26.668254+00:00",
       "last_error": null,
       "last_article_count": 31,
       "consecutive_fails": 0,
-      "recent_7d_success": 13,
-      "recent_7d_total": 13,
+      "recent_7d_success": 14,
+      "recent_7d_total": 14,
       "latest_article_at": "2026-12-08T17:37:50+00:00",
       "stale_days": 0,
       "status": "ok"
@@ -5639,13 +5617,13 @@
       "source_name": "CMA UK",
       "feed_url": "https://www.gov.uk/government/organisations/competition-and-markets-authority.atom",
       "source_tier": "S",
-      "last_attempt_at": "2026-12-08T18:32:09.592494+00:00",
-      "last_success_at": "2026-12-08T18:32:09.592494+00:00",
+      "last_attempt_at": "2026-12-08T19:35:26.668254+00:00",
+      "last_success_at": "2026-12-08T19:35:26.668254+00:00",
       "last_error": null,
       "last_article_count": 20,
       "consecutive_fails": 0,
-      "recent_7d_success": 13,
-      "recent_7d_total": 13,
+      "recent_7d_success": 14,
+      "recent_7d_total": 14,
       "latest_article_at": "2026-12-04T12:02:42+00:00",
       "stale_days": 4,
       "status": "ok"
@@ -5654,13 +5632,13 @@
       "source_name": "Ada Lovelace",
       "feed_url": "https://www.adalovelaceinstitute.org/feed",
       "source_tier": "C",
-      "last_attempt_at": "2026-12-08T18:32:09.592494+00:00",
-      "last_success_at": "2026-12-08T18:32:09.592494+00:00",
+      "last_attempt_at": "2026-12-08T19:35:26.668254+00:00",
+      "last_success_at": "2026-12-08T19:35:26.668254+00:00",
       "last_error": null,
       "last_article_count": 0,
       "consecutive_fails": 0,
-      "recent_7d_success": 13,
-      "recent_7d_total": 13,
+      "recent_7d_success": 14,
+      "recent_7d_total": 14,
       "latest_article_at": null,
       "stale_days": null,
       "status": "ok"
@@ -5669,13 +5647,13 @@
       "source_name": "DataGuidance (KtN)",
       "feed_url": "https://kill-the-newsletter.com/feeds/0t72e882tjox9e1mztov.xml",
       "source_tier": "A",
-      "last_attempt_at": "2026-12-08T18:32:09.592494+00:00",
-      "last_success_at": "2026-12-08T18:32:09.592494+00:00",
+      "last_attempt_at": "2026-12-08T19:35:26.668254+00:00",
+      "last_success_at": "2026-12-08T19:35:26.668254+00:00",
       "last_error": null,
       "last_article_count": 17,
       "consecutive_fails": 0,
-      "recent_7d_success": 13,
-      "recent_7d_total": 13,
+      "recent_7d_success": 14,
+      "recent_7d_total": 14,
       "latest_article_at": "2026-12-08T16:20:23.679000+00:00",
       "stale_days": 0,
       "status": "ok"
@@ -5684,13 +5662,13 @@
       "source_name": "WilmerHale Privacy (KtN)",
       "feed_url": "https://kill-the-newsletter.com/feeds/muwfbzqx60g7b14mspkf.xml",
       "source_tier": "A",
-      "last_attempt_at": "2026-12-08T18:32:09.592494+00:00",
-      "last_success_at": "2026-12-08T18:32:09.592494+00:00",
+      "last_attempt_at": "2026-12-08T19:35:26.668254+00:00",
+      "last_success_at": "2026-12-08T19:35:26.668254+00:00",
       "last_error": null,
       "last_article_count": 0,
       "consecutive_fails": 0,
-      "recent_7d_success": 13,
-      "recent_7d_total": 13,
+      "recent_7d_success": 14,
+      "recent_7d_total": 14,
       "latest_article_at": null,
       "stale_days": null,
       "status": "ok"
@@ -5699,13 +5677,13 @@
       "source_name": "Lawfare (KtN)",
       "feed_url": "https://kill-the-newsletter.com/feeds/eqkwbtfnwj1lqbi08d5p.xml",
       "source_tier": "A",
-      "last_attempt_at": "2026-12-08T18:32:09.592494+00:00",
-      "last_success_at": "2026-12-08T18:32:09.592494+00:00",
+      "last_attempt_at": "2026-12-08T19:35:26.668254+00:00",
+      "last_success_at": "2026-12-08T19:35:26.668254+00:00",
       "last_error": null,
       "last_article_count": 0,
       "consecutive_fails": 0,
-      "recent_7d_success": 13,
-      "recent_7d_total": 13,
+      "recent_7d_success": 14,
+      "recent_7d_total": 14,
       "latest_article_at": null,
       "stale_days": null,
       "status": "ok"
@@ -5714,13 +5692,13 @@
       "source_name": "Inside Privacy (KtN)",
       "feed_url": "https://kill-the-newsletter.com/feeds/eyvqcb5thrgv7pt4umj2.xml",
       "source_tier": "A",
-      "last_attempt_at": "2026-12-08T18:32:09.592494+00:00",
-      "last_success_at": "2026-12-08T18:32:09.592494+00:00",
+      "last_attempt_at": "2026-12-08T19:35:26.668254+00:00",
+      "last_success_at": "2026-12-08T19:35:26.668254+00:00",
       "last_error": null,
       "last_article_count": 0,
       "consecutive_fails": 0,
-      "recent_7d_success": 13,
-      "recent_7d_total": 13,
+      "recent_7d_success": 14,
+      "recent_7d_total": 14,
       "latest_article_at": null,
       "stale_days": null,
       "status": "ok"
@@ -5729,13 +5707,13 @@
       "source_name": "MLex AI (KtN)",
       "feed_url": "https://kill-the-newsletter.com/feeds/0ir80wigiatnud8bexc0.xml",
       "source_tier": "B",
-      "last_attempt_at": "2026-12-08T18:32:09.592494+00:00",
-      "last_success_at": "2026-12-08T18:32:09.592494+00:00",
+      "last_attempt_at": "2026-12-08T19:35:26.668254+00:00",
+      "last_success_at": "2026-12-08T19:35:26.668254+00:00",
       "last_error": null,
       "last_article_count": 0,
       "consecutive_fails": 0,
-      "recent_7d_success": 13,
-      "recent_7d_total": 13,
+      "recent_7d_success": 14,
+      "recent_7d_total": 14,
       "latest_article_at": null,
       "stale_days": null,
       "status": "ok"
@@ -5744,13 +5722,13 @@
       "source_name": "EDPS (KtN)",
       "feed_url": "https://kill-the-newsletter.com/feeds/57vrbnl13yfzqwv3teb0.xml",
       "source_tier": "S",
-      "last_attempt_at": "2026-12-08T18:32:09.592494+00:00",
-      "last_success_at": "2026-12-08T18:32:09.592494+00:00",
+      "last_attempt_at": "2026-12-08T19:35:26.668254+00:00",
+      "last_success_at": "2026-12-08T19:35:26.668254+00:00",
       "last_error": null,
       "last_article_count": 0,
       "consecutive_fails": 0,
-      "recent_7d_success": 13,
-      "recent_7d_total": 13,
+      "recent_7d_success": 14,
+      "recent_7d_total": 14,
       "latest_article_at": null,
       "stale_days": null,
       "status": "ok"
@@ -5759,13 +5737,13 @@
       "source_name": "TechPolicy Press (KtN)",
       "feed_url": "https://kill-the-newsletter.com/feeds/3yjfc4v17nj9t1yrkhnx.xml",
       "source_tier": "A",
-      "last_attempt_at": "2026-12-08T18:32:09.592494+00:00",
-      "last_success_at": "2026-12-08T18:32:09.592494+00:00",
+      "last_attempt_at": "2026-12-08T19:35:26.668254+00:00",
+      "last_success_at": "2026-12-08T19:35:26.668254+00:00",
       "last_error": null,
       "last_article_count": 4,
       "consecutive_fails": 0,
-      "recent_7d_success": 13,
-      "recent_7d_total": 13,
+      "recent_7d_success": 14,
+      "recent_7d_total": 14,
       "latest_article_at": "2026-12-06T15:18:53.670000+00:00",
       "stale_days": 2,
       "status": "ok"
@@ -5774,13 +5752,13 @@
       "source_name": "NIST AISI (KtN)",
       "feed_url": "https://kill-the-newsletter.com/feeds/h7ma698632mz98ydqg93.xml",
       "source_tier": "S",
-      "last_attempt_at": "2026-12-08T18:32:09.592494+00:00",
-      "last_success_at": "2026-12-08T18:32:09.592494+00:00",
+      "last_attempt_at": "2026-12-08T19:35:26.668254+00:00",
+      "last_success_at": "2026-12-08T19:35:26.668254+00:00",
       "last_error": null,
       "last_article_count": 0,
       "consecutive_fails": 0,
-      "recent_7d_success": 13,
-      "recent_7d_total": 13,
+      "recent_7d_success": 14,
+      "recent_7d_total": 14,
       "latest_article_at": null,
       "stale_days": null,
       "status": "ok"
@@ -5789,13 +5767,13 @@
       "source_name": "Brookings TechTank (KtN)",
       "feed_url": "https://kill-the-newsletter.com/feeds/btrel8v1yu4h5i4xcsze.xml",
       "source_tier": "B",
-      "last_attempt_at": "2026-12-08T18:32:09.592494+00:00",
-      "last_success_at": "2026-12-08T18:32:09.592494+00:00",
+      "last_attempt_at": "2026-12-08T19:35:26.668254+00:00",
+      "last_success_at": "2026-12-08T19:35:26.668254+00:00",
       "last_error": null,
       "last_article_count": 11,
       "consecutive_fails": 0,
-      "recent_7d_success": 13,
-      "recent_7d_total": 13,
+      "recent_7d_success": 14,
+      "recent_7d_total": 14,
       "latest_article_at": "2026-12-08T12:03:33.792000+00:00",
       "stale_days": 0,
       "status": "ok"
@@ -5805,8 +5783,8 @@
     "24h": [
       {
         "emoji": "🤖",
-        "name": "Agent 智能体规则与标准",
-        "blurb": "监管征询与行业标准并行推进",
+        "name": "Agent 智能体规则动态",
+        "blurb": "监管与标准组织聚焦 Agent 新形态",
         "article_ids": [
           3274,
           3281
@@ -5815,7 +5793,7 @@
       {
         "emoji": "⚖️",
         "name": "欧盟数字市场法云监管",
-        "blurb": "AWS 与 Azure 被列为守门人",
+        "blurb": "AWS 与 Azure 被纳入 DMA 守门人",
         "article_ids": [
           3277,
           3279
@@ -5823,20 +5801,20 @@
       },
       {
         "emoji": "🔐",
-        "name": "隐私框架与数据安全",
-        "blurb": "NIST 框架更新与身份安全",
+        "name": "隐私框架与数据保护",
+        "blurb": "NIST 隐私框架更新及脑数据边界",
         "article_ids": [
           3267,
-          3275
+          3276
         ]
       },
       {
-        "emoji": "📢",
-        "name": "AI 版权与员工数据争议",
-        "blurb": "版权诉讼与脑数据监控边界",
+        "emoji": "🛰️",
+        "name": "数字身份与版权争议",
+        "blurb": "欧洲数字身份受挫与 AI 版权诉讼",
         "article_ids": [
-          3271,
-          3276
+          3275,
+          3271
         ]
       }
     ],
@@ -5864,7 +5842,7 @@
       {
         "emoji": "🔐",
         "name": "生物识别与隐私框架",
-        "blurb": "门禁、监控与隐私框架更新",
+        "blurb": "生物识别指南与隐私框架更新",
         "article_ids": [
           3264,
           3267,
@@ -5874,7 +5852,7 @@
       {
         "emoji": "📢",
         "name": "AI 版权与平台责任诉讼",
-        "blurb": "版权训练与内容责任争议",
+        "blurb": "版权训练与平台责任司法动态",
         "article_ids": [
           3271,
           3262
@@ -5883,7 +5861,7 @@
       {
         "emoji": "🛰️",
         "name": "欧盟数字身份与员工监控",
-        "blurb": "加密风险与脑数据监控边界",
+        "blurb": "数字身份安全与职场数据边界",
         "article_ids": [
           3275,
           3276
@@ -5892,7 +5870,7 @@
       {
         "emoji": "🔀",
         "name": "其他治理动态",
-        "blurb": "Meta 助手欧盟上线",
+        "blurb": "未归入上述主题的治理动态",
         "article_ids": [
           3263
         ]
@@ -5902,7 +5880,7 @@
       {
         "emoji": "🤖",
         "name": "Agent 智能体规则与标准",
-        "blurb": "监管与标准组织聚焦 Agent 新形态",
+        "blurb": "监管与产业围绕 AI Agent 的规则动态",
         "article_ids": [
           3274,
           3266,
@@ -5913,7 +5891,7 @@
       {
         "emoji": "⚖️",
         "name": "欧盟数字市场法执法",
-        "blurb": "云服务守门人与数字税监管动向",
+        "blurb": "云服务守门人与数字税监管推进",
         "article_ids": [
           3277,
           3279,
@@ -5923,26 +5901,25 @@
       {
         "emoji": "🔐",
         "name": "生物识别与隐私框架",
-        "blurb": "生物识别指南与隐私框架更新",
+        "blurb": "生物识别数据处理及隐私框架更新",
         "article_ids": [
           3264,
           3267,
-          3261,
-          3252
+          3261
         ]
       },
       {
         "emoji": "👶",
         "name": "未成年人年龄适配设计",
-        "blurb": "年龄适配设计示范法发布",
+        "blurb": "面向未成年人的年龄适配设计立法",
         "article_ids": [
           3249
         ]
       },
       {
         "emoji": "📢",
-        "name": "AI 版权与平台责任诉讼",
-        "blurb": "版权训练与平台责任司法争议",
+        "name": "AI 内容与平台责任诉讼",
+        "blurb": "AI 训练版权及平台责任司法争议",
         "article_ids": [
           3271,
           3262,
@@ -5952,13 +5929,13 @@
       {
         "emoji": "🔀",
         "name": "其他治理动态",
-        "blurb": "脑数据、加密、AI 原则等杂项",
+        "blurb": "加密、脑数据与 AI 原则等杂项",
         "article_ids": [
           3276,
           3244,
           3275,
-          3241,
-          3233
+          3252,
+          3241
         ]
       }
     ],
@@ -5966,7 +5943,7 @@
       {
         "emoji": "🤖",
         "name": "AI Agent 监管与安全",
-        "blurb": "各国针对智能体新形态的规则与风险",
+        "blurb": "各国监管者聚焦 Agent 型 AI 的规则与风险",
         "article_ids": [
           3139,
           3274,
@@ -5974,30 +5951,29 @@
           3266,
           3185,
           3281,
-          3214,
-          3189,
           3242,
-          3208
+          3208,
+          3156,
+          3159
         ]
       },
       {
         "emoji": "⚖️",
         "name": "平台反垄断与数字市场法",
-        "blurb": "欧盟 DMA 扩围与科技巨头监管",
+        "blurb": "欧盟 DMA 对云服务与科技巨头的执法动态",
         "article_ids": [
           3277,
           3279,
           3245,
           3202,
           3198,
-          3263,
-          3156
+          3263
         ]
       },
       {
         "emoji": "👶",
         "name": "未成年人网络与年龄保护",
-        "blurb": "年龄核验、青少年 AI 与内容保护",
+        "blurb": "年龄适配设计与未成年人数据保护立法",
         "article_ids": [
           3249,
           3250,
@@ -6010,46 +5986,47 @@
       {
         "emoji": "🔐",
         "name": "数据隐私与生物识别合规",
-        "blurb": "隐私框架、生物识别与数据执法",
+        "blurb": "隐私框架、生物识别与数据泄露执法",
         "article_ids": [
           3167,
-          3188,
           3203,
           3264,
           3267,
           3261,
           3140,
-          3233
+          3146,
+          3161
         ]
       },
       {
         "emoji": "🛰️",
-        "name": "AI 安全与后量子加密",
-        "blurb": "前沿 AI 风险、加密迁移与全球协定",
+        "name": "AI 安全与前沿模型治理",
+        "blurb": "前沿 AI 风险、全球安全协定与标准",
         "article_ids": [
           3212,
+          3214,
+          3189,
           3244,
-          3275,
-          3230,
-          3241,
           3197,
-          3149,
-          3146
+          3225,
+          3188,
+          3149
         ]
       },
       {
         "emoji": "🔀",
         "name": "其他治理动态",
-        "blurb": "版权诉讼、司法与零散治理事件",
+        "blurb": "加密迁移、版权诉讼等兜底主题",
         "article_ids": [
-          3276,
+          3275,
           3252,
+          3230,
+          3241,
           3209,
+          3233,
           3271,
           3262,
-          3161,
-          3265,
-          3225
+          3265
         ]
       },
       {
@@ -6057,7 +6034,7 @@
         "name": "其他治理动态",
         "blurb": "未归入主类的候选选题",
         "article_ids": [
-          3159
+          3276
         ]
       }
     ]
