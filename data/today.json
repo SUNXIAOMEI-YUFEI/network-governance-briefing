@@ -1,10 +1,34 @@
 {
-  "snapshot_at": "2026-12-16T17:16:35.950132+00:00",
+  "snapshot_at": "2026-12-16T18:03:15.921305+00:00",
   "schema_version": "v1.4",
   "tabs": {
     "24h": {
       "facts": {
         "top3": [
+          {
+            "id": 3374,
+            "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law",
+            "title": "FTC Will Require Google to Pay Record $1 Billion to Settle Charges it Violated Children’s Privacy Law by Turning its Gemini Service on by Default for Children",
+            "title_cn": "FTC 要求谷歌支付 10 亿美元和解未成年人隐私指控",
+            "summary": "Order blocks Google from requiring children to interact with a Gemini-powered chatbot to access Google Search Google will pay a record $1 billion to settle Federal Trade Commission charges that the company turned its super intelligence-powered Gemini chatbot and search services on by default without clearly notifying or obtaining the parents’ consent—despite promises that parents could control their children’s access. View Press Release",
+            "source_name": "FTC",
+            "source_tier": "S",
+            "published_at": "2026-12-16T12:00:00+00:00",
+            "score_a": 30,
+            "score_b": 3,
+            "score_c": 15,
+            "score_d": 3,
+            "score_e": 8,
+            "score_f": 7,
+            "total_score": 66,
+            "fingerprint": "FTC-Google-Gemini-Children-Privacy-1B-Settlement-2026-12",
+            "anxiety_hits": [
+              "未成年人极端事件"
+            ],
+            "maturity_stage": "落地执行期",
+            "content_type": "fact_enforcement",
+            "reason": "FTC 对 Google 处以 10 亿美元和解，指控其未经家长同意默认向未成年人开启 Gemini 聊天机器人与搜索服务，并禁止强制儿童与 AI 聊天机器人交互以使用搜索。主题深度对齐未成年人网络保护（T5）与 AI 治理（T1），命中未成年人相关关切议题。A1=25，A2=5 → A=30；属已执法和解，B=3；美国监管执法做法具借鉴意义，E=8；中文世界尚无报道，F=7。"
+          },
           {
             "id": 3373,
             "url": "https://kill-the-newsletter.com/feeds/0t72e882tjox9e1mztov/entries/hk6eb0pyxfuqdzqr2i3funxcnwz8c9zdw28ownj6.html",
@@ -50,6 +74,32 @@
             "maturity_stage": "落地执行期",
             "content_type": "fact_official_doc",
             "reason": "FPF 发布拉美六国数据保护执法决定与趋势报告，主题属数据与隐私（T3），但为区域性执法综述，未命中具体关切议题，A1=20、A2=0；内容聚焦已发生的执法决定，属落地执行期 B=3；对国内借鉴意义中性 E=5；中文世界报道稀少 F=7。"
+          }
+        ],
+        "pool": [
+          {
+            "id": 3375,
+            "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+            "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
+            "title_cn": "Google 与 FTC 达成 10 亿美元和解，允许学校关闭 Search 中 AI 功能",
+            "summary": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search.",
+            "source_name": "TechCrunch",
+            "source_tier": "C",
+            "published_at": "2026-12-16T17:39:53+00:00",
+            "score_a": 22,
+            "score_b": 3,
+            "score_c": 5,
+            "score_d": 3,
+            "score_e": 8,
+            "score_f": 7,
+            "total_score": 48,
+            "fingerprint": "FTC-Google-1B-settlement-schools-AI-Search-2026-12",
+            "anxiety_hits": [
+              "未成年人极端事件"
+            ],
+            "maturity_stage": "落地执行期",
+            "content_type": "fact_enforcement",
+            "reason": "文章主体是 FTC 与 Google 达成的 10 亿美元和解及 Google 同意允许学校关闭 Search 中 AI 功能，属执法/司法事实，主题对齐 AI 治理（T1）与未成年人网络保护（T5）交叉，A1=20；涉及校园场景未成年人保护，A2=2 → A=22。和解已达成并进入执行，B=3。该做法对国内校园 AI 使用管理有参考价值，E=8。中文世界报道有限，F=7。"
           },
           {
             "id": 3369,
@@ -75,8 +125,7 @@
             "content_type": "fact_enforcement",
             "reason": "Meta 在 180 亿美元和解后推出青少年安全功能（15 分钟休息提醒、每日两小时上限），深度对齐未成年人网络保护（T5），并命中未成年人相关关切议题。A1=20，A2=3，A=23；属和解后的落地执行阶段，B=3；平台自律措施对国内有参考价值，E=7；中文世界报道有限，F=7。"
           }
-        ],
-        "pool": []
+        ]
       },
       "opinions": {
         "top3": [
@@ -161,6 +210,32 @@
             "reason": "法国拟限制15岁以下未成年人使用社交媒体，欧委会确认无需推迟，属未成年人网络保护（T5）核心议题，并涉及欧盟层面儿童在线保护规则协调。法案仍在立法进程中，B=15；该做法对国内有借鉴价值，E=8；中文世界报道有限，F=7。"
           },
           {
+            "id": 3374,
+            "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law",
+            "title": "FTC Will Require Google to Pay Record $1 Billion to Settle Charges it Violated Children’s Privacy Law by Turning its Gemini Service on by Default for Children",
+            "title_cn": "FTC 要求谷歌支付 10 亿美元和解未成年人隐私指控",
+            "summary": "Order blocks Google from requiring children to interact with a Gemini-powered chatbot to access Google Search Google will pay a record $1 billion to settle Federal Trade Commission charges that the company turned its super intelligence-powered Gemini chatbot and search services on by default without clearly notifying or obtaining the parents’ consent—despite promises that parents could control their children’s access. View Press Release",
+            "source_name": "FTC",
+            "source_tier": "S",
+            "published_at": "2026-12-16T12:00:00+00:00",
+            "score_a": 30,
+            "score_b": 3,
+            "score_c": 15,
+            "score_d": 3,
+            "score_e": 8,
+            "score_f": 7,
+            "total_score": 66,
+            "fingerprint": "FTC-Google-Gemini-Children-Privacy-1B-Settlement-2026-12",
+            "anxiety_hits": [
+              "未成年人极端事件"
+            ],
+            "maturity_stage": "落地执行期",
+            "content_type": "fact_enforcement",
+            "reason": "FTC 对 Google 处以 10 亿美元和解，指控其未经家长同意默认向未成年人开启 Gemini 聊天机器人与搜索服务，并禁止强制儿童与 AI 聊天机器人交互以使用搜索。主题深度对齐未成年人网络保护（T5）与 AI 治理（T1），命中未成年人相关关切议题。A1=25，A2=5 → A=30；属已执法和解，B=3；美国监管执法做法具借鉴意义，E=8；中文世界尚无报道，F=7。"
+          }
+        ],
+        "pool": [
+          {
             "id": 3366,
             "url": "https://kill-the-newsletter.com/feeds/0t72e882tjox9e1mztov/entries/9k18bs4pmndyyn9q0emhj4hpk0ui0suozm5ie583.html",
             "title": "New from DataGuidance collections | Updates on your personalised collections! 96 Updates on your personalised collections from DataGuidance ​﻿ Updates on your personalised collections! DG Collections | December 15, 2…",
@@ -181,9 +256,7 @@
             "maturity_stage": "讨论立法期",
             "content_type": "fact_legislative",
             "reason": "KtN 邮件摘要主议题为美国参议员拟提出《前沿模型可见性法案》，要求前沿模型开发者报告国家安全风险，属 AI 治理（T1）核心议题，A1=22；未命中高权重关切议题，A2=0。法案处于拟提出阶段，B=15。产业可借鉴性中性，E=5；中文世界尚无报道，F=7。摘要另含伊利诺伊州 SB 2909 教师评价 AI 限制条款，但主议题取权重更高者。"
-          }
-        ],
-        "pool": [
+          },
           {
             "id": 3351,
             "url": "https://www.politico.eu/article/eu-seeks-limits-ai-running-workplace/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
@@ -419,6 +492,30 @@
             "maturity_stage": "落地执行期",
             "content_type": "fact_official_doc",
             "reason": "FPF 发布拉美六国数据保护执法决定与趋势报告，主题属数据与隐私（T3），但为区域性执法综述，未命中具体关切议题，A1=20、A2=0；内容聚焦已发生的执法决定，属落地执行期 B=3；对国内借鉴意义中性 E=5；中文世界报道稀少 F=7。"
+          },
+          {
+            "id": 3375,
+            "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+            "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
+            "title_cn": "Google 与 FTC 达成 10 亿美元和解，允许学校关闭 Search 中 AI 功能",
+            "summary": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search.",
+            "source_name": "TechCrunch",
+            "source_tier": "C",
+            "published_at": "2026-12-16T17:39:53+00:00",
+            "score_a": 22,
+            "score_b": 3,
+            "score_c": 5,
+            "score_d": 3,
+            "score_e": 8,
+            "score_f": 7,
+            "total_score": 48,
+            "fingerprint": "FTC-Google-1B-settlement-schools-AI-Search-2026-12",
+            "anxiety_hits": [
+              "未成年人极端事件"
+            ],
+            "maturity_stage": "落地执行期",
+            "content_type": "fact_enforcement",
+            "reason": "文章主体是 FTC 与 Google 达成的 10 亿美元和解及 Google 同意允许学校关闭 Search 中 AI 功能，属执法/司法事实，主题对齐 AI 治理（T1）与未成年人网络保护（T5）交叉，A1=20；涉及校园场景未成年人保护，A2=2 → A=22。和解已达成并进入执行，B=3。该做法对国内校园 AI 使用管理有参考价值，E=8。中文世界报道有限，F=7。"
           },
           {
             "id": 3369,
@@ -783,6 +880,32 @@
             "reason": "法国拟限制15岁以下未成年人使用社交媒体，欧委会确认无需推迟，属未成年人网络保护（T5）核心议题，并涉及欧盟层面儿童在线保护规则协调。法案仍在立法进程中，B=15；该做法对国内有借鉴价值，E=8；中文世界报道有限，F=7。"
           },
           {
+            "id": 3374,
+            "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law",
+            "title": "FTC Will Require Google to Pay Record $1 Billion to Settle Charges it Violated Children’s Privacy Law by Turning its Gemini Service on by Default for Children",
+            "title_cn": "FTC 要求谷歌支付 10 亿美元和解未成年人隐私指控",
+            "summary": "Order blocks Google from requiring children to interact with a Gemini-powered chatbot to access Google Search Google will pay a record $1 billion to settle Federal Trade Commission charges that the company turned its super intelligence-powered Gemini chatbot and search services on by default without clearly notifying or obtaining the parents’ consent—despite promises that parents could control their children’s access. View Press Release",
+            "source_name": "FTC",
+            "source_tier": "S",
+            "published_at": "2026-12-16T12:00:00+00:00",
+            "score_a": 30,
+            "score_b": 3,
+            "score_c": 15,
+            "score_d": 3,
+            "score_e": 8,
+            "score_f": 7,
+            "total_score": 66,
+            "fingerprint": "FTC-Google-Gemini-Children-Privacy-1B-Settlement-2026-12",
+            "anxiety_hits": [
+              "未成年人极端事件"
+            ],
+            "maturity_stage": "落地执行期",
+            "content_type": "fact_enforcement",
+            "reason": "FTC 对 Google 处以 10 亿美元和解，指控其未经家长同意默认向未成年人开启 Gemini 聊天机器人与搜索服务，并禁止强制儿童与 AI 聊天机器人交互以使用搜索。主题深度对齐未成年人网络保护（T5）与 AI 治理（T1），命中未成年人相关关切议题。A1=25，A2=5 → A=30；属已执法和解，B=3；美国监管执法做法具借鉴意义，E=8；中文世界尚无报道，F=7。"
+          }
+        ],
+        "pool": [
+          {
             "id": 3366,
             "url": "https://kill-the-newsletter.com/feeds/0t72e882tjox9e1mztov/entries/9k18bs4pmndyyn9q0emhj4hpk0ui0suozm5ie583.html",
             "title": "New from DataGuidance collections | Updates on your personalised collections! 96 Updates on your personalised collections from DataGuidance ​﻿ Updates on your personalised collections! DG Collections | December 15, 2…",
@@ -803,9 +926,7 @@
             "maturity_stage": "讨论立法期",
             "content_type": "fact_legislative",
             "reason": "KtN 邮件摘要主议题为美国参议员拟提出《前沿模型可见性法案》，要求前沿模型开发者报告国家安全风险，属 AI 治理（T1）核心议题，A1=22；未命中高权重关切议题，A2=0。法案处于拟提出阶段，B=15。产业可借鉴性中性，E=5；中文世界尚无报道，F=7。摘要另含伊利诺伊州 SB 2909 教师评价 AI 限制条款，但主议题取权重更高者。"
-          }
-        ],
-        "pool": [
+          },
           {
             "id": 3351,
             "url": "https://www.politico.eu/article/eu-seeks-limits-ai-running-workplace/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
@@ -1063,6 +1184,30 @@
             "maturity_stage": "落地执行期",
             "content_type": "fact_official_doc",
             "reason": "FPF 发布拉美六国数据保护执法决定与趋势报告，主题属数据与隐私（T3），但为区域性执法综述，未命中具体关切议题，A1=20、A2=0；内容聚焦已发生的执法决定，属落地执行期 B=3；对国内借鉴意义中性 E=5；中文世界报道稀少 F=7。"
+          },
+          {
+            "id": 3375,
+            "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+            "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
+            "title_cn": "Google 与 FTC 达成 10 亿美元和解，允许学校关闭 Search 中 AI 功能",
+            "summary": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search.",
+            "source_name": "TechCrunch",
+            "source_tier": "C",
+            "published_at": "2026-12-16T17:39:53+00:00",
+            "score_a": 22,
+            "score_b": 3,
+            "score_c": 5,
+            "score_d": 3,
+            "score_e": 8,
+            "score_f": 7,
+            "total_score": 48,
+            "fingerprint": "FTC-Google-1B-settlement-schools-AI-Search-2026-12",
+            "anxiety_hits": [
+              "未成年人极端事件"
+            ],
+            "maturity_stage": "落地执行期",
+            "content_type": "fact_enforcement",
+            "reason": "文章主体是 FTC 与 Google 达成的 10 亿美元和解及 Google 同意允许学校关闭 Search 中 AI 功能，属执法/司法事实，主题对齐 AI 治理（T1）与未成年人网络保护（T5）交叉，A1=20；涉及校园场景未成年人保护，A2=2 → A=22。和解已达成并进入执行，B=3。该做法对国内校园 AI 使用管理有参考价值，E=8。中文世界报道有限，F=7。"
           },
           {
             "id": 3369,
@@ -1696,6 +1841,30 @@
             "reason": "文章报道 AI 巨头成立新的 agentic AI 标准组织，以应对 agent 标准碎片化问题，主题深度对齐 AI 治理（T1）中的 Agent 治理与基础模型安全议题，命中 Agent 等新形态关切议题。A1=18，A2=5 → A=22；行业自发标准协调属风险冒头期，尚无监管回应，B=20；行业标准组织做法对国内有参考价值，E=8；中文世界尚无相关报道，F=9。"
           },
           {
+            "id": 3374,
+            "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law",
+            "title": "FTC Will Require Google to Pay Record $1 Billion to Settle Charges it Violated Children’s Privacy Law by Turning its Gemini Service on by Default for Children",
+            "title_cn": "FTC 要求谷歌支付 10 亿美元和解未成年人隐私指控",
+            "summary": "Order blocks Google from requiring children to interact with a Gemini-powered chatbot to access Google Search Google will pay a record $1 billion to settle Federal Trade Commission charges that the company turned its super intelligence-powered Gemini chatbot and search services on by default without clearly notifying or obtaining the parents’ consent—despite promises that parents could control their children’s access. View Press Release",
+            "source_name": "FTC",
+            "source_tier": "S",
+            "published_at": "2026-12-16T12:00:00+00:00",
+            "score_a": 30,
+            "score_b": 3,
+            "score_c": 15,
+            "score_d": 3,
+            "score_e": 8,
+            "score_f": 7,
+            "total_score": 66,
+            "fingerprint": "FTC-Google-Gemini-Children-Privacy-1B-Settlement-2026-12",
+            "anxiety_hits": [
+              "未成年人极端事件"
+            ],
+            "maturity_stage": "落地执行期",
+            "content_type": "fact_enforcement",
+            "reason": "FTC 对 Google 处以 10 亿美元和解，指控其未经家长同意默认向未成年人开启 Gemini 聊天机器人与搜索服务，并禁止强制儿童与 AI 聊天机器人交互以使用搜索。主题深度对齐未成年人网络保护（T5）与 AI 治理（T1），命中未成年人相关关切议题。A1=25，A2=5 → A=30；属已执法和解，B=3；美国监管执法做法具借鉴意义，E=8；中文世界尚无报道，F=7。"
+          },
+          {
             "id": 3276,
             "url": "https://www.politico.eu/article/eu-plans-carve-outs-on-ai-monitoring-of-workers-brain-data/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
             "title": "EU plans carve-outs on AI monitoring of workers’ ‘brain data’",
@@ -2156,6 +2325,30 @@
             "maturity_stage": "落地执行期",
             "content_type": "fact_enforcement",
             "reason": "文章核心是破产的 Character.AI 拟出售用户数据，42 州总检察长试图阻止，涉及用户数据权利与隐私政策承继问题，深度对齐数据与隐私主题（T1/T3），并关联 AI 陪伴类产品对未成年人的风险。A1=20，A2 命中未成年人极端事件加 3 → A=23；已进入具体交易与执法干预阶段，B=3；美国州检察长联合行动对国内有参考价值，E=7；中文世界报道稀少，F=8。"
+          },
+          {
+            "id": 3375,
+            "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+            "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
+            "title_cn": "Google 与 FTC 达成 10 亿美元和解，允许学校关闭 Search 中 AI 功能",
+            "summary": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search.",
+            "source_name": "TechCrunch",
+            "source_tier": "C",
+            "published_at": "2026-12-16T17:39:53+00:00",
+            "score_a": 22,
+            "score_b": 3,
+            "score_c": 5,
+            "score_d": 3,
+            "score_e": 8,
+            "score_f": 7,
+            "total_score": 48,
+            "fingerprint": "FTC-Google-1B-settlement-schools-AI-Search-2026-12",
+            "anxiety_hits": [
+              "未成年人极端事件"
+            ],
+            "maturity_stage": "落地执行期",
+            "content_type": "fact_enforcement",
+            "reason": "文章主体是 FTC 与 Google 达成的 10 亿美元和解及 Google 同意允许学校关闭 Search 中 AI 功能，属执法/司法事实，主题对齐 AI 治理（T1）与未成年人网络保护（T5）交叉，A1=20；涉及校园场景未成年人保护，A2=2 → A=22。和解已达成并进入执行，B=3。该做法对国内校园 AI 使用管理有参考价值，E=8。中文世界报道有限，F=7。"
           },
           {
             "id": 3369,
@@ -6207,9 +6400,9 @@
     }
   ],
   "stats": {
-    "total": 3298,
+    "total": 3300,
     "by_type": {
-      "fact_enforcement": 243,
+      "fact_enforcement": 245,
       "fact_legislative": 212,
       "fact_official_doc": 194,
       "opinion_analysis": 309
@@ -6221,13 +6414,13 @@
       "source_name": "OII",
       "feed_url": "https://www.oii.ox.ac.uk/news-events/news/feed",
       "source_tier": "C",
-      "last_attempt_at": "2026-12-16T17:16:29.621530+00:00",
+      "last_attempt_at": "2026-12-16T18:03:12.230640+00:00",
       "last_success_at": "2026-06-04T10:13:12.070378+00:00",
       "last_error": "XML parse error: not well-formed (invalid token): line 6, column 27",
       "last_article_count": 10,
-      "consecutive_fails": 388,
+      "consecutive_fails": 389,
       "recent_7d_success": 0,
-      "recent_7d_total": 15,
+      "recent_7d_total": 16,
       "latest_article_at": "2026-05-08T15:38:51+00:00",
       "stale_days": 222,
       "status": "dead"
@@ -6289,7 +6482,7 @@
       "recent_7d_success": 0,
       "recent_7d_total": 0,
       "latest_article_at": "2026-04-30T17:21:52+00:00",
-      "stale_days": 229,
+      "stale_days": 230,
       "status": "dead"
     },
     {
@@ -6371,13 +6564,13 @@
       "source_name": "Platformer",
       "feed_url": "https://www.platformer.news/feed",
       "source_tier": "C",
-      "last_attempt_at": "2026-12-16T17:16:29.621530+00:00",
-      "last_success_at": "2026-12-16T17:16:29.621530+00:00",
+      "last_attempt_at": "2026-12-16T18:03:12.230640+00:00",
+      "last_success_at": "2026-12-16T18:03:12.230640+00:00",
       "last_error": null,
       "last_article_count": 2,
       "consecutive_fails": 0,
-      "recent_7d_success": 15,
-      "recent_7d_total": 15,
+      "recent_7d_success": 16,
+      "recent_7d_total": 16,
       "latest_article_at": "2026-11-04T01:34:20+00:00",
       "stale_days": 42,
       "status": "stale"
@@ -6386,13 +6579,13 @@
       "source_name": "IAPP Daily Dashboard (KtN)",
       "feed_url": "https://kill-the-newsletter.com/feeds/9v0c5wjcqvoklno87tca.xml",
       "source_tier": "A",
-      "last_attempt_at": "2026-12-16T17:16:29.621530+00:00",
-      "last_success_at": "2026-12-16T17:16:29.621530+00:00",
+      "last_attempt_at": "2026-12-16T18:03:12.230640+00:00",
+      "last_success_at": "2026-12-16T18:03:12.230640+00:00",
       "last_error": null,
       "last_article_count": 0,
       "consecutive_fails": 0,
-      "recent_7d_success": 15,
-      "recent_7d_total": 15,
+      "recent_7d_success": 16,
+      "recent_7d_total": 16,
       "latest_article_at": "2026-05-06T13:18:40.669000+00:00",
       "stale_days": 224,
       "status": "stale"
@@ -6401,13 +6594,13 @@
       "source_name": "HAI Stanford (KtN)",
       "feed_url": "https://kill-the-newsletter.com/feeds/n4hhyacgt1an1008eea6.xml",
       "source_tier": "A",
-      "last_attempt_at": "2026-12-16T17:16:29.621530+00:00",
-      "last_success_at": "2026-12-16T17:16:29.621530+00:00",
+      "last_attempt_at": "2026-12-16T18:03:12.230640+00:00",
+      "last_success_at": "2026-12-16T18:03:12.230640+00:00",
       "last_error": null,
       "last_article_count": 2,
       "consecutive_fails": 0,
-      "recent_7d_success": 15,
-      "recent_7d_total": 15,
+      "recent_7d_success": 16,
+      "recent_7d_total": 16,
       "latest_article_at": "2026-11-22T14:00:45.370000+00:00",
       "stale_days": 24,
       "status": "stale"
@@ -6416,13 +6609,13 @@
       "source_name": "OAIC (KtN)",
       "feed_url": "https://kill-the-newsletter.com/feeds/4n2ehrjdddcz86rcari4.xml",
       "source_tier": "S",
-      "last_attempt_at": "2026-12-16T17:16:29.621530+00:00",
-      "last_success_at": "2026-12-16T17:16:29.621530+00:00",
+      "last_attempt_at": "2026-12-16T18:03:12.230640+00:00",
+      "last_success_at": "2026-12-16T18:03:12.230640+00:00",
       "last_error": null,
       "last_article_count": 0,
       "consecutive_fails": 0,
-      "recent_7d_success": 15,
-      "recent_7d_total": 15,
+      "recent_7d_success": 16,
+      "recent_7d_total": 16,
       "latest_article_at": "2026-10-29T01:21:10.812000+00:00",
       "stale_days": 48,
       "status": "stale"
@@ -6431,13 +6624,13 @@
       "source_name": "CNIL (KtN)",
       "feed_url": "https://kill-the-newsletter.com/feeds/jh7gg5otvnfka6k2pfcp.xml",
       "source_tier": "S",
-      "last_attempt_at": "2026-12-16T17:16:29.621530+00:00",
-      "last_success_at": "2026-12-16T17:16:29.621530+00:00",
+      "last_attempt_at": "2026-12-16T18:03:12.230640+00:00",
+      "last_success_at": "2026-12-16T18:03:12.230640+00:00",
       "last_error": null,
       "last_article_count": 1,
       "consecutive_fails": 0,
-      "recent_7d_success": 15,
-      "recent_7d_total": 15,
+      "recent_7d_success": 16,
+      "recent_7d_total": 16,
       "latest_article_at": "2026-11-30T18:13:52.851000+00:00",
       "stale_days": 15,
       "status": "stale"
@@ -6446,13 +6639,13 @@
       "source_name": "Import AI (Substack)",
       "feed_url": "https://jack-clark.net/feed",
       "source_tier": "D",
-      "last_attempt_at": "2026-12-16T17:16:29.621530+00:00",
-      "last_success_at": "2026-12-16T17:16:29.621530+00:00",
+      "last_attempt_at": "2026-12-16T18:03:12.230640+00:00",
+      "last_success_at": "2026-12-16T18:03:12.230640+00:00",
       "last_error": null,
       "last_article_count": 10,
       "consecutive_fails": 0,
-      "recent_7d_success": 15,
-      "recent_7d_total": 15,
+      "recent_7d_success": 16,
+      "recent_7d_total": 16,
       "latest_article_at": "2026-12-07T14:02:45+00:00",
       "stale_days": 9,
       "status": "warn"
@@ -6461,13 +6654,13 @@
       "source_name": "EPIC",
       "feed_url": "https://epic.org/feed",
       "source_tier": "C",
-      "last_attempt_at": "2026-12-16T17:16:29.621530+00:00",
-      "last_success_at": "2026-12-16T17:16:29.621530+00:00",
+      "last_attempt_at": "2026-12-16T18:03:12.230640+00:00",
+      "last_success_at": "2026-12-16T18:03:12.230640+00:00",
       "last_error": null,
       "last_article_count": 10,
       "consecutive_fails": 0,
-      "recent_7d_success": 15,
-      "recent_7d_total": 15,
+      "recent_7d_success": 16,
+      "recent_7d_total": 16,
       "latest_article_at": "2026-12-11T02:18:24+00:00",
       "stale_days": 5,
       "status": "warn"
@@ -6476,13 +6669,13 @@
       "source_name": "DLA Piper",
       "feed_url": "https://privacymatters.dlapiper.com/feed",
       "source_tier": "A",
-      "last_attempt_at": "2026-12-16T17:16:29.621530+00:00",
-      "last_success_at": "2026-12-16T17:16:29.621530+00:00",
+      "last_attempt_at": "2026-12-16T18:03:12.230640+00:00",
+      "last_success_at": "2026-12-16T18:03:12.230640+00:00",
       "last_error": null,
       "last_article_count": 10,
       "consecutive_fails": 0,
-      "recent_7d_success": 15,
-      "recent_7d_total": 15,
+      "recent_7d_success": 16,
+      "recent_7d_total": 16,
       "latest_article_at": "2026-12-09T13:26:55+00:00",
       "stale_days": 7,
       "status": "warn"
@@ -6491,13 +6684,13 @@
       "source_name": "NIST",
       "feed_url": "https://www.nist.gov/news-events/news/rss.xml",
       "source_tier": "S",
-      "last_attempt_at": "2026-12-16T17:16:29.621530+00:00",
-      "last_success_at": "2026-12-16T17:16:29.621530+00:00",
+      "last_attempt_at": "2026-12-16T18:03:12.230640+00:00",
+      "last_success_at": "2026-12-16T18:03:12.230640+00:00",
       "last_error": null,
       "last_article_count": 40,
       "consecutive_fails": 0,
-      "recent_7d_success": 15,
-      "recent_7d_total": 15,
+      "recent_7d_success": 16,
+      "recent_7d_total": 16,
       "latest_article_at": "2026-12-09T12:00:00+00:00",
       "stale_days": 7,
       "status": "warn"
@@ -6506,13 +6699,13 @@
       "source_name": "AI Now",
       "feed_url": "https://ainowinstitute.org/feed",
       "source_tier": "C",
-      "last_attempt_at": "2026-12-16T17:16:29.621530+00:00",
-      "last_success_at": "2026-12-16T17:16:29.621530+00:00",
+      "last_attempt_at": "2026-12-16T18:03:12.230640+00:00",
+      "last_success_at": "2026-12-16T18:03:12.230640+00:00",
       "last_error": null,
       "last_article_count": 10,
       "consecutive_fails": 0,
-      "recent_7d_success": 15,
-      "recent_7d_total": 15,
+      "recent_7d_success": 16,
+      "recent_7d_total": 16,
       "latest_article_at": "2026-12-14T12:00:00+00:00",
       "stale_days": 2,
       "status": "ok"
@@ -6521,13 +6714,13 @@
       "source_name": "Tech Policy Press",
       "feed_url": "https://www.techpolicy.press/feed",
       "source_tier": "A",
-      "last_attempt_at": "2026-12-16T17:16:29.621530+00:00",
-      "last_success_at": "2026-12-16T17:16:29.621530+00:00",
+      "last_attempt_at": "2026-12-16T18:03:12.230640+00:00",
+      "last_success_at": "2026-12-16T18:03:12.230640+00:00",
       "last_error": null,
       "last_article_count": 0,
       "consecutive_fails": 0,
-      "recent_7d_success": 15,
-      "recent_7d_total": 15,
+      "recent_7d_success": 16,
+      "recent_7d_total": 16,
       "latest_article_at": null,
       "stale_days": null,
       "status": "ok"
@@ -6536,13 +6729,13 @@
       "source_name": "The Register",
       "feed_url": "https://www.theregister.com/headlines.atom",
       "source_tier": "C",
-      "last_attempt_at": "2026-12-16T17:16:29.621530+00:00",
-      "last_success_at": "2026-12-16T17:16:29.621530+00:00",
+      "last_attempt_at": "2026-12-16T18:03:12.230640+00:00",
+      "last_success_at": "2026-12-16T18:03:12.230640+00:00",
       "last_error": null,
       "last_article_count": 8,
       "consecutive_fails": 0,
-      "recent_7d_success": 15,
-      "recent_7d_total": 15,
+      "recent_7d_success": 16,
+      "recent_7d_total": 16,
       "latest_article_at": "2026-12-15T16:00:00+00:00",
       "stale_days": 1,
       "status": "ok"
@@ -6551,13 +6744,13 @@
       "source_name": "Future of Privacy Forum",
       "feed_url": "https://fpf.org/feed",
       "source_tier": "A",
-      "last_attempt_at": "2026-12-16T17:16:29.621530+00:00",
-      "last_success_at": "2026-12-16T17:16:29.621530+00:00",
+      "last_attempt_at": "2026-12-16T18:03:12.230640+00:00",
+      "last_success_at": "2026-12-16T18:03:12.230640+00:00",
       "last_error": null,
       "last_article_count": 10,
       "consecutive_fails": 0,
-      "recent_7d_success": 15,
-      "recent_7d_total": 15,
+      "recent_7d_success": 16,
+      "recent_7d_total": 16,
       "latest_article_at": "2026-12-15T22:10:12+00:00",
       "stale_days": 0,
       "status": "ok"
@@ -6566,28 +6759,28 @@
       "source_name": "FTC",
       "feed_url": "https://www.ftc.gov/feeds/press-release.xml",
       "source_tier": "S",
-      "last_attempt_at": "2026-12-16T17:16:29.621530+00:00",
-      "last_success_at": "2026-12-16T17:16:29.621530+00:00",
+      "last_attempt_at": "2026-12-16T18:03:12.230640+00:00",
+      "last_success_at": "2026-12-16T18:03:12.230640+00:00",
       "last_error": null,
       "last_article_count": 10,
       "consecutive_fails": 0,
-      "recent_7d_success": 15,
-      "recent_7d_total": 15,
-      "latest_article_at": "2026-12-15T12:00:00+00:00",
-      "stale_days": 1,
+      "recent_7d_success": 16,
+      "recent_7d_total": 16,
+      "latest_article_at": "2026-12-16T12:00:00+00:00",
+      "stale_days": 0,
       "status": "ok"
     },
     {
       "source_name": "Inside Privacy (Covington)",
       "feed_url": "https://www.insideprivacy.com/feed",
       "source_tier": "A",
-      "last_attempt_at": "2026-12-16T17:16:29.621530+00:00",
-      "last_success_at": "2026-12-16T17:16:29.621530+00:00",
+      "last_attempt_at": "2026-12-16T18:03:12.230640+00:00",
+      "last_success_at": "2026-12-16T18:03:12.230640+00:00",
       "last_error": null,
       "last_article_count": 10,
       "consecutive_fails": 0,
-      "recent_7d_success": 15,
-      "recent_7d_total": 15,
+      "recent_7d_success": 16,
+      "recent_7d_total": 16,
       "latest_article_at": "2026-12-15T16:35:41+00:00",
       "stale_days": 1,
       "status": "ok"
@@ -6596,14 +6789,14 @@
       "source_name": "TechCrunch",
       "feed_url": "https://techcrunch.com/feed/",
       "source_tier": "C",
-      "last_attempt_at": "2026-12-16T17:16:29.621530+00:00",
-      "last_success_at": "2026-12-16T17:16:29.621530+00:00",
+      "last_attempt_at": "2026-12-16T18:03:12.230640+00:00",
+      "last_success_at": "2026-12-16T18:03:12.230640+00:00",
       "last_error": null,
-      "last_article_count": 3,
+      "last_article_count": 4,
       "consecutive_fails": 0,
-      "recent_7d_success": 15,
-      "recent_7d_total": 15,
-      "latest_article_at": "2026-12-16T15:34:04+00:00",
+      "recent_7d_success": 16,
+      "recent_7d_total": 16,
+      "latest_article_at": "2026-12-16T17:39:53+00:00",
       "stale_days": 0,
       "status": "ok"
     },
@@ -6611,13 +6804,13 @@
       "source_name": "Politico EU Tech",
       "feed_url": "https://www.politico.eu/section/technology/feed",
       "source_tier": "B",
-      "last_attempt_at": "2026-12-16T17:16:29.621530+00:00",
-      "last_success_at": "2026-12-16T17:16:29.621530+00:00",
+      "last_attempt_at": "2026-12-16T18:03:12.230640+00:00",
+      "last_success_at": "2026-12-16T18:03:12.230640+00:00",
       "last_error": null,
       "last_article_count": 31,
       "consecutive_fails": 0,
-      "recent_7d_success": 15,
-      "recent_7d_total": 15,
+      "recent_7d_success": 16,
+      "recent_7d_total": 16,
       "latest_article_at": "2026-12-16T16:10:29+00:00",
       "stale_days": 0,
       "status": "ok"
@@ -6626,13 +6819,13 @@
       "source_name": "CMA UK",
       "feed_url": "https://www.gov.uk/government/organisations/competition-and-markets-authority.atom",
       "source_tier": "S",
-      "last_attempt_at": "2026-12-16T17:16:29.621530+00:00",
-      "last_success_at": "2026-12-16T17:16:29.621530+00:00",
+      "last_attempt_at": "2026-12-16T18:03:12.230640+00:00",
+      "last_success_at": "2026-12-16T18:03:12.230640+00:00",
       "last_error": null,
       "last_article_count": 20,
       "consecutive_fails": 0,
-      "recent_7d_success": 15,
-      "recent_7d_total": 15,
+      "recent_7d_success": 16,
+      "recent_7d_total": 16,
       "latest_article_at": "2026-12-15T16:01:30+00:00",
       "stale_days": 1,
       "status": "ok"
@@ -6641,13 +6834,13 @@
       "source_name": "Ada Lovelace",
       "feed_url": "https://www.adalovelaceinstitute.org/feed",
       "source_tier": "C",
-      "last_attempt_at": "2026-12-16T17:16:29.621530+00:00",
-      "last_success_at": "2026-12-16T17:16:29.621530+00:00",
+      "last_attempt_at": "2026-12-16T18:03:12.230640+00:00",
+      "last_success_at": "2026-12-16T18:03:12.230640+00:00",
       "last_error": null,
       "last_article_count": 0,
       "consecutive_fails": 0,
-      "recent_7d_success": 15,
-      "recent_7d_total": 15,
+      "recent_7d_success": 16,
+      "recent_7d_total": 16,
       "latest_article_at": null,
       "stale_days": null,
       "status": "ok"
@@ -6656,13 +6849,13 @@
       "source_name": "DataGuidance (KtN)",
       "feed_url": "https://kill-the-newsletter.com/feeds/0t72e882tjox9e1mztov.xml",
       "source_tier": "A",
-      "last_attempt_at": "2026-12-16T17:16:29.621530+00:00",
-      "last_success_at": "2026-12-16T17:16:29.621530+00:00",
+      "last_attempt_at": "2026-12-16T18:03:12.230640+00:00",
+      "last_success_at": "2026-12-16T18:03:12.230640+00:00",
       "last_error": null,
       "last_article_count": 18,
       "consecutive_fails": 0,
-      "recent_7d_success": 15,
-      "recent_7d_total": 15,
+      "recent_7d_success": 16,
+      "recent_7d_total": 16,
       "latest_article_at": "2026-12-16T16:20:25.308000+00:00",
       "stale_days": 0,
       "status": "ok"
@@ -6671,13 +6864,13 @@
       "source_name": "WilmerHale Privacy (KtN)",
       "feed_url": "https://kill-the-newsletter.com/feeds/muwfbzqx60g7b14mspkf.xml",
       "source_tier": "A",
-      "last_attempt_at": "2026-12-16T17:16:29.621530+00:00",
-      "last_success_at": "2026-12-16T17:16:29.621530+00:00",
+      "last_attempt_at": "2026-12-16T18:03:12.230640+00:00",
+      "last_success_at": "2026-12-16T18:03:12.230640+00:00",
       "last_error": null,
       "last_article_count": 0,
       "consecutive_fails": 0,
-      "recent_7d_success": 15,
-      "recent_7d_total": 15,
+      "recent_7d_success": 16,
+      "recent_7d_total": 16,
       "latest_article_at": null,
       "stale_days": null,
       "status": "ok"
@@ -6686,13 +6879,13 @@
       "source_name": "Lawfare (KtN)",
       "feed_url": "https://kill-the-newsletter.com/feeds/eqkwbtfnwj1lqbi08d5p.xml",
       "source_tier": "A",
-      "last_attempt_at": "2026-12-16T17:16:29.621530+00:00",
-      "last_success_at": "2026-12-16T17:16:29.621530+00:00",
+      "last_attempt_at": "2026-12-16T18:03:12.230640+00:00",
+      "last_success_at": "2026-12-16T18:03:12.230640+00:00",
       "last_error": null,
       "last_article_count": 0,
       "consecutive_fails": 0,
-      "recent_7d_success": 15,
-      "recent_7d_total": 15,
+      "recent_7d_success": 16,
+      "recent_7d_total": 16,
       "latest_article_at": null,
       "stale_days": null,
       "status": "ok"
@@ -6701,13 +6894,13 @@
       "source_name": "Inside Privacy (KtN)",
       "feed_url": "https://kill-the-newsletter.com/feeds/eyvqcb5thrgv7pt4umj2.xml",
       "source_tier": "A",
-      "last_attempt_at": "2026-12-16T17:16:29.621530+00:00",
-      "last_success_at": "2026-12-16T17:16:29.621530+00:00",
+      "last_attempt_at": "2026-12-16T18:03:12.230640+00:00",
+      "last_success_at": "2026-12-16T18:03:12.230640+00:00",
       "last_error": null,
       "last_article_count": 0,
       "consecutive_fails": 0,
-      "recent_7d_success": 15,
-      "recent_7d_total": 15,
+      "recent_7d_success": 16,
+      "recent_7d_total": 16,
       "latest_article_at": null,
       "stale_days": null,
       "status": "ok"
@@ -6716,13 +6909,13 @@
       "source_name": "MLex AI (KtN)",
       "feed_url": "https://kill-the-newsletter.com/feeds/0ir80wigiatnud8bexc0.xml",
       "source_tier": "B",
-      "last_attempt_at": "2026-12-16T17:16:29.621530+00:00",
-      "last_success_at": "2026-12-16T17:16:29.621530+00:00",
+      "last_attempt_at": "2026-12-16T18:03:12.230640+00:00",
+      "last_success_at": "2026-12-16T18:03:12.230640+00:00",
       "last_error": null,
       "last_article_count": 0,
       "consecutive_fails": 0,
-      "recent_7d_success": 15,
-      "recent_7d_total": 15,
+      "recent_7d_success": 16,
+      "recent_7d_total": 16,
       "latest_article_at": null,
       "stale_days": null,
       "status": "ok"
@@ -6731,13 +6924,13 @@
       "source_name": "EDPS (KtN)",
       "feed_url": "https://kill-the-newsletter.com/feeds/57vrbnl13yfzqwv3teb0.xml",
       "source_tier": "S",
-      "last_attempt_at": "2026-12-16T17:16:29.621530+00:00",
-      "last_success_at": "2026-12-16T17:16:29.621530+00:00",
+      "last_attempt_at": "2026-12-16T18:03:12.230640+00:00",
+      "last_success_at": "2026-12-16T18:03:12.230640+00:00",
       "last_error": null,
       "last_article_count": 0,
       "consecutive_fails": 0,
-      "recent_7d_success": 15,
-      "recent_7d_total": 15,
+      "recent_7d_success": 16,
+      "recent_7d_total": 16,
       "latest_article_at": null,
       "stale_days": null,
       "status": "ok"
@@ -6746,13 +6939,13 @@
       "source_name": "TechPolicy Press (KtN)",
       "feed_url": "https://kill-the-newsletter.com/feeds/3yjfc4v17nj9t1yrkhnx.xml",
       "source_tier": "A",
-      "last_attempt_at": "2026-12-16T17:16:29.621530+00:00",
-      "last_success_at": "2026-12-16T17:16:29.621530+00:00",
+      "last_attempt_at": "2026-12-16T18:03:12.230640+00:00",
+      "last_success_at": "2026-12-16T18:03:12.230640+00:00",
       "last_error": null,
       "last_article_count": 4,
       "consecutive_fails": 0,
-      "recent_7d_success": 15,
-      "recent_7d_total": 15,
+      "recent_7d_success": 16,
+      "recent_7d_total": 16,
       "latest_article_at": "2026-12-13T16:44:59.663000+00:00",
       "stale_days": 3,
       "status": "ok"
@@ -6761,13 +6954,13 @@
       "source_name": "NIST AISI (KtN)",
       "feed_url": "https://kill-the-newsletter.com/feeds/h7ma698632mz98ydqg93.xml",
       "source_tier": "S",
-      "last_attempt_at": "2026-12-16T17:16:29.621530+00:00",
-      "last_success_at": "2026-12-16T17:16:29.621530+00:00",
+      "last_attempt_at": "2026-12-16T18:03:12.230640+00:00",
+      "last_success_at": "2026-12-16T18:03:12.230640+00:00",
       "last_error": null,
       "last_article_count": 0,
       "consecutive_fails": 0,
-      "recent_7d_success": 15,
-      "recent_7d_total": 15,
+      "recent_7d_success": 16,
+      "recent_7d_total": 16,
       "latest_article_at": null,
       "stale_days": null,
       "status": "ok"
@@ -6776,13 +6969,13 @@
       "source_name": "Brookings TechTank (KtN)",
       "feed_url": "https://kill-the-newsletter.com/feeds/btrel8v1yu4h5i4xcsze.xml",
       "source_tier": "B",
-      "last_attempt_at": "2026-12-16T17:16:29.621530+00:00",
-      "last_success_at": "2026-12-16T17:16:29.621530+00:00",
+      "last_attempt_at": "2026-12-16T18:03:12.230640+00:00",
+      "last_success_at": "2026-12-16T18:03:12.230640+00:00",
       "last_error": null,
       "last_article_count": 11,
       "consecutive_fails": 0,
-      "recent_7d_success": 15,
-      "recent_7d_total": 15,
+      "recent_7d_success": 16,
+      "recent_7d_total": 16,
       "latest_article_at": "2026-12-15T12:08:16.732000+00:00",
       "stale_days": 1,
       "status": "ok"
@@ -6791,26 +6984,28 @@
   "topics_by_window": {
     "24h": [
       {
-        "emoji": "🤖",
-        "name": "AI Agent 安全与算法管理",
-        "blurb": "编码 Agent 攻击与算法用工监管",
+        "emoji": "👶",
+        "name": "未成年人网络保护与AI限制",
+        "blurb": "FTC和解与青少年使用限制",
         "article_ids": [
-          3373,
-          3358
+          3374,
+          3369,
+          3375
         ]
       },
       {
-        "emoji": "👶",
-        "name": "未成年人网络保护",
-        "blurb": "Meta 青少年时长与休息提醒",
+        "emoji": "🤖",
+        "name": "AI Agent安全与算法治理",
+        "blurb": "编码Agent攻击与算法管理立法",
         "article_ids": [
-          3369
+          3358,
+          3373
         ]
       },
       {
         "emoji": "🔐",
-        "name": "拉美数据保护执法",
-        "blurb": "拉美数据保护执法趋势报告",
+        "name": "拉美数据保护执法趋势",
+        "blurb": "拉美数据保护执法动态",
         "article_ids": [
           3352
         ]
@@ -6819,8 +7014,8 @@
     "72h": [
       {
         "emoji": "🤖",
-        "name": "AI Agent 竞争与安全治理",
-        "blurb": "开放接入、恶意利用与产品风险",
+        "name": "AI Agent 开放与安全治理",
+        "blurb": "Agent 接入竞争与恶意利用风险",
         "article_ids": [
           3334,
           3360,
@@ -6832,9 +7027,20 @@
         ]
       },
       {
+        "emoji": "👶",
+        "name": "未成年人网络与AI保护",
+        "blurb": "社媒禁令、隐私和解与青少年功能",
+        "article_ids": [
+          3349,
+          3374,
+          3375,
+          3369
+        ]
+      },
+      {
         "emoji": "⚖️",
-        "name": "AI 职场与算法管理监管",
-        "blurb": "人类控制权与算法用工规则",
+        "name": "AI 职场与算法管理规制",
+        "blurb": "人类控制权、算法管理与零工冲击",
         "article_ids": [
           3351,
           3373,
@@ -6843,52 +7049,43 @@
         ]
       },
       {
-        "emoji": "👶",
-        "name": "未成年人网络保护",
-        "blurb": "社媒年龄限制与青少年使用时长",
-        "article_ids": [
-          3349,
-          3369
-        ]
-      },
-      {
         "emoji": "🛰️",
-        "name": "全球 AI 安全与治理议程",
-        "blurb": "领导人倡议与安全透明度指南",
+        "name": "全球AI治理与前沿模型立法",
+        "blurb": "领导人倡议、安全指南与模型法案",
         "article_ids": [
           3345,
           3346,
           3350,
+          3366,
           3330
         ]
       },
       {
-        "emoji": "🔐",
-        "name": "隐私与数据保护执法",
-        "blurb": "间谍软件、健康数据与区域执法",
+        "emoji": "📱",
+        "name": "移动平台互操作与隐私审查",
+        "blurb": "应用确定性承诺与设备隐私审查",
         "article_ids": [
-          3333,
-          3332,
-          3341,
-          3364,
-          3352
+          3356,
+          3357,
+          3364
         ]
       },
       {
         "emoji": "🔀",
         "name": "其他治理动态",
-        "blurb": "前沿模型立法与平台承诺监测",
+        "blurb": "心理健康、老龄科技与间谍软件",
         "article_ids": [
-          3366,
-          3356,
-          3357
+          3333,
+          3332,
+          3341,
+          3352
         ]
       }
     ],
     "120h": [
       {
         "emoji": "🤖",
-        "name": "AI Agent 安全与治理",
+        "name": "AI Agent 监管与安全风险",
         "blurb": "Agent 开放接入、恶意利用与攻击",
         "article_ids": [
           3334,
@@ -6901,73 +7098,68 @@
         ]
       },
       {
-        "emoji": "⚖️",
-        "name": "AI 立法与监管框架",
-        "blurb": "前沿模型、职场与算法管理立法",
-        "article_ids": [
-          3331,
-          3351,
-          3366,
-          3328,
-          3373,
-          3354,
-          3350
-        ]
-      },
-      {
         "emoji": "👶",
-        "name": "未成年人网络保护",
-        "blurb": "社媒年龄限制与青少年使用时长",
+        "name": "未成年人网络与 AI 保护",
+        "blurb": "社媒禁令、隐私和解与青少年功能",
         "article_ids": [
           3349,
-          3369
+          3374,
+          3369,
+          3375
         ]
       },
       {
-        "emoji": "🛰️",
-        "name": "全球 AI 风险与治理倡议",
-        "blurb": "领导人警告与全球治理议程",
+        "emoji": "⚖️",
+        "name": "AI 立法与前沿模型监管",
+        "blurb": "前沿模型法案、联合委员会与安全立法",
         "article_ids": [
+          3331,
+          3366,
+          3328,
           3345,
           3346,
           3330
         ]
       },
       {
-        "emoji": "🔐",
-        "name": "隐私与数据保护执法",
-        "blurb": "间谍软件、老龄数据与拉美执法",
+        "emoji": "🏢",
+        "name": "职场算法管理与就业治理",
+        "blurb": "AI 主导职场、算法管理与零工工资",
         "article_ids": [
-          3332,
-          3341,
-          3364,
-          3352
+          3351,
+          3373,
+          3336,
+          3354
         ]
       },
       {
-        "emoji": "🔀",
-        "name": "其他治理动态",
-        "blurb": "心理健康机器人与护理零工",
-        "article_ids": [
-          3333,
-          3336
-        ]
-      },
-      {
-        "emoji": "🔀",
-        "name": "其他治理动态",
-        "blurb": "未归入主类的候选选题",
+        "emoji": "📱",
+        "name": "平台互操作与移动生态承诺",
+        "blurb": "CMA 监测 Apple/Google 平台承诺",
         "article_ids": [
           3356,
           3357
+        ]
+      },
+      {
+        "emoji": "🔀",
+        "name": "其他治理动态",
+        "blurb": "心理健康、老龄科技、间谍软件等",
+        "article_ids": [
+          3333,
+          3332,
+          3341,
+          3364,
+          3350,
+          3352
         ]
       }
     ],
     "360h": [
       {
         "emoji": "🤖",
-        "name": "AI Agent 安全与治理",
-        "blurb": "Agent 风险、标准与监管动态",
+        "name": "AI Agent 监管与安全风险",
+        "blurb": "Agent 规则、安全漏洞与恶意利用",
         "article_ids": [
           3274,
           3291,
@@ -6983,8 +7175,8 @@
       },
       {
         "emoji": "⚖️",
-        "name": "平台竞争与数字市场执法",
-        "blurb": "CMA 与 DMA 针对平台守门人",
+        "name": "平台守门人与竞争执法",
+        "blurb": "CMA 调查 Meta 及 DMA 云监管",
         "article_ids": [
           3297,
           3334,
@@ -6999,56 +7191,58 @@
         ]
       },
       {
-        "emoji": "🛡️",
-        "name": "前沿 AI 安全与风险监管",
-        "blurb": "超级智能风险与前沿模型立法",
-        "article_ids": [
-          3284,
-          3316,
-          3328,
-          3345,
-          3366,
-          3244,
-          3346,
-          3350,
-          3330,
-          3241
-        ]
-      },
-      {
         "emoji": "👶",
-        "name": "未成年人网络保护",
-        "blurb": "年龄适配与社媒限制立法",
+        "name": "未成年人网络与年龄保护",
+        "blurb": "年龄适配、社媒禁令与隐私和解",
         "article_ids": [
           3249,
           3250,
           3349,
+          3374,
           3300,
           3320,
           3206
         ]
       },
       {
-        "emoji": "💼",
-        "name": "AI 职场与算法管理",
-        "blurb": "就业法案与算法管理限制",
+        "emoji": "🛰️",
+        "name": "前沿 AI 治理与安全立法",
+        "blurb": "超级智能框架、前沿模型与全球议程",
+        "article_ids": [
+          3284,
+          3316,
+          3328,
+          3366,
+          3345,
+          3346,
+          3330,
+          3244
+        ]
+      },
+      {
+        "emoji": "🏢",
+        "name": "职场算法与劳动权益",
+        "blurb": "算法管理、脑数据与就业法案",
         "article_ids": [
           3276,
           3351,
           3373,
           3336,
-          3332,
           3354,
           3326
         ]
       },
       {
         "emoji": "🔐",
-        "name": "数据隐私与网络安全",
-        "blurb": "隐私框架、加密与监控执法",
+        "name": "数据隐私与网络安全动态",
+        "blurb": "隐私框架、生物识别与加密迁移",
         "article_ids": [
+          3333,
+          3332,
           3275,
           3264,
+          3225,
+          3252,
           3230,
           3290,
           3267,
@@ -7056,7 +7250,11 @@
           3341,
           3285,
           3292,
-          3364
+          3364,
+          3241,
+          3350,
+          3337,
+          3352
         ]
       },
       {
@@ -7064,13 +7262,7 @@
         "name": "其他治理动态",
         "blurb": "未归入主类的候选选题",
         "article_ids": [
-          3333,
-          3331,
-          3225,
-          3252,
-          3337,
-          3352,
-          3233
+          3331
         ]
       }
     ]
