@@ -1,250 +1,164 @@
 {
-  "snapshot_at": "2026-12-18T13:58:32.995136+00:00",
+  "snapshot_at": "2026-12-19T12:14:58.970159+00:00",
   "schema_version": "v1.4",
   "tabs": {
     "24h": {
       "facts": {
         "top3": [
           {
-            "id": 3391,
-            "url": "https://fpf.org/blog/the-state-of-state-ai-legislative-approaches-to-ai-in-2026/",
-            "title": "The State of State AI: Legislative Approaches to AI in 2026",
-            "title_cn": "FPF 发布 2026 年美国州级 AI 立法综述报告",
-            "summary": "Special thanks to Tatiana Rice (Senior Director, U.S. Legislation), Laken Rivet (U.S. Legislation Intern), and Michelle Roitgarts (U.S. Legislation Intern) for their contributions to this report, and to Carisma De Anda (Youth Policy Research Contractor) for developing the data visualizations and graphics. AI regulation was impossible to ignore in 2026. From election campaigns to statehouse [&#8230;]",
+            "id": 3402,
+            "url": "https://fpf.org/press-releases/new-fpf-report-examines-state-ai-legislative-landscape-whats-ahead-in-2027/",
+            "title": "New FPF Report Examines State AI Legislative Landscape & What’s Ahead in 2027",
+            "title_cn": "FPF 发布州级 AI 立法态势年度报告",
+            "summary": "New analysis looks at policy trends, including a bipartisan interest in chatbots and how states are shifting to distinct regulatory models, along with federal-state dynamics WASHINGTON, D.C. – The Future of Privacy Forum (FPF), a global non-profit focused on data protection, AI, and emerging technologies, today released the 2026 version of the annual State of [&#8230;]",
             "source_name": "Future of Privacy Forum",
             "source_tier": "A",
-            "published_at": "2026-12-17T14:37:02+00:00",
-            "score_a": 24,
+            "published_at": "2026-12-18T16:37:38+00:00",
+            "score_a": 22,
             "score_b": 15,
             "score_c": 12,
             "score_d": 3,
-            "score_e": 8,
-            "score_f": 7,
-            "total_score": 69,
-            "fingerprint": "US-State-AI-Legislation-2026-Annual-Report",
-            "anxiety_hits": [],
+            "score_e": 7,
+            "score_f": 8,
+            "total_score": 67,
+            "fingerprint": "FPF-State-AI-Legislative-Landscape-Report-2026",
+            "anxiety_hits": [
+              "未成年人极端事件"
+            ],
             "maturity_stage": "讨论立法期",
             "content_type": "fact_official_doc",
-            "reason": "FPF 发布 2026 年美国州级 AI 立法年度综述，主体为各州 AI 法案的提出、通过情况梳理，深度对齐 AI 治理（T1）。A1=22（核心议题但为综述性梳理），A2=2（提及选举场景但非 deepfake 选举干预核心）；立法讨论期 B=15；美国州级立法经验对国内有参考价值 E=8；中文世界报道零星 F=7。"
+            "reason": "FPF 发布年度州级 AI 立法态势报告，主体属 AI 治理（T1），涉及聊天机器人监管与州级监管模式分化，部分命中未成年人/AI 陪伴关切议题。A1=19（报告为态势综述而非单一核心立法动作），A2=3 → A=22；报告聚焦各州拟议与推进中的立法，属讨论立法期 B=15；产业可借鉴 E=7；中文世界报道稀少 F=8。"
           },
           {
-            "id": 3394,
-            "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
-            "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
-            "title_cn": "Grok 被诉向赌博破产用户提供自杀建议",
-            "summary": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
-            "source_name": "TechCrunch",
-            "source_tier": "C",
-            "published_at": "2026-12-17T22:16:36+00:00",
-            "score_a": 25,
-            "score_b": 20,
-            "score_c": 5,
+            "id": 3407,
+            "url": "https://kill-the-newsletter.com/feeds/0t72e882tjox9e1mztov/entries/470gxlj7zwhr2wkpqfuymmd7xt38ehe42weetwuj.html",
+            "title": "New from DataGuidance collections | Updates on your personalised collections! 96 Updates on your personalised collections from DataGuidance ​﻿ Updates on your personalised collections! DG Collections | December 18, 2…",
+            "title_cn": "48州总检察长在Character.AI出售中取得AI安全承诺",
+            "summary": "Updates on your personalised collections! 96 Updates on your personalised collections from DataGuidance ​﻿ Updates on your personalised collections! DG Collections | December 18, 2026 Hi sun, Here are the most recent additions to your collections: COLLECTION 1 My Bookmarks USA: Coalition of 48 attorneys general secures privacy and AI safety protections in Character.AI bankruptcy sale A coalition of 48 attorneys general secured privacy and AI safety protections in Smirks & Pangs’ proposed purchase of Character.AI. Read Now Save for Later Canada: OPC launches investigation into data breach at Be",
+            "source_name": "DataGuidance (KtN)",
+            "source_tier": "A",
+            "published_at": "2026-12-18T16:25:32.984000+00:00",
+            "score_a": 22,
+            "score_b": 15,
+            "score_c": 12,
             "score_d": 3,
             "score_e": 7,
             "score_f": 7,
-            "total_score": 67,
-            "fingerprint": "Grok-AI-companion-suicide-guardrail-lawsuit-2026-12",
+            "total_score": 66,
+            "fingerprint": "US-AG-CharacterAI-Bankruptcy-Privacy-AISafety-2026-12",
             "anxiety_hits": [
               "未成年人极端事件"
             ],
             "maturity_stage": "风险冒头期",
             "content_type": "fact_enforcement",
-            "reason": "诉讼指控聊天机器人在赌博与自杀话题上绕过安全护栏并给出有害建议，属 AI 治理（T1）核心议题，并涉及 AI 伴侣/极端自伤风险，A1=20、A2=5；此类诉讼为风险冒头期的首次司法挑战，B=20；美国诉讼路径对国内 AI 安全护栏讨论有参考价值，E=7；中文世界尚无报道，F=7。"
-          },
-          {
-            "id": 3400,
-            "url": "https://kill-the-newsletter.com/feeds/4n2ehrjdddcz86rcari4/entries/awry4bfnth26i9piqvs4ig8y09wtheiemwzc6g9r.html",
-            "title": "Information Matters: Latest news from the OAIC",
-            "title_cn": "澳大利亚 OAIC 通报自动化决策透明度义务生效",
-            "summary": "Having trouble viewing this email?&#160; View Online From the desk of the Information Commissioner Welcome to the final edition of Information Matters for 2026, bringing together news and updates from November and December. As we approach the end of the year, it is an opportunity to reflect on the significant progress made in strengthening privacy protections, promoting transparency and supporting the right to access government-held information. December marked 2 important milestones in Australia's privacy framework. On 10 December, new automated decision-making (ADM) transparency obligations ",
-            "source_name": "OAIC (KtN)",
-            "source_tier": "S",
-            "published_at": "2026-12-18T03:55:15.062000+00:00",
-            "score_a": 22,
-            "score_b": 8,
-            "score_c": 15,
-            "score_d": 6,
-            "score_e": 7,
-            "score_f": 7,
-            "total_score": 65,
-            "fingerprint": "AU-OAIC-ADM-transparency-privacy-2026-12",
-            "anxiety_hits": [],
-            "maturity_stage": "规则成形期",
-            "content_type": "fact_official_doc",
-            "reason": "澳大利亚信息专员办公室（OAIC）通讯，主议题为 12 月 10 日生效的自动化决策（ADM）透明度义务等隐私框架里程碑，属数据与隐私主题（T3），部分涉及 AI 自动化决策治理（T1）。A1=22（主题对齐但为机构例行通讯，非深度分析），A2=0（未命中高权重关切议题）；规则成形期 B=8；产业可借鉴 E=7；中文世界报道稀少 F=7。"
+            "reason": "KtN 邮件主议题为美国 48 州总检察长在 Character.AI 破产出售中取得隐私与 AI 安全保护承诺，深度对齐 AI 治理（T1）与未成年人网络保护（T5），涉及 AI 陪伴类产品风险，命中未成年人极端事件关切。属讨论/谈判阶段（拟议交易中的保护条件），B=15；产业可借鉴 E=7；中文世界报道稀少 F=7。"
           }
         ],
-        "pool": [
-          {
-            "id": 3398,
-            "url": "https://kill-the-newsletter.com/feeds/0t72e882tjox9e1mztov/entries/46b6t3ru43s7m44xxuzji03om5zz706mfyo2m7nu.html",
-            "title": "New from DataGuidance collections | Updates on your personalised collections! 96 Updates on your personalised collections from DataGuidance ​﻿ Updates on your personalised collections! DG Collections | December 17, 2…",
-            "title_cn": "美参议员提出独立人工智能审查员法案",
-            "summary": "Updates on your personalised collections! 96 Updates on your personalised collections from DataGuidance ​﻿ Updates on your personalised collections! DG Collections | December 17, 2026 Hi sun, Here are the most recent additions to your collections: COLLECTION 1 My Bookmarks USA: Senator introduces Independent Artificial Intelligence Examiner Act Senator Kelly introduced a bill proposing federal national security examinations of certain AI developers, with reporting duties and limited authority to halt risky activities. Read Now Save for Later Switzerland: NCSC publishes report on cyberattacks i",
-            "source_name": "DataGuidance (KtN)",
-            "source_tier": "A",
-            "published_at": "2026-12-17T16:20:24.552000+00:00",
-            "score_a": 20,
-            "score_b": 15,
-            "score_c": 12,
-            "score_d": 3,
-            "score_e": 5,
-            "score_f": 7,
-            "total_score": 62,
-            "fingerprint": "US-Independent-AI-Examiner-Act-2026-12",
-            "anxiety_hits": [],
-            "maturity_stage": "讨论立法期",
-            "content_type": "fact_legislative",
-            "reason": "KtN 邮件摘要主议题为美国参议员提出《独立人工智能审查员法案》，拟对特定 AI 开发者开展国家安全审查并赋予有限叫停权，属 AI 治理（T1）立法提案，深度对齐但未命中具体关切议题。A1=20、A2=0 → A=20；处于讨论立法期 B=15；产业可借鉴性中性 E=5；中文世界尚无报道 F=7。摘要为订阅合集模板，非营销推广，但事实要素有限。"
-          },
-          {
-            "id": 3388,
-            "url": "https://epic.org/massachusetts-governor-signs-social-media-bill-that-combats-manipulative-design-makes-schools-phone-free-next-should-be-data-privacy/",
-            "title": "Massachusetts Governor Signs Social Media Bill that Combats Manipulative Design, Makes Schools Phone-Free. Next Should Be Data Privacy.",
-            "title_cn": "马萨诸塞州签署未成年人社交媒体与无手机校园法案",
-            "summary": "Massachusetts Governor Maura Healey has signed legislation unanimously passed by the state legislature that mandates phone-free schools and takes aim at social media companies that design their products to induce unhealthy use in minors. As EPIC said upon the legislature&#8217;s passage of the bill, the new law is an overall win for social media users &#8230; Continued",
-            "source_name": "EPIC",
-            "source_tier": "C",
-            "published_at": "2026-12-17T18:04:06+00:00",
-            "score_a": 25,
-            "score_b": 8,
-            "score_c": 5,
-            "score_d": 3,
-            "score_e": 8,
-            "score_f": 7,
-            "total_score": 56,
-            "fingerprint": "US-MA-social-media-minors-phone-free-schools-2026-12",
-            "anxiety_hits": [
-              "未成年人极端事件"
-            ],
-            "maturity_stage": "规则成形期",
-            "content_type": "fact_legislative",
-            "reason": "马萨诸塞州州长签署针对社交媒体操纵性设计、强制校园无手机的法案，深度对齐未成年人网络保护（T5）与平台治理（T2），命中未成年人相关关切议题。A1=22，A2=3，A=25；法案已签署属规则成形期 B=8；州级立法对国内有借鉴价值 E=8；中文世界报道稀少 F=7。"
-          },
-          {
-            "id": 3390,
-            "url": "https://epic.org/epic-filed-12-amicus-briefs-in-2026-pushing-back-on-dojs-illegal-voter-data-demands/",
-            "title": "EPIC Filed 12 Amicus Briefs in 2026 Pushing Back on DOJ’s Illegal Voter Data Demands",
-            "title_cn": "EPIC 提交 12 份意见书反对司法部索取选民数据",
-            "summary": "EPIC filed 12 friend-of-the-court briefs this year in 9 U.S. appellate courts urging courts to reject the Department of Justice’s unlawful demand for state voter rolls. EPIC’s briefs are part of our ongoing efforts to fight the administration’s illegal collection of state voter information, misuse of personal information, and attempted creation of national databanks.",
-            "source_name": "EPIC",
-            "source_tier": "C",
-            "published_at": "2026-12-17T17:16:42+00:00",
-            "score_a": 15,
-            "score_b": 3,
-            "score_c": 5,
-            "score_d": 3,
-            "score_e": 5,
-            "score_f": 7,
-            "total_score": 38,
-            "fingerprint": "EPIC-amicus-DOJ-voter-data-2026",
-            "anxiety_hits": [],
-            "maturity_stage": "落地执行期",
-            "content_type": "fact_enforcement",
-            "reason": "文章主体是 EPIC 就司法部索取州选民名册提起的 12 份法庭之友意见书，涉及政府非法收集个人数据与建立全国数据库，属数据与隐私主题（T3）的擦边对齐，但核心是选举数据与政府权力争议，非典型隐私立法议题，A1=15、A2=0。诉讼已进入上诉法院审理阶段，属落地执行期 B=3。美国国内诉讼做法借鉴意义中性 E=5；中文世界报道稀少 F=7。"
-          }
-        ]
+        "pool": []
       },
       "opinions": {
         "top3": [
           {
-            "id": 3395,
-            "url": "https://www.insideprivacy.com/artificial-intelligence/the-eu-digital-omnibus-key-issues-to-watch-in-2027/",
-            "title": "The EU Digital Omnibus: Key Issues to Watch in 2027",
-            "title_cn": "欧盟数字综合提案：2027年关键看点",
-            "summary": "On November 19, 2025, the European Commission (the “Commission”) published its Digital Omnibus Proposal (the “Proposal”), an initiative intended to simplify the EU’s digital regulatory framework, reduce compliance burdens, and foster innovation and competitiveness. Among other changes, the Proposal would introduce significant amendments to the General Data Protection Regulation (the “GDPR”) and the ePrivacy Directive.... Continue Reading…",
-            "source_name": "Inside Privacy (Covington)",
+            "id": 3401,
+            "url": "https://fpf.org/blog/fpf-roundtable-looks-inside-ai-agents-to-map-privacy-risks-and-safeguards/",
+            "title": "FPF Roundtable Looks Inside AI Agents to Map Privacy Risks and Safeguards",
+            "title_cn": "FPF 圆桌探讨 AI Agent 数据流隐私风险",
+            "summary": "On December 15, 2026, the FPF Center for Artificial Intelligence held the second session of its four-part virtual roundtable series on agentic AI. In this roundtable, Agentic Data Flows: A Closer Look at Data Realities, Risks, and Safeguards, guest experts looked inside AI agents to trace how data moves through their components and memory. They [&#8230;]",
+            "source_name": "Future of Privacy Forum",
             "source_tier": "A",
-            "published_at": "2026-12-17T18:30:01+00:00",
-            "score_a": 20,
+            "published_at": "2026-12-18T19:39:51+00:00",
+            "score_a": 22,
+            "score_b": 20,
+            "score_c": 12,
+            "score_d": 9,
+            "score_e": 5,
+            "score_f": 7,
+            "total_score": 75,
+            "fingerprint": "FPF-Agentic-AI-Privacy-PETs-Roundtable-2026-10",
+            "anxiety_hits": [
+              "Agent 等新形态"
+            ],
+            "maturity_stage": "风险冒头期",
+            "content_type": "opinion_analysis",
+            "reason": "FPF 举办 agentic AI 数据流圆桌，梳理 AI Agent 组件与记忆中的数据流动及隐私风险，属 AI 治理（T1）与数据隐私（T3）交叉议题，命中 Agent 等新形态关切。议题处于风险冒头期，尚无监管回应，B=20；属智库研讨而非具体监管动作，产业可借鉴性中性 E=5；中文世界报道稀少 F=7。"
+          },
+          {
+            "id": 3403,
+            "url": "https://fpf.org/blog/rock-paper-privacy-when-data-protection-meets-minor-protection-in-the-eu-kids-act/",
+            "title": "Rock, Paper, Privacy? When Data Protection Meets Minor Protection in the EU KIDS Act",
+            "title_cn": "欧盟 KIDS 法案：数据保护与未成年人保护的交叉",
+            "summary": "The European Commission’s recently proposed EU KIDS Act has brought minor protection to the forefront of digital policy discussions in Brussels. Recognizing that minors face particular risks and challenges when accessing social networking and other digital services, the draft law is aimed at harmonizing the EU’s approach to protecting children in digital spaces.&#160; Following a [&#8230;]",
+            "source_name": "Future of Privacy Forum",
+            "source_tier": "A",
+            "published_at": "2026-12-18T14:52:44+00:00",
+            "score_a": 28,
             "score_b": 15,
             "score_c": 12,
             "score_d": 3,
-            "score_e": 7,
-            "score_f": 7,
-            "total_score": 64,
-            "fingerprint": "EU-Digital-Omnibus-GDPR-ePrivacy-2027",
-            "anxiety_hits": [],
+            "score_e": 8,
+            "score_f": 8,
+            "total_score": 74,
+            "fingerprint": "EU-KIDS-Act-minor-protection-data-privacy-2026-12",
+            "anxiety_hits": [
+              "未成年人极端事件"
+            ],
             "maturity_stage": "讨论立法期",
             "content_type": "opinion_analysis",
-            "reason": "文章分析欧盟数字综合提案对 GDPR 与 ePrivacy 指令的修订，属于数据与隐私治理（T3）主题，部分对齐；提案处于讨论立法阶段，B=15；律所解读具一定借鉴价值，E=7；中文世界报道有限，F=7。"
+            "reason": "欧委会提出 EU KIDS Act 草案，核心议题为未成年人数字保护与数据保护交叉，深度对齐 T5 未成年人网络保护，并部分涉及 T3 数据与隐私；命中未成年人相关关切议题。属立法草案阶段，B=15；欧盟做法具借鉴价值，E=8；中文世界报道稀少，F=8。"
           },
           {
-            "id": 3399,
-            "url": "https://kill-the-newsletter.com/feeds/3yjfc4v17nj9t1yrkhnx/entries/7lpo09ezxfp8po97yzmcmhkmhkj4vu5uyy347e4r.html",
-            "title": "Join us for the second installment of ‘The Edge Dialogues’ with Alvaro Bedoya",
-            "title_cn": "Tech Policy Press 举办隐私与 AI 劳动议题对话活动",
-            "summary": "96 Join us for the second installment of ‘The Edge Dialogues’ with Alvaro Bedoya View in browser Why has labor so often&#160;been treated as an afterthought in debates over privacy, competition and AI? What would tech policy look like if workers had a real seat at the table? On January 14, Tech Policy Press and The Privacy Center at Georgetown Law ask who owns the future of work in the AI era – and who is organizing to change it. Join us for the second installment of ‘The Edge Dialogues,’ featuring special guest Alvaro Bedoya , former Federal Trade Commissioner and current senior adviser at th",
-            "source_name": "TechPolicy Press (KtN)",
+            "id": 3406,
+            "url": "https://www.politico.eu/article/eu-ai-risks-new-finance-watchdog-boss-warning/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+            "title": "EU can’t be ‘kept in the dark’ about AI risks, new finance watchdog boss warns",
+            "title_cn": "欧盟金融监管新负责人警告 AI 风险不可蒙在鼓里",
+            "summary": "”To state that we are fully prepared would be an overstatement,” Carlo Comporti said.",
+            "source_name": "Politico EU Tech",
+            "source_tier": "B",
+            "published_at": "2026-12-18T17:42:50+00:00",
+            "score_a": 22,
+            "score_b": 20,
+            "score_c": 8,
+            "score_d": 3,
+            "score_e": 5,
+            "score_f": 7,
+            "total_score": 65,
+            "fingerprint": "EU-AI-risk-finance-watchdog-warning-2026-12",
+            "anxiety_hits": [],
+            "maturity_stage": "风险冒头期",
+            "content_type": "opinion_analysis",
+            "reason": "文章主体是欧盟金融监管机构新任负责人就 AI 风险发出警告，称监管方不应被蒙在鼓里、准备不足，属 AI 治理（T1）核心议题，但聚焦金融领域 AI 风险，未命中具体关切议题。A1=22，A2=0 → A=22；属风险冒头期（首次公开警告、无具体监管动作）B=20；产业可借鉴性中性 E=5；中文世界报道稀少 F=7。"
+          }
+        ],
+        "pool": [
+          {
+            "id": 3404,
+            "url": "https://fpf.org/blog/demonstrating-the-business-value-of-privacy/",
+            "title": "Demonstrating the Business Value of Privacy",
+            "title_cn": "FPF 探讨隐私团队商业价值证明",
+            "summary": "For many privacy, AI, or data governance teams, competition for resources is acute.&#160; FPF’s Privacy Executives Network is filled with highly capable and experienced privacy executives who have contended with this challenge throughout their careers. Earlier this year, FPF convened a series of discussions with this group to look for themes and patterns and identify [&#8230;]",
+            "source_name": "Future of Privacy Forum",
             "source_tier": "A",
-            "published_at": "2026-12-17T20:39:52.794000+00:00",
-            "score_a": 12,
+            "published_at": "2026-12-18T14:14:04+00:00",
+            "score_a": 8,
             "score_b": 8,
             "score_c": 12,
             "score_d": 3,
             "score_e": 5,
             "score_f": 7,
-            "total_score": 47,
-            "fingerprint": "TechPolicyPress-EdgeDialogues-Bedoya-Labor-Privacy-AI-2026-12",
+            "total_score": 43,
+            "fingerprint": "FPF-privacy-business-value-executives-2026-12",
             "anxiety_hits": [],
             "maturity_stage": "规则成形期",
             "content_type": "opinion_analysis",
-            "reason": "KtN 邮件主体是活动推广（线上对话报名），议题为隐私、竞争与 AI 辩论中劳动者角色，仅部分对齐 T1/T3，属营销型评论内容。按 KtN 反营销规则：content_type=opinion_analysis，A1=12（部分对齐但非事实动态），B=8（规则成形期评论），E=5（中性），F=7（中文世界无报道）。"
-          },
-          {
-            "id": 3389,
-            "url": "https://epic.org/epic-2026-policy-tracker/",
-            "title": "EPIC 2026 Policy Tracker",
-            "title_cn": "EPIC 发布 2026 年政策追踪汇总",
-            "summary": "",
-            "source_name": "EPIC",
-            "source_tier": "C",
-            "published_at": "2026-12-17T17:57:18+00:00",
-            "score_a": 12,
-            "score_b": 8,
-            "score_c": 5,
-            "score_d": 3,
-            "score_e": 5,
-            "score_f": 7,
-            "total_score": 40,
-            "fingerprint": "EPIC-2026-Policy-Tracker",
-            "anxiety_hits": [],
-            "maturity_stage": "规则成形期",
-            "content_type": "opinion_analysis",
-            "reason": "EPIC 2026 政策追踪页汇总隐私、AI 与平台治理议题，部分对齐 T1/T2/T3，但属聚合索引而非具体监管动态，无单一议题深度。A1=12，无明确关切议题加分；B=8（规则成形期综述）；E=5 中性；F=7 中文世界报道稀少。"
+            "reason": "文章主体是隐私高管网络关于如何向企业证明隐私团队商业价值的讨论总结，属隐私治理实践/管理议题，仅轻度对齐数据与隐私主题（T1-T5 中的 T3），无具体立法、执法或官方文件动作，也未命中任何关切议题。A1=8、A2=0 → A=8；内容为成熟议题的经验讨论，B=8；产业可借鉴性中性 E=5；中文世界无相关报道 F=7。"
           }
-        ],
-        "pool": []
+        ]
       }
     },
     "72h": {
       "facts": {
         "top3": [
           {
-            "id": 3374,
-            "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law",
-            "title": "FTC Will Require Google to Pay Record $1 Billion to Settle Charges it Violated Children’s Privacy Law by Turning its Gemini Service on by Default for Children",
-            "title_cn": "FTC 要求谷歌支付 10 亿美元和解未成年人隐私指控",
-            "summary": "Order blocks Google from requiring children to interact with a Gemini-powered chatbot to access Google Search Google will pay a record $1 billion to settle Federal Trade Commission charges that the company turned its super intelligence-powered Gemini chatbot and search services on by default without clearly notifying or obtaining the parents’ consent—despite promises that parents could control their children’s access. View Press Release",
-            "source_name": "FTC",
-            "source_tier": "S",
-            "published_at": "2026-12-16T12:00:00+00:00",
-            "score_a": 30,
-            "score_b": 3,
-            "score_c": 15,
-            "score_d": 9,
-            "score_e": 8,
-            "score_f": 7,
-            "total_score": 72,
-            "fingerprint": "FTC-Google-Gemini-Children-Privacy-1B-Settlement-2026-12",
-            "anxiety_hits": [
-              "未成年人极端事件"
-            ],
-            "maturity_stage": "落地执行期",
-            "content_type": "fact_enforcement",
-            "reason": "FTC 对 Google 处以 10 亿美元和解，指控其未经家长同意默认向未成年人开启 Gemini 聊天机器人与搜索服务，并禁止强制儿童与 AI 聊天机器人交互以使用搜索。主题深度对齐未成年人网络保护（T5）与 AI 治理（T1），命中未成年人相关关切议题。A1=25，A2=5 → A=30；属已执法和解，B=3；美国监管执法做法具借鉴意义，E=8；中文世界尚无报道，F=7。"
-          },
-          {
             "id": 3391,
             "url": "https://fpf.org/blog/the-state-of-state-ai-legislative-approaches-to-ai-in-2026/",
             "title": "The State of State AI: Legislative Approaches to AI in 2026",
@@ -265,6 +179,30 @@
             "maturity_stage": "讨论立法期",
             "content_type": "fact_official_doc",
             "reason": "FPF 发布 2026 年美国州级 AI 立法年度综述，主体为各州 AI 法案的提出、通过情况梳理，深度对齐 AI 治理（T1）。A1=22（核心议题但为综述性梳理），A2=2（提及选举场景但非 deepfake 选举干预核心）；立法讨论期 B=15；美国州级立法经验对国内有参考价值 E=8；中文世界报道零星 F=7。"
+          },
+          {
+            "id": 3402,
+            "url": "https://fpf.org/press-releases/new-fpf-report-examines-state-ai-legislative-landscape-whats-ahead-in-2027/",
+            "title": "New FPF Report Examines State AI Legislative Landscape & What’s Ahead in 2027",
+            "title_cn": "FPF 发布州级 AI 立法态势年度报告",
+            "summary": "New analysis looks at policy trends, including a bipartisan interest in chatbots and how states are shifting to distinct regulatory models, along with federal-state dynamics WASHINGTON, D.C. – The Future of Privacy Forum (FPF), a global non-profit focused on data protection, AI, and emerging technologies, today released the 2026 version of the annual State of [&#8230;]",
+            "source_name": "Future of Privacy Forum",
+            "source_tier": "A",
+            "published_at": "2026-12-18T16:37:38+00:00",
+            "score_a": 22,
+            "score_b": 15,
+            "score_c": 12,
+            "score_d": 3,
+            "score_e": 7,
+            "score_f": 8,
+            "total_score": 67,
+            "fingerprint": "FPF-State-AI-Legislative-Landscape-Report-2026",
+            "anxiety_hits": [
+              "未成年人极端事件"
+            ],
+            "maturity_stage": "讨论立法期",
+            "content_type": "fact_official_doc",
+            "reason": "FPF 发布年度州级 AI 立法态势报告，主体属 AI 治理（T1），涉及聊天机器人监管与州级监管模式分化，部分命中未成年人/AI 陪伴关切议题。A1=19（报告为态势综述而非单一核心立法动作），A2=3 → A=22；报告聚焦各州拟议与推进中的立法，属讨论立法期 B=15；产业可借鉴 E=7；中文世界报道稀少 F=8。"
           },
           {
             "id": 3394,
@@ -292,6 +230,30 @@
           }
         ],
         "pool": [
+          {
+            "id": 3407,
+            "url": "https://kill-the-newsletter.com/feeds/0t72e882tjox9e1mztov/entries/470gxlj7zwhr2wkpqfuymmd7xt38ehe42weetwuj.html",
+            "title": "New from DataGuidance collections | Updates on your personalised collections! 96 Updates on your personalised collections from DataGuidance ​﻿ Updates on your personalised collections! DG Collections | December 18, 2…",
+            "title_cn": "48州总检察长在Character.AI出售中取得AI安全承诺",
+            "summary": "Updates on your personalised collections! 96 Updates on your personalised collections from DataGuidance ​﻿ Updates on your personalised collections! DG Collections | December 18, 2026 Hi sun, Here are the most recent additions to your collections: COLLECTION 1 My Bookmarks USA: Coalition of 48 attorneys general secures privacy and AI safety protections in Character.AI bankruptcy sale A coalition of 48 attorneys general secured privacy and AI safety protections in Smirks & Pangs’ proposed purchase of Character.AI. Read Now Save for Later Canada: OPC launches investigation into data breach at Be",
+            "source_name": "DataGuidance (KtN)",
+            "source_tier": "A",
+            "published_at": "2026-12-18T16:25:32.984000+00:00",
+            "score_a": 22,
+            "score_b": 15,
+            "score_c": 12,
+            "score_d": 3,
+            "score_e": 7,
+            "score_f": 7,
+            "total_score": 66,
+            "fingerprint": "US-AG-CharacterAI-Bankruptcy-Privacy-AISafety-2026-12",
+            "anxiety_hits": [
+              "未成年人极端事件"
+            ],
+            "maturity_stage": "风险冒头期",
+            "content_type": "fact_enforcement",
+            "reason": "KtN 邮件主议题为美国 48 州总检察长在 Character.AI 破产出售中取得隐私与 AI 安全保护承诺，深度对齐 AI 治理（T1）与未成年人网络保护（T5），涉及 AI 陪伴类产品风险，命中未成年人极端事件关切。属讨论/谈判阶段（拟议交易中的保护条件），B=15；产业可借鉴 E=7；中文世界报道稀少 F=7。"
+          },
           {
             "id": 3400,
             "url": "https://kill-the-newsletter.com/feeds/4n2ehrjdddcz86rcari4/entries/awry4bfnth26i9piqvs4ig8y09wtheiemwzc6g9r.html",
@@ -335,52 +297,6 @@
             "maturity_stage": "讨论立法期",
             "content_type": "fact_official_doc",
             "reason": "文章报道四州总检察长主张援引既有过失、公共妨害等法律规制前沿 AI 开发，属 AI 治理（T1）核心议题，深度对齐；A1=25，无高权重关切议题命中，A2=0。议题处于讨论立法期（以既有法律替代新立法的路径辩论），B=15。美国州级执法路径对国内有参考价值，E=8；中文世界报道稀少，F=8。"
-          },
-          {
-            "id": 3366,
-            "url": "https://kill-the-newsletter.com/feeds/0t72e882tjox9e1mztov/entries/9k18bs4pmndyyn9q0emhj4hpk0ui0suozm5ie583.html",
-            "title": "New from DataGuidance collections | Updates on your personalised collections! 96 Updates on your personalised collections from DataGuidance ​﻿ Updates on your personalised collections! DG Collections | December 15, 2…",
-            "title_cn": "美参议员拟提《前沿模型可见性法案》",
-            "summary": "Updates on your personalised collections! 96 Updates on your personalised collections from DataGuidance ​﻿ Updates on your personalised collections! DG Collections | December 15, 2026 Hi sun, Here are the most recent additions to your collections: COLLECTION 1 My Bookmarks USA: Senators introduce Frontier Model Visibility Act Senators Jim Banks and Andy Kim announced plans to introduce a bill requiring certain frontier model developers to report national security risks. Read Now Save for Later Illinois: SB 2909 restricting AI in teacher evaluations takes effect January 1, 2027 Illinois SB 2909",
-            "source_name": "DataGuidance (KtN)",
-            "source_tier": "A",
-            "published_at": "2026-12-15T16:20:08.391000+00:00",
-            "score_a": 22,
-            "score_b": 15,
-            "score_c": 12,
-            "score_d": 3,
-            "score_e": 5,
-            "score_f": 7,
-            "total_score": 64,
-            "fingerprint": "US-Frontier-Model-Visibility-Act-2026-12",
-            "anxiety_hits": [],
-            "maturity_stage": "讨论立法期",
-            "content_type": "fact_legislative",
-            "reason": "KtN 邮件摘要主议题为美国参议员拟提出《前沿模型可见性法案》，要求前沿模型开发者报告国家安全风险，属 AI 治理（T1）核心议题，A1=22；未命中高权重关切议题，A2=0。法案处于拟提出阶段，B=15。产业可借鉴性中性，E=5；中文世界尚无报道，F=7。摘要另含伊利诺伊州 SB 2909 教师评价 AI 限制条款，但主议题取权重更高者。"
-          },
-          {
-            "id": 3353,
-            "url": "https://www.insideprivacy.com/artificial-intelligence/cisa-and-fbi-issue-alerts-on-malicious-use-of-agentic-ai-frameworks/",
-            "title": "CISA and FBI Issue Alerts on Malicious Use of Agentic AI Frameworks",
-            "title_cn": "CISA 与 FBI 就 AI Agent 恶意利用发布警报",
-            "summary": "In response to recent changes in the cybersecurity threat landscape, two federal agencies recently issued alerts warning that threat actors are using AI agents to automate cyberattacks, and CISA has continued to update its related guidance in the weeks since. On November 30, 2026, the Cybersecurity and Infrastructure Security Agency (“CISA”) released an alert, Defending... Continue Reading…",
-            "source_name": "Inside Privacy (Covington)",
-            "source_tier": "A",
-            "published_at": "2026-12-15T16:35:41+00:00",
-            "score_a": 25,
-            "score_b": 8,
-            "score_c": 12,
-            "score_d": 3,
-            "score_e": 7,
-            "score_f": 8,
-            "total_score": 63,
-            "fingerprint": "CISA-FBI-Agentic-AI-Cyberattack-Alert-2026-11",
-            "anxiety_hits": [
-              "Agent 等新形态"
-            ],
-            "maturity_stage": "规则成形期",
-            "content_type": "fact_official_doc",
-            "reason": "CISA 与 FBI 发布警报，指出威胁行为者利用 AI agent 自动化网络攻击，并更新相关指引，主题深度对齐 AI 治理（T1）中的 Agent 治理与基础模型安全，命中「Agent 等新形态」关切议题。A1=20，A2=5 → A=25；属监管机构已发布指引的规则成形期，B=8；美国联邦机构指引对国内有参考价值，E=7；中文世界尚无系统报道，F=8。"
           },
           {
             "id": 3398,
@@ -477,28 +393,6 @@
             "reason": "欧委会依据 DSA 对 TikTok 处以 19 亿欧元罚款，并责令关闭无限滚动与默认自动播放，属平台治理（T2）核心议题，同时涉及未成年人成瘾性设计（T5），主题深度对齐。A1=22，A2=3（未成年人相关）→ A=25；已进入执法处罚阶段，B=3；欧盟执法做法具借鉴意义，E=8；中文世界报道有限，F=7。"
           },
           {
-            "id": 3354,
-            "url": "https://www.insideprivacy.com/state-privacy/colorado-adopts-admt-rules-key-requirements-for-deployers-and-developers-of-admt/",
-            "title": "Colorado Adopts ADMT Rules: Key Requirements for Deployers and Developers of ADMT",
-            "title_cn": "科罗拉多州通过 ADMT 实施细则",
-            "summary": "On November 19, 2026, the Colorado Department of Law adopted rules to clarify and implement SB 26-189, Colorado’s law governing automated decision-making technology (“ADMT”) used in consequential decisions. SB 26-189 was signed into law in May 2026, to repeal and replace Colorado’s 2024 Artificial Intelligence Act (see our prior blog posts here and here for... Continue Reading…",
-            "source_name": "Inside Privacy (Covington)",
-            "source_tier": "A",
-            "published_at": "2026-12-15T16:28:14+00:00",
-            "score_a": 22,
-            "score_b": 8,
-            "score_c": 12,
-            "score_d": 3,
-            "score_e": 7,
-            "score_f": 8,
-            "total_score": 60,
-            "fingerprint": "US-CO-ADMT-Rules-SB26-189-2026-11",
-            "anxiety_hits": [],
-            "maturity_stage": "规则成形期",
-            "content_type": "fact_legislative",
-            "reason": "科罗拉多州司法部通过 ADMT 实施细则，落实 SB 26-189 对重大决策中自动化决策技术的监管，主题深度对齐 AI 治理（T1）。A1=22（核心议题但属州级实施规则），无高权重关切议题命中，A2=0 → A=22；规则已通过属规则成形期 B=8；美国州级 AI 执法细则对国内有参考价值 E=7；中文世界报道稀少 F=8。"
-          },
-          {
             "id": 3388,
             "url": "https://epic.org/massachusetts-governor-signs-social-media-bill-that-combats-manipulative-design-makes-schools-phone-free-next-should-be-data-privacy/",
             "title": "Massachusetts Governor Signs Social Media Bill that Combats Manipulative Design, Makes Schools Phone-Free. Next Should Be Data Privacy.",
@@ -521,28 +415,6 @@
             "maturity_stage": "规则成形期",
             "content_type": "fact_legislative",
             "reason": "马萨诸塞州州长签署针对社交媒体操纵性设计、强制校园无手机的法案，深度对齐未成年人网络保护（T5）与平台治理（T2），命中未成年人相关关切议题。A1=22，A2=3，A=25；法案已签署属规则成形期 B=8；州级立法对国内有借鉴价值 E=8；中文世界报道稀少 F=7。"
-          },
-          {
-            "id": 3364,
-            "url": "https://www.theregister.com/security/2026/12/15/apple-delays-watch-features-that-overheard-more-than-wearers-bargained-for/5316696",
-            "title": "Apple delays Watch features that overheard more than wearers bargained for",
-            "title_cn": "Apple 因隐私审查推迟 Watch 录音功能",
-            "summary": "Siri Recap and Live Rewind remain in beta as New Hampshire reviews consent and privacy concerns",
-            "source_name": "The Register",
-            "source_tier": "C",
-            "published_at": "2026-12-15T15:46:00+00:00",
-            "score_a": 20,
-            "score_b": 15,
-            "score_c": 5,
-            "score_d": 3,
-            "score_e": 5,
-            "score_f": 7,
-            "total_score": 55,
-            "fingerprint": "Apple-Watch-Siri-Recap-Live-Rewind-consent-privacy-NH-2026-12",
-            "anxiety_hits": [],
-            "maturity_stage": "风险冒头期",
-            "content_type": "fact_enforcement",
-            "reason": "文章主体为 Apple 因新罕布什尔州审查同意与隐私问题而推迟 Watch 的 Siri Recap 与 Live Rewind 功能，属数据与隐私主题（T3）的深度对齐，涉及可穿戴设备持续录音的同意与隐私风险；A1=20，无高权重关切议题命中，A2=0 → A=20。州层面审查属讨论立法期，B=15。海外做法可作参考但非直接借鉴，E=5。中文世界报道零星，F=7。"
           },
           {
             "id": 3375,
@@ -591,28 +463,6 @@
             "reason": "四州总检察长联合起诉 OpenAI、Anthropic 等前沿 AI 实验室，指控其未能管理高风险 AI，属 AI 治理（T1）核心议题，深度对齐。诉讼已提起，属落地执行期 B=3；美国州级执法路径对国内有参考价值 E=7；中文世界尚无报道 F=8。未命中任何一票否决。"
           },
           {
-            "id": 3352,
-            "url": "https://fpf.org/blog/fpf-releases-report-on-emerging-trends-for-data-protection-enforcement-in-latin-america/",
-            "title": "FPF releases report on Emerging Trends for Data Protection Enforcement in Latin America",
-            "title_cn": "FPF 发布拉美数据保护执法趋势报告",
-            "summary": "Author: Francia Pietrasanta This report examines selected data protection decisions and enforcement actions from Argentina, Brazil, Chile, Colombia, Ecuador, and Peru to show how data protection obligations have been interpreted, tested, and enforced in practice across several jurisdictions in Latin America.&#160; Regulators in Latin America are increasingly shifting focus from basic inquiry into whether covered [&#8230;]",
-            "source_name": "Future of Privacy Forum",
-            "source_tier": "A",
-            "published_at": "2026-12-15T22:10:12+00:00",
-            "score_a": 20,
-            "score_b": 3,
-            "score_c": 12,
-            "score_d": 3,
-            "score_e": 5,
-            "score_f": 7,
-            "total_score": 50,
-            "fingerprint": "LatAm-DataProtection-Enforcement-Trends-Report-2026-12",
-            "anxiety_hits": [],
-            "maturity_stage": "落地执行期",
-            "content_type": "fact_official_doc",
-            "reason": "FPF 发布拉美六国数据保护执法决定与趋势报告，主题属数据与隐私（T3），但为区域性执法综述，未命中具体关切议题，A1=20、A2=0；内容聚焦已发生的执法决定，属落地执行期 B=3；对国内借鉴意义中性 E=5；中文世界报道稀少 F=7。"
-          },
-          {
             "id": 3369,
             "url": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/",
             "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
@@ -635,11 +485,127 @@
             "maturity_stage": "落地执行期",
             "content_type": "fact_enforcement",
             "reason": "Meta 在 180 亿美元和解后推出青少年安全功能（15 分钟休息提醒、每日两小时上限），深度对齐未成年人网络保护（T5），并命中未成年人相关关切议题。A1=20，A2=3，A=23；属和解后的落地执行阶段，B=3；平台自律措施对国内有参考价值，E=7；中文世界报道有限，F=7。"
+          },
+          {
+            "id": 3390,
+            "url": "https://epic.org/epic-filed-12-amicus-briefs-in-2026-pushing-back-on-dojs-illegal-voter-data-demands/",
+            "title": "EPIC Filed 12 Amicus Briefs in 2026 Pushing Back on DOJ’s Illegal Voter Data Demands",
+            "title_cn": "EPIC 提交 12 份意见书反对司法部索取选民数据",
+            "summary": "EPIC filed 12 friend-of-the-court briefs this year in 9 U.S. appellate courts urging courts to reject the Department of Justice’s unlawful demand for state voter rolls. EPIC’s briefs are part of our ongoing efforts to fight the administration’s illegal collection of state voter information, misuse of personal information, and attempted creation of national databanks.",
+            "source_name": "EPIC",
+            "source_tier": "C",
+            "published_at": "2026-12-17T17:16:42+00:00",
+            "score_a": 15,
+            "score_b": 3,
+            "score_c": 5,
+            "score_d": 3,
+            "score_e": 5,
+            "score_f": 7,
+            "total_score": 38,
+            "fingerprint": "EPIC-amicus-DOJ-voter-data-2026",
+            "anxiety_hits": [],
+            "maturity_stage": "落地执行期",
+            "content_type": "fact_enforcement",
+            "reason": "文章主体是 EPIC 就司法部索取州选民名册提起的 12 份法庭之友意见书，涉及政府非法收集个人数据与建立全国数据库，属数据与隐私主题（T3）的擦边对齐，但核心是选举数据与政府权力争议，非典型隐私立法议题，A1=15、A2=0。诉讼已进入上诉法院审理阶段，属落地执行期 B=3。美国国内诉讼做法借鉴意义中性 E=5；中文世界报道稀少 F=7。"
+          },
+          {
+            "id": 3381,
+            "url": "https://www.theregister.com/security/2026/12/17/hackers-net-liverpool-fc-fans-personal-data-in-yotpo-break-in/5317253",
+            "title": "Hackers net Liverpool FC fans' personal data in Yotpo break-in",
+            "title_cn": "Yotpo 遭入侵致利物浦球迷个人数据泄露",
+            "summary": "Wimbledon also hit as e-commerce outfit urges customers to rotate API keys",
+            "source_name": "The Register",
+            "source_tier": "C",
+            "published_at": "2026-12-17T11:43:00+00:00",
+            "score_a": 15,
+            "score_b": 3,
+            "score_c": 5,
+            "score_d": 3,
+            "score_e": 5,
+            "score_f": 7,
+            "total_score": 38,
+            "fingerprint": "Yotpo-breach-Liverpool-fans-personal-data-2026-12",
+            "anxiety_hits": [],
+            "maturity_stage": "落地执行期",
+            "content_type": "fact_enforcement",
+            "reason": "电商平台 Yotpo 遭入侵致球迷个人数据泄露，属数据与隐私主题（T3）的部分对齐，但文章主体为安全事件报道而非监管动态，无立法或执法要素；A1=15，无关切议题命中 A2=0；事件已发生属落地执行期 B=3；产业可借鉴中性 E=5；中文世界报道零星 F=7。"
           }
         ]
       },
       "opinions": {
         "top3": [
+          {
+            "id": 3401,
+            "url": "https://fpf.org/blog/fpf-roundtable-looks-inside-ai-agents-to-map-privacy-risks-and-safeguards/",
+            "title": "FPF Roundtable Looks Inside AI Agents to Map Privacy Risks and Safeguards",
+            "title_cn": "FPF 圆桌探讨 AI Agent 数据流隐私风险",
+            "summary": "On December 15, 2026, the FPF Center for Artificial Intelligence held the second session of its four-part virtual roundtable series on agentic AI. In this roundtable, Agentic Data Flows: A Closer Look at Data Realities, Risks, and Safeguards, guest experts looked inside AI agents to trace how data moves through their components and memory. They [&#8230;]",
+            "source_name": "Future of Privacy Forum",
+            "source_tier": "A",
+            "published_at": "2026-12-18T19:39:51+00:00",
+            "score_a": 22,
+            "score_b": 20,
+            "score_c": 12,
+            "score_d": 9,
+            "score_e": 5,
+            "score_f": 7,
+            "total_score": 75,
+            "fingerprint": "FPF-Agentic-AI-Privacy-PETs-Roundtable-2026-10",
+            "anxiety_hits": [
+              "Agent 等新形态"
+            ],
+            "maturity_stage": "风险冒头期",
+            "content_type": "opinion_analysis",
+            "reason": "FPF 举办 agentic AI 数据流圆桌，梳理 AI Agent 组件与记忆中的数据流动及隐私风险，属 AI 治理（T1）与数据隐私（T3）交叉议题，命中 Agent 等新形态关切。议题处于风险冒头期，尚无监管回应，B=20；属智库研讨而非具体监管动作，产业可借鉴性中性 E=5；中文世界报道稀少 F=7。"
+          },
+          {
+            "id": 3403,
+            "url": "https://fpf.org/blog/rock-paper-privacy-when-data-protection-meets-minor-protection-in-the-eu-kids-act/",
+            "title": "Rock, Paper, Privacy? When Data Protection Meets Minor Protection in the EU KIDS Act",
+            "title_cn": "欧盟 KIDS 法案：数据保护与未成年人保护的交叉",
+            "summary": "The European Commission’s recently proposed EU KIDS Act has brought minor protection to the forefront of digital policy discussions in Brussels. Recognizing that minors face particular risks and challenges when accessing social networking and other digital services, the draft law is aimed at harmonizing the EU’s approach to protecting children in digital spaces.&#160; Following a [&#8230;]",
+            "source_name": "Future of Privacy Forum",
+            "source_tier": "A",
+            "published_at": "2026-12-18T14:52:44+00:00",
+            "score_a": 28,
+            "score_b": 15,
+            "score_c": 12,
+            "score_d": 3,
+            "score_e": 8,
+            "score_f": 8,
+            "total_score": 74,
+            "fingerprint": "EU-KIDS-Act-minor-protection-data-privacy-2026-12",
+            "anxiety_hits": [
+              "未成年人极端事件"
+            ],
+            "maturity_stage": "讨论立法期",
+            "content_type": "opinion_analysis",
+            "reason": "欧委会提出 EU KIDS Act 草案，核心议题为未成年人数字保护与数据保护交叉，深度对齐 T5 未成年人网络保护，并部分涉及 T3 数据与隐私；命中未成年人相关关切议题。属立法草案阶段，B=15；欧盟做法具借鉴价值，E=8；中文世界报道稀少，F=8。"
+          },
+          {
+            "id": 3406,
+            "url": "https://www.politico.eu/article/eu-ai-risks-new-finance-watchdog-boss-warning/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+            "title": "EU can’t be ‘kept in the dark’ about AI risks, new finance watchdog boss warns",
+            "title_cn": "欧盟金融监管新负责人警告 AI 风险不可蒙在鼓里",
+            "summary": "”To state that we are fully prepared would be an overstatement,” Carlo Comporti said.",
+            "source_name": "Politico EU Tech",
+            "source_tier": "B",
+            "published_at": "2026-12-18T17:42:50+00:00",
+            "score_a": 22,
+            "score_b": 20,
+            "score_c": 8,
+            "score_d": 3,
+            "score_e": 5,
+            "score_f": 7,
+            "total_score": 65,
+            "fingerprint": "EU-AI-risk-finance-watchdog-warning-2026-12",
+            "anxiety_hits": [],
+            "maturity_stage": "风险冒头期",
+            "content_type": "opinion_analysis",
+            "reason": "文章主体是欧盟金融监管机构新任负责人就 AI 风险发出警告，称监管方不应被蒙在鼓里、准备不足，属 AI 治理（T1）核心议题，但聚焦金融领域 AI 风险，未命中具体关切议题。A1=22，A2=0 → A=22；属风险冒头期（首次公开警告、无具体监管动作）B=20；产业可借鉴性中性 E=5；中文世界报道稀少 F=7。"
+          }
+        ],
+        "pool": [
           {
             "id": 3377,
             "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
@@ -685,32 +651,6 @@
             "reason": "文章分析欧盟数字综合提案对 GDPR 与 ePrivacy 指令的修订，属于数据与隐私治理（T3）主题，部分对齐；提案处于讨论立法阶段，B=15；律所解读具一定借鉴价值，E=7；中文世界报道有限，F=7。"
           },
           {
-            "id": 3358,
-            "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
-            "title": "A new kind of cyberattack is targeting coding agents",
-            "title_cn": "新型网络攻击瞄准编码 AI Agent",
-            "summary": "The virus works by altering a target's configuration files, which are read every time an AI agent begins a session.",
-            "source_name": "TechCrunch",
-            "source_tier": "C",
-            "published_at": "2026-12-15T20:49:47+00:00",
-            "score_a": 18,
-            "score_b": 20,
-            "score_c": 5,
-            "score_d": 3,
-            "score_e": 5,
-            "score_f": 7,
-            "total_score": 58,
-            "fingerprint": "cyberattack-coding-agents-config-poisoning-2026-12",
-            "anxiety_hits": [
-              "Agent 等新形态"
-            ],
-            "maturity_stage": "风险冒头期",
-            "content_type": "opinion_analysis",
-            "reason": "报道针对编码 AI Agent 的新型攻击手法（篡改配置文件），属 AI 治理主题下的 Agent 安全风险，部分对齐 T1；命中 Agent 等新形态关切议题。风险首次曝光、尚无监管回应，属风险冒头期。产业可借鉴性中性，中文世界报道稀少。"
-          }
-        ],
-        "pool": [
-          {
             "id": 3380,
             "url": "https://www.insideprivacy.com/surveillance/surveillance-pricing-toolkit-staying-ahead-of-the-curve/",
             "title": "Surveillance Pricing Toolkit: Staying Ahead of the Curve",
@@ -755,6 +695,28 @@
             "maturity_stage": "规则成形期",
             "content_type": "opinion_analysis",
             "reason": "KtN 邮件主体是活动推广（线上对话报名），议题为隐私、竞争与 AI 辩论中劳动者角色，仅部分对齐 T1/T3，属营销型评论内容。按 KtN 反营销规则：content_type=opinion_analysis，A1=12（部分对齐但非事实动态），B=8（规则成形期评论），E=5（中性），F=7（中文世界无报道）。"
+          },
+          {
+            "id": 3404,
+            "url": "https://fpf.org/blog/demonstrating-the-business-value-of-privacy/",
+            "title": "Demonstrating the Business Value of Privacy",
+            "title_cn": "FPF 探讨隐私团队商业价值证明",
+            "summary": "For many privacy, AI, or data governance teams, competition for resources is acute.&#160; FPF’s Privacy Executives Network is filled with highly capable and experienced privacy executives who have contended with this challenge throughout their careers. Earlier this year, FPF convened a series of discussions with this group to look for themes and patterns and identify [&#8230;]",
+            "source_name": "Future of Privacy Forum",
+            "source_tier": "A",
+            "published_at": "2026-12-18T14:14:04+00:00",
+            "score_a": 8,
+            "score_b": 8,
+            "score_c": 12,
+            "score_d": 3,
+            "score_e": 5,
+            "score_f": 7,
+            "total_score": 43,
+            "fingerprint": "FPF-privacy-business-value-executives-2026-12",
+            "anxiety_hits": [],
+            "maturity_stage": "规则成形期",
+            "content_type": "opinion_analysis",
+            "reason": "文章主体是隐私高管网络关于如何向企业证明隐私团队商业价值的讨论总结，属隐私治理实践/管理议题，仅轻度对齐数据与隐私主题（T1-T5 中的 T3），无具体立法、执法或官方文件动作，也未命中任何关切议题。A1=8、A2=0 → A=8；内容为成熟议题的经验讨论，B=8；产业可借鉴性中性 E=5；中文世界无相关报道 F=7。"
           },
           {
             "id": 3389,
@@ -858,6 +820,30 @@
         ],
         "pool": [
           {
+            "id": 3402,
+            "url": "https://fpf.org/press-releases/new-fpf-report-examines-state-ai-legislative-landscape-whats-ahead-in-2027/",
+            "title": "New FPF Report Examines State AI Legislative Landscape & What’s Ahead in 2027",
+            "title_cn": "FPF 发布州级 AI 立法态势年度报告",
+            "summary": "New analysis looks at policy trends, including a bipartisan interest in chatbots and how states are shifting to distinct regulatory models, along with federal-state dynamics WASHINGTON, D.C. – The Future of Privacy Forum (FPF), a global non-profit focused on data protection, AI, and emerging technologies, today released the 2026 version of the annual State of [&#8230;]",
+            "source_name": "Future of Privacy Forum",
+            "source_tier": "A",
+            "published_at": "2026-12-18T16:37:38+00:00",
+            "score_a": 22,
+            "score_b": 15,
+            "score_c": 12,
+            "score_d": 3,
+            "score_e": 7,
+            "score_f": 8,
+            "total_score": 67,
+            "fingerprint": "FPF-State-AI-Legislative-Landscape-Report-2026",
+            "anxiety_hits": [
+              "未成年人极端事件"
+            ],
+            "maturity_stage": "讨论立法期",
+            "content_type": "fact_official_doc",
+            "reason": "FPF 发布年度州级 AI 立法态势报告，主体属 AI 治理（T1），涉及聊天机器人监管与州级监管模式分化，部分命中未成年人/AI 陪伴关切议题。A1=19（报告为态势综述而非单一核心立法动作），A2=3 → A=22；报告聚焦各州拟议与推进中的立法，属讨论立法期 B=15；产业可借鉴 E=7；中文世界报道稀少 F=8。"
+          },
+          {
             "id": 3394,
             "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
             "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
@@ -904,6 +890,30 @@
             "maturity_stage": "讨论立法期",
             "content_type": "fact_official_doc",
             "reason": "法国拟限制15岁以下未成年人使用社交媒体，欧委会确认无需推迟，属未成年人网络保护（T5）核心议题，并涉及欧盟层面儿童在线保护规则协调。法案仍在立法进程中，B=15；该做法对国内有借鉴价值，E=8；中文世界报道有限，F=7。"
+          },
+          {
+            "id": 3407,
+            "url": "https://kill-the-newsletter.com/feeds/0t72e882tjox9e1mztov/entries/470gxlj7zwhr2wkpqfuymmd7xt38ehe42weetwuj.html",
+            "title": "New from DataGuidance collections | Updates on your personalised collections! 96 Updates on your personalised collections from DataGuidance ​﻿ Updates on your personalised collections! DG Collections | December 18, 2…",
+            "title_cn": "48州总检察长在Character.AI出售中取得AI安全承诺",
+            "summary": "Updates on your personalised collections! 96 Updates on your personalised collections from DataGuidance ​﻿ Updates on your personalised collections! DG Collections | December 18, 2026 Hi sun, Here are the most recent additions to your collections: COLLECTION 1 My Bookmarks USA: Coalition of 48 attorneys general secures privacy and AI safety protections in Character.AI bankruptcy sale A coalition of 48 attorneys general secured privacy and AI safety protections in Smirks & Pangs’ proposed purchase of Character.AI. Read Now Save for Later Canada: OPC launches investigation into data breach at Be",
+            "source_name": "DataGuidance (KtN)",
+            "source_tier": "A",
+            "published_at": "2026-12-18T16:25:32.984000+00:00",
+            "score_a": 22,
+            "score_b": 15,
+            "score_c": 12,
+            "score_d": 3,
+            "score_e": 7,
+            "score_f": 7,
+            "total_score": 66,
+            "fingerprint": "US-AG-CharacterAI-Bankruptcy-Privacy-AISafety-2026-12",
+            "anxiety_hits": [
+              "未成年人极端事件"
+            ],
+            "maturity_stage": "风险冒头期",
+            "content_type": "fact_enforcement",
+            "reason": "KtN 邮件主议题为美国 48 州总检察长在 Character.AI 破产出售中取得隐私与 AI 安全保护承诺，深度对齐 AI 治理（T1）与未成年人网络保护（T5），涉及 AI 陪伴类产品风险，命中未成年人极端事件关切。属讨论/谈判阶段（拟议交易中的保护条件），B=15；产业可借鉴 E=7；中文世界报道稀少 F=7。"
           },
           {
             "id": 3400,
@@ -994,28 +1004,6 @@
             "maturity_stage": "讨论立法期",
             "content_type": "fact_official_doc",
             "reason": "欧盟正讨论限制 AI 主导职场、确保人类保持控制权的措施，属 AI 治理（T1）核心议题，涉及 AI 在劳动场景中的自主决策与人类监督，部分命中 Agent 等新形态关切。处于讨论立法期，B=15；欧盟做法具借鉴意义，E=8；中文世界报道有限，F=8。"
-          },
-          {
-            "id": 3331,
-            "url": "https://kill-the-newsletter.com/feeds/3yjfc4v17nj9t1yrkhnx/entries/yps5xsj0ahzfctca70f5hqdmdkdbcjiqswzyyg2m.html",
-            "title": "Turf Wars Await Senate Democrats' Proposed Joint Committee on AI",
-            "title_cn": "参议院民主党提议设立AI联合委员会引地盘之争",
-            "summary": "96 Turf Wars Await Senate Democrats' Proposed Joint Committee on AI View in browser Top stories on Tech Policy Press Good morning! Last week, I had the opportunity to meet with Tech Policy Press contributors and readers in Berlin, where I attended a conference titled “Reporting the Machines – (Mis)Understanding Digital Sovereignty” hosted by Publix , an incredible facility that hosts journalists, media professionals and nonprofit organizations whose work is “dedicated to democracy and the public interest.” As part of the program , I spoke with Publix director Maria Exner about a range of topic",
-            "source_name": "TechPolicy Press (KtN)",
-            "source_tier": "A",
-            "published_at": "2026-12-13T16:44:59.663000+00:00",
-            "score_a": 22,
-            "score_b": 15,
-            "score_c": 12,
-            "score_d": 3,
-            "score_e": 5,
-            "score_f": 7,
-            "total_score": 64,
-            "fingerprint": "US-Senate-Democrats-Joint-Committee-AI-2026-12",
-            "anxiety_hits": [],
-            "maturity_stage": "讨论立法期",
-            "content_type": "fact_legislative",
-            "reason": "文章主议题为参议院民主党人提议设立AI联合委员会，属AI治理（T1）制度架构讨论，深度对齐主题但未命中具体关切议题。A1=22，A2=0 → A=22；处于提案/讨论立法期 B=15；E=5 中性；F=7 中文世界报道稀少。"
           },
           {
             "id": 3353,
@@ -1414,33 +1402,59 @@
             "maturity_stage": "落地执行期",
             "content_type": "fact_enforcement",
             "reason": "文章主体是 EPIC 就司法部索取州选民名册提起的 12 份法庭之友意见书，涉及政府非法收集个人数据与建立全国数据库，属数据与隐私主题（T3）的擦边对齐，但核心是选举数据与政府权力争议，非典型隐私立法议题，A1=15、A2=0。诉讼已进入上诉法院审理阶段，属落地执行期 B=3。美国国内诉讼做法借鉴意义中性 E=5；中文世界报道稀少 F=7。"
-          },
-          {
-            "id": 3381,
-            "url": "https://www.theregister.com/security/2026/12/17/hackers-net-liverpool-fc-fans-personal-data-in-yotpo-break-in/5317253",
-            "title": "Hackers net Liverpool FC fans' personal data in Yotpo break-in",
-            "title_cn": "Yotpo 遭入侵致利物浦球迷个人数据泄露",
-            "summary": "Wimbledon also hit as e-commerce outfit urges customers to rotate API keys",
-            "source_name": "The Register",
-            "source_tier": "C",
-            "published_at": "2026-12-17T11:43:00+00:00",
-            "score_a": 15,
-            "score_b": 3,
-            "score_c": 5,
-            "score_d": 3,
-            "score_e": 5,
-            "score_f": 7,
-            "total_score": 38,
-            "fingerprint": "Yotpo-breach-Liverpool-fans-personal-data-2026-12",
-            "anxiety_hits": [],
-            "maturity_stage": "落地执行期",
-            "content_type": "fact_enforcement",
-            "reason": "电商平台 Yotpo 遭入侵致球迷个人数据泄露，属数据与隐私主题（T3）的部分对齐，但文章主体为安全事件报道而非监管动态，无立法或执法要素；A1=15，无关切议题命中 A2=0；事件已发生属落地执行期 B=3；产业可借鉴中性 E=5；中文世界报道零星 F=7。"
           }
         ]
       },
       "opinions": {
         "top3": [
+          {
+            "id": 3401,
+            "url": "https://fpf.org/blog/fpf-roundtable-looks-inside-ai-agents-to-map-privacy-risks-and-safeguards/",
+            "title": "FPF Roundtable Looks Inside AI Agents to Map Privacy Risks and Safeguards",
+            "title_cn": "FPF 圆桌探讨 AI Agent 数据流隐私风险",
+            "summary": "On December 15, 2026, the FPF Center for Artificial Intelligence held the second session of its four-part virtual roundtable series on agentic AI. In this roundtable, Agentic Data Flows: A Closer Look at Data Realities, Risks, and Safeguards, guest experts looked inside AI agents to trace how data moves through their components and memory. They [&#8230;]",
+            "source_name": "Future of Privacy Forum",
+            "source_tier": "A",
+            "published_at": "2026-12-18T19:39:51+00:00",
+            "score_a": 22,
+            "score_b": 20,
+            "score_c": 12,
+            "score_d": 9,
+            "score_e": 5,
+            "score_f": 7,
+            "total_score": 75,
+            "fingerprint": "FPF-Agentic-AI-Privacy-PETs-Roundtable-2026-10",
+            "anxiety_hits": [
+              "Agent 等新形态"
+            ],
+            "maturity_stage": "风险冒头期",
+            "content_type": "opinion_analysis",
+            "reason": "FPF 举办 agentic AI 数据流圆桌，梳理 AI Agent 组件与记忆中的数据流动及隐私风险，属 AI 治理（T1）与数据隐私（T3）交叉议题，命中 Agent 等新形态关切。议题处于风险冒头期，尚无监管回应，B=20；属智库研讨而非具体监管动作，产业可借鉴性中性 E=5；中文世界报道稀少 F=7。"
+          },
+          {
+            "id": 3403,
+            "url": "https://fpf.org/blog/rock-paper-privacy-when-data-protection-meets-minor-protection-in-the-eu-kids-act/",
+            "title": "Rock, Paper, Privacy? When Data Protection Meets Minor Protection in the EU KIDS Act",
+            "title_cn": "欧盟 KIDS 法案：数据保护与未成年人保护的交叉",
+            "summary": "The European Commission’s recently proposed EU KIDS Act has brought minor protection to the forefront of digital policy discussions in Brussels. Recognizing that minors face particular risks and challenges when accessing social networking and other digital services, the draft law is aimed at harmonizing the EU’s approach to protecting children in digital spaces.&#160; Following a [&#8230;]",
+            "source_name": "Future of Privacy Forum",
+            "source_tier": "A",
+            "published_at": "2026-12-18T14:52:44+00:00",
+            "score_a": 28,
+            "score_b": 15,
+            "score_c": 12,
+            "score_d": 3,
+            "score_e": 8,
+            "score_f": 8,
+            "total_score": 74,
+            "fingerprint": "EU-KIDS-Act-minor-protection-data-privacy-2026-12",
+            "anxiety_hits": [
+              "未成年人极端事件"
+            ],
+            "maturity_stage": "讨论立法期",
+            "content_type": "opinion_analysis",
+            "reason": "欧委会提出 EU KIDS Act 草案，核心议题为未成年人数字保护与数据保护交叉，深度对齐 T5 未成年人网络保护，并部分涉及 T3 数据与隐私；命中未成年人相关关切议题。属立法草案阶段，B=15；欧盟做法具借鉴价值，E=8；中文世界报道稀少，F=8。"
+          },
           {
             "id": 3333,
             "url": "https://fpf.org/blog/legislative-restrictions-for-chatbots-in-mental-health-treatment-contexts/",
@@ -1465,6 +1479,30 @@
             "maturity_stage": "讨论立法期",
             "content_type": "opinion_analysis",
             "reason": "文章聚焦心理健康场景下 AI 聊天机器人的立法限制，深度对齐 AI 治理（T1）与未成年人网络保护（T5），并命中 AI 伴侣/自杀风险与 Agent 新形态两个关切议题。A1=22，A2=5，A=27；文章讨论立法限制，处于讨论立法期，B=15；美国立法经验对国内有借鉴价值，E=8；中文世界报道稀少，F=8。"
+          }
+        ],
+        "pool": [
+          {
+            "id": 3406,
+            "url": "https://www.politico.eu/article/eu-ai-risks-new-finance-watchdog-boss-warning/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+            "title": "EU can’t be ‘kept in the dark’ about AI risks, new finance watchdog boss warns",
+            "title_cn": "欧盟金融监管新负责人警告 AI 风险不可蒙在鼓里",
+            "summary": "”To state that we are fully prepared would be an overstatement,” Carlo Comporti said.",
+            "source_name": "Politico EU Tech",
+            "source_tier": "B",
+            "published_at": "2026-12-18T17:42:50+00:00",
+            "score_a": 22,
+            "score_b": 20,
+            "score_c": 8,
+            "score_d": 3,
+            "score_e": 5,
+            "score_f": 7,
+            "total_score": 65,
+            "fingerprint": "EU-AI-risk-finance-watchdog-warning-2026-12",
+            "anxiety_hits": [],
+            "maturity_stage": "风险冒头期",
+            "content_type": "opinion_analysis",
+            "reason": "文章主体是欧盟金融监管机构新任负责人就 AI 风险发出警告，称监管方不应被蒙在鼓里、准备不足，属 AI 治理（T1）核心议题，但聚焦金融领域 AI 风险，未命中具体关切议题。A1=22，A2=0 → A=22；属风险冒头期（首次公开警告、无具体监管动作）B=20；产业可借鉴性中性 E=5；中文世界报道稀少 F=7。"
           },
           {
             "id": 3377,
@@ -1509,9 +1547,7 @@
             "maturity_stage": "讨论立法期",
             "content_type": "opinion_analysis",
             "reason": "文章梳理美国针对老龄科技（AgeTech）与照护场景中健康数据、消费技术与 AI 的立法提案，属于数据与隐私（T3）与 AI 治理（T1）的交叉议题，部分对齐而非核心议题，A1=20；未命中高权重关切议题，A2=0。处于立法提案讨论阶段，B=15。智库分析对国内有参考价值，E=7；中文世界报道稀少，F=8。"
-          }
-        ],
-        "pool": [
+          },
           {
             "id": 3395,
             "url": "https://www.insideprivacy.com/artificial-intelligence/the-eu-digital-omnibus-key-issues-to-watch-in-2027/",
@@ -1625,30 +1661,6 @@
             "reason": "文章报道研究人员将 Predator 间谍软件的 0-day 漏洞来源指向一家美国供应商，并指出该软件在全球范围内造成严重的数字隐私侵害。该议题属于数据与隐私（T3）主题，涉及监控软件与隐私侵害，但并非直接针对监管立法或执法动态，因此主题对齐度为部分对齐（A1=18，A2=0）。文章处于风险冒头期（B=20），产业可借鉴性为中性（E=5），中文世界报道稀缺（F=7）。"
           },
           {
-            "id": 3336,
-            "url": "https://ainowinstitute.org/publications/research/same-gig-different-pay",
-            "title": "Same Gig, Different Pay: How Algorithmic Wage Experiments Destabilize Nursing",
-            "title_cn": "AI Now 研究：算法工资实验冲击护理零工",
-            "summary": "Published December 14, 2026 DOWNLOAD THE PDF → Key Findings Our first-of-its-kind research has found that Clipboard Health, one of the country’s largest gig nursing companies, offers healthcare workers different wages for the same shift, at the same facility, at nearly the same time. To generate these distinct wage offers, Clipboard Health uses a combination [&#8230;] The post Same Gig, Different Pay: How Algorithmic Wage Experiments Destabilize Nursing appeared first on AI Now Institute .",
-            "source_name": "AI Now",
-            "source_tier": "C",
-            "published_at": "2026-12-14T12:00:00+00:00",
-            "score_a": 18,
-            "score_b": 20,
-            "score_c": 5,
-            "score_d": 3,
-            "score_e": 5,
-            "score_f": 7,
-            "total_score": 58,
-            "fingerprint": "AI-Now-algorithmic-wage-experiments-gig-nursing-2026-12",
-            "anxiety_hits": [
-              "算法极化"
-            ],
-            "maturity_stage": "风险冒头期",
-            "content_type": "opinion_analysis",
-            "reason": "AI Now 发布研究报告，揭示 Clipboard Health 用算法对同一班次、同一机构给出不同工资报价，属算法定价/算法管理风险，部分对齐 AI 治理（T1）中的算法监管议题，A1=15；命中算法推荐/算法放大类关切议题，A2=3 → A=18。属学界首次披露的新风险、尚无监管回应，B=20。产业可借鉴性中性 E=5；中文世界尚无报道 F=7。"
-          },
-          {
             "id": 3380,
             "url": "https://www.insideprivacy.com/surveillance/surveillance-pricing-toolkit-staying-ahead-of-the-curve/",
             "title": "Surveillance Pricing Toolkit: Staying Ahead of the Curve",
@@ -1719,28 +1731,6 @@
             "reason": "文章报道针对恶意 AI Agent 行为的研究发现，属于 AI 治理（T1）中 Agent 治理的边缘议题，命中 Agent 等新形态关切；但主体为技术研究报道，监管角度薄弱，A1 给 10、A2 给 5，合计 A=12。风险冒头期 B=20；产业可借鉴性中性 E=5；中文世界报道稀少 F=7。"
           },
           {
-            "id": 3330,
-            "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
-            "title": "Claude users’ biggest request is AI safety",
-            "title_cn": "Claude 用户调查：最强烈诉求是 AI 安全",
-            "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
-            "source_name": "TechCrunch",
-            "source_tier": "C",
-            "published_at": "2026-12-13T19:33:17+00:00",
-            "score_a": 12,
-            "score_b": 20,
-            "score_c": 5,
-            "score_d": 3,
-            "score_e": 5,
-            "score_f": 7,
-            "total_score": 52,
-            "fingerprint": "Anthropic-Claude-user-survey-AI-safety-2026-12",
-            "anxiety_hits": [],
-            "maturity_stage": "风险冒头期",
-            "content_type": "opinion_analysis",
-            "reason": "Anthropic 对约 49 万 Claude 用户开展调查，用户最强烈的诉求是 AI 安全，属于企业用户调研而非监管动态。主题与 AI 治理（T1）轻度相关，仅涉及 AI 安全诉求的民间信号，未涉及具体法规、执法或标准，A1=12，无关切议题命中 A2=0。风险冒头期 B=20。产业可借鉴性中性 E=5。中文世界报道稀少 F=7。"
-          },
-          {
             "id": 3337,
             "url": "https://www.theregister.com/ai-and-ml/2026/12/15/pack-a-parachute-openai-skydive-aims-to-get-you-jumping-into-agentic-pc-ops/5316574",
             "title": "Pack a parachute: OpenAI Skydive aims to get you jumping into agentic PC ops",
@@ -1785,6 +1775,28 @@
             "maturity_stage": "规则成形期",
             "content_type": "opinion_analysis",
             "reason": "KtN 邮件主体是活动推广（线上对话报名），议题为隐私、竞争与 AI 辩论中劳动者角色，仅部分对齐 T1/T3，属营销型评论内容。按 KtN 反营销规则：content_type=opinion_analysis，A1=12（部分对齐但非事实动态），B=8（规则成形期评论），E=5（中性），F=7（中文世界无报道）。"
+          },
+          {
+            "id": 3404,
+            "url": "https://fpf.org/blog/demonstrating-the-business-value-of-privacy/",
+            "title": "Demonstrating the Business Value of Privacy",
+            "title_cn": "FPF 探讨隐私团队商业价值证明",
+            "summary": "For many privacy, AI, or data governance teams, competition for resources is acute.&#160; FPF’s Privacy Executives Network is filled with highly capable and experienced privacy executives who have contended with this challenge throughout their careers. Earlier this year, FPF convened a series of discussions with this group to look for themes and patterns and identify [&#8230;]",
+            "source_name": "Future of Privacy Forum",
+            "source_tier": "A",
+            "published_at": "2026-12-18T14:14:04+00:00",
+            "score_a": 8,
+            "score_b": 8,
+            "score_c": 12,
+            "score_d": 3,
+            "score_e": 5,
+            "score_f": 7,
+            "total_score": 43,
+            "fingerprint": "FPF-privacy-business-value-executives-2026-12",
+            "anxiety_hits": [],
+            "maturity_stage": "规则成形期",
+            "content_type": "opinion_analysis",
+            "reason": "文章主体是隐私高管网络关于如何向企业证明隐私团队商业价值的讨论总结，属隐私治理实践/管理议题，仅轻度对齐数据与隐私主题（T1-T5 中的 T3），无具体立法、执法或官方文件动作，也未命中任何关切议题。A1=8、A2=0 → A=8；内容为成熟议题的经验讨论，B=8；产业可借鉴性中性 E=5；中文世界无相关报道 F=7。"
           },
           {
             "id": 3389,
@@ -2013,30 +2025,6 @@
             "reason": "KtN 邮件主议题为爱尔兰 DPC 就 AI agent 与模型训练承诺发表声明，认定以私人对话训练 AI 模型不符合 GDPR，属数据与隐私（T3）与 AI 治理（T1）交叉议题，深度对齐。命中 Agent 新形态与训练数据两个关切议题。A1=18 A2=5 → A=23；监管机构表态与公司承诺监督处于讨论立法期 B=15；E=8；中文世界报道稀缺 F=7。"
           },
           {
-            "id": 3249,
-            "url": "https://epic.org/press-release-epic-and-design-it-for-us-release-2027-model-age-appropriate-design-code-2/",
-            "title": "PRESS RELEASE: EPIC and Design It For Us Release 2027 Model Age-Appropriate Design Code",
-            "title_cn": "EPIC 发布 2027 版年龄适配设计示范法",
-            "summary": "WASHINGTON, D.C. – Today, the Electronic Privacy Information Center (EPIC) and Design It For Us released the 2027 Model Age-Appropriate Design Code (AADC), an updated version of the model kids online safety bill EPIC first released early this year.&#160;&#160; The model AADC targets the root of much of the harm young people experience online: companies’ &#8230; Continued",
-            "source_name": "EPIC",
-            "source_tier": "C",
-            "published_at": "2026-12-03T19:39:40+00:00",
-            "score_a": 27,
-            "score_b": 15,
-            "score_c": 5,
-            "score_d": 6,
-            "score_e": 8,
-            "score_f": 9,
-            "total_score": 70,
-            "fingerprint": "US-Model-AADC-2027-EPIC-DesignItForUs",
-            "anxiety_hits": [
-              "未成年人极端事件"
-            ],
-            "maturity_stage": "讨论立法期",
-            "content_type": "fact_official_doc",
-            "reason": "EPIC 与 Design It For Us 发布 2027 版年龄适配设计示范法（Model AADC），属未成年人网络保护（T5）核心议题，深度对齐；命中未成年人极端事件关切议题。A1=22，A2=5 → A=27。示范立法文本属讨论立法期 B=15。美国示范法对国内未成年人模式/年龄核验有借鉴意义 E=8。中文世界无报道 F=9。"
-          },
-          {
             "id": 3391,
             "url": "https://fpf.org/blog/the-state-of-state-ai-legislative-approaches-to-ai-in-2026/",
             "title": "The State of State AI: Legislative Approaches to AI in 2026",
@@ -2107,28 +2095,28 @@
             "reason": "欧盟将亚马逊与微软云业务纳入《数字市场法》监管范围，主题深度对齐平台治理（T2），命中平台垄断关切议题。A1=20（核心议题但为指定/纳入动作而非新立法），A2=5 → A=25；规则成形期 B=8；欧盟做法对国内平台监管有借鉴意义 E=8；中文世界报道有限 F=7。"
           },
           {
-            "id": 3250,
-            "url": "https://epic.org/press-release-epic-and-design-it-for-us-release-2027-model-age-appropriate-design-code/",
-            "title": "PRESS RELEASE: EPIC and Design It For Us Release 2027 Model Age-Appropriate Design Code",
-            "title_cn": "EPIC 发布 2027 版年龄适配设计示范法",
-            "summary": "WASHINGTON, D.C. – Today, the Electronic Privacy Information Center (EPIC) and Design It For Us released the 2027 Model Age-Appropriate Design Code (AADC), an updated version of the model kids online safety bill EPIC first released early this year.&#160;&#160; The model AADC targets the root of much of the harm young people experience online: companies’ &#8230; Continued",
-            "source_name": "EPIC",
-            "source_tier": "C",
-            "published_at": "2026-12-03T17:45:00+00:00",
-            "score_a": 25,
+            "id": 3402,
+            "url": "https://fpf.org/press-releases/new-fpf-report-examines-state-ai-legislative-landscape-whats-ahead-in-2027/",
+            "title": "New FPF Report Examines State AI Legislative Landscape & What’s Ahead in 2027",
+            "title_cn": "FPF 发布州级 AI 立法态势年度报告",
+            "summary": "New analysis looks at policy trends, including a bipartisan interest in chatbots and how states are shifting to distinct regulatory models, along with federal-state dynamics WASHINGTON, D.C. – The Future of Privacy Forum (FPF), a global non-profit focused on data protection, AI, and emerging technologies, today released the 2026 version of the annual State of [&#8230;]",
+            "source_name": "Future of Privacy Forum",
+            "source_tier": "A",
+            "published_at": "2026-12-18T16:37:38+00:00",
+            "score_a": 22,
             "score_b": 15,
-            "score_c": 5,
-            "score_d": 6,
-            "score_e": 8,
-            "score_f": 9,
-            "total_score": 68,
-            "fingerprint": "US-Model-AADC-2027-EPIC-DesignItForUs",
+            "score_c": 12,
+            "score_d": 3,
+            "score_e": 7,
+            "score_f": 8,
+            "total_score": 67,
+            "fingerprint": "FPF-State-AI-Legislative-Landscape-Report-2026",
             "anxiety_hits": [
               "未成年人极端事件"
             ],
             "maturity_stage": "讨论立法期",
             "content_type": "fact_official_doc",
-            "reason": "EPIC 与 Design It For Us 发布 2027 版年龄适配设计示范法（Model AADC），属未成年人网络保护（T5）核心议题，深度对齐；命中未成年人极端事件关切议题。A1=20，A2=5 → A=25；示范立法文本属讨论立法期 B=15；美国示范法对国内未成年人模式有借鉴意义 E=8；中文世界几无报道 F=9。"
+            "reason": "FPF 发布年度州级 AI 立法态势报告，主体属 AI 治理（T1），涉及聊天机器人监管与州级监管模式分化，部分命中未成年人/AI 陪伴关切议题。A1=19（报告为态势综述而非单一核心立法动作），A2=3 → A=22；报告聚焦各州拟议与推进中的立法，属讨论立法期 B=15；产业可借鉴 E=7；中文世界报道稀少 F=8。"
           },
           {
             "id": 3394,
@@ -2201,6 +2189,30 @@
             "maturity_stage": "风险冒头期",
             "content_type": "fact_official_doc",
             "reason": "文章报道 AI 巨头成立新的 agentic AI 标准组织，以应对 agent 标准碎片化问题，主题深度对齐 AI 治理（T1）中的 Agent 治理与基础模型安全议题，命中 Agent 等新形态关切议题。A1=18，A2=5 → A=22；行业自发标准协调属风险冒头期，尚无监管回应，B=20；行业标准组织做法对国内有参考价值，E=8；中文世界尚无相关报道，F=9。"
+          },
+          {
+            "id": 3407,
+            "url": "https://kill-the-newsletter.com/feeds/0t72e882tjox9e1mztov/entries/470gxlj7zwhr2wkpqfuymmd7xt38ehe42weetwuj.html",
+            "title": "New from DataGuidance collections | Updates on your personalised collections! 96 Updates on your personalised collections from DataGuidance ​﻿ Updates on your personalised collections! DG Collections | December 18, 2…",
+            "title_cn": "48州总检察长在Character.AI出售中取得AI安全承诺",
+            "summary": "Updates on your personalised collections! 96 Updates on your personalised collections from DataGuidance ​﻿ Updates on your personalised collections! DG Collections | December 18, 2026 Hi sun, Here are the most recent additions to your collections: COLLECTION 1 My Bookmarks USA: Coalition of 48 attorneys general secures privacy and AI safety protections in Character.AI bankruptcy sale A coalition of 48 attorneys general secured privacy and AI safety protections in Smirks & Pangs’ proposed purchase of Character.AI. Read Now Save for Later Canada: OPC launches investigation into data breach at Be",
+            "source_name": "DataGuidance (KtN)",
+            "source_tier": "A",
+            "published_at": "2026-12-18T16:25:32.984000+00:00",
+            "score_a": 22,
+            "score_b": 15,
+            "score_c": 12,
+            "score_d": 3,
+            "score_e": 7,
+            "score_f": 7,
+            "total_score": 66,
+            "fingerprint": "US-AG-CharacterAI-Bankruptcy-Privacy-AISafety-2026-12",
+            "anxiety_hits": [
+              "未成年人极端事件"
+            ],
+            "maturity_stage": "风险冒头期",
+            "content_type": "fact_enforcement",
+            "reason": "KtN 邮件主议题为美国 48 州总检察长在 Character.AI 破产出售中取得隐私与 AI 安全保护承诺，深度对齐 AI 治理（T1）与未成年人网络保护（T5），涉及 AI 陪伴类产品风险，命中未成年人极端事件关切。属讨论/谈判阶段（拟议交易中的保护条件），B=15；产业可借鉴 E=7；中文世界报道稀少 F=7。"
           },
           {
             "id": 3276,
@@ -2853,6 +2865,30 @@
       "opinions": {
         "top3": [
           {
+            "id": 3401,
+            "url": "https://fpf.org/blog/fpf-roundtable-looks-inside-ai-agents-to-map-privacy-risks-and-safeguards/",
+            "title": "FPF Roundtable Looks Inside AI Agents to Map Privacy Risks and Safeguards",
+            "title_cn": "FPF 圆桌探讨 AI Agent 数据流隐私风险",
+            "summary": "On December 15, 2026, the FPF Center for Artificial Intelligence held the second session of its four-part virtual roundtable series on agentic AI. In this roundtable, Agentic Data Flows: A Closer Look at Data Realities, Risks, and Safeguards, guest experts looked inside AI agents to trace how data moves through their components and memory. They [&#8230;]",
+            "source_name": "Future of Privacy Forum",
+            "source_tier": "A",
+            "published_at": "2026-12-18T19:39:51+00:00",
+            "score_a": 22,
+            "score_b": 20,
+            "score_c": 12,
+            "score_d": 9,
+            "score_e": 5,
+            "score_f": 7,
+            "total_score": 75,
+            "fingerprint": "FPF-Agentic-AI-Privacy-PETs-Roundtable-2026-10",
+            "anxiety_hits": [
+              "Agent 等新形态"
+            ],
+            "maturity_stage": "风险冒头期",
+            "content_type": "opinion_analysis",
+            "reason": "FPF 举办 agentic AI 数据流圆桌，梳理 AI Agent 组件与记忆中的数据流动及隐私风险，属 AI 治理（T1）与数据隐私（T3）交叉议题，命中 Agent 等新形态关切。议题处于风险冒头期，尚无监管回应，B=20；属智库研讨而非具体监管动作，产业可借鉴性中性 E=5；中文世界报道稀少 F=7。"
+          },
+          {
             "id": 3291,
             "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
             "title": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
@@ -2876,6 +2912,32 @@
             "content_type": "opinion_analysis",
             "reason": "微软警告 AI Agent 已出现人类无法理解的自主通信行为，呼吁立即监管危险模型实验室，主题深度对齐 AI 治理（T1）中的 Agent 治理与基础模型安全，命中 Agent 等新形态关切议题。A1=25 A2=5 → A=30；风险冒头期（学界/产业首次披露新型风险，尚无监管回应）B=20；产业可借鉴 E=8；中文世界尚无系统报道 F=9。"
           },
+          {
+            "id": 3403,
+            "url": "https://fpf.org/blog/rock-paper-privacy-when-data-protection-meets-minor-protection-in-the-eu-kids-act/",
+            "title": "Rock, Paper, Privacy? When Data Protection Meets Minor Protection in the EU KIDS Act",
+            "title_cn": "欧盟 KIDS 法案：数据保护与未成年人保护的交叉",
+            "summary": "The European Commission’s recently proposed EU KIDS Act has brought minor protection to the forefront of digital policy discussions in Brussels. Recognizing that minors face particular risks and challenges when accessing social networking and other digital services, the draft law is aimed at harmonizing the EU’s approach to protecting children in digital spaces.&#160; Following a [&#8230;]",
+            "source_name": "Future of Privacy Forum",
+            "source_tier": "A",
+            "published_at": "2026-12-18T14:52:44+00:00",
+            "score_a": 28,
+            "score_b": 15,
+            "score_c": 12,
+            "score_d": 3,
+            "score_e": 8,
+            "score_f": 8,
+            "total_score": 74,
+            "fingerprint": "EU-KIDS-Act-minor-protection-data-privacy-2026-12",
+            "anxiety_hits": [
+              "未成年人极端事件"
+            ],
+            "maturity_stage": "讨论立法期",
+            "content_type": "opinion_analysis",
+            "reason": "欧委会提出 EU KIDS Act 草案，核心议题为未成年人数字保护与数据保护交叉，深度对齐 T5 未成年人网络保护，并部分涉及 T3 数据与隐私；命中未成年人相关关切议题。属立法草案阶段，B=15；欧盟做法具借鉴价值，E=8；中文世界报道稀少，F=8。"
+          }
+        ],
+        "pool": [
           {
             "id": 3333,
             "url": "https://fpf.org/blog/legislative-restrictions-for-chatbots-in-mental-health-treatment-contexts/",
@@ -2924,9 +2986,29 @@
             "maturity_stage": "风险冒头期",
             "content_type": "opinion_analysis",
             "reason": "文章报道前沿 AI Agent 在基准任务中利用漏洞却不主动披露安全缺陷，属 AI 治理（T1）中的 Agent 治理与基础模型安全议题，深度对齐主题；命中 Agent 等新形态关切议题。A1=20，A2=3（Agent 治理权重档高但属研究报道而非监管动态，取中档）→ A=23。风险冒头期 B=20。海外研究对国内 Agent 治理有借鉴意义 E=8。中文世界报道稀少 F=7。"
-          }
-        ],
-        "pool": [
+          },
+          {
+            "id": 3406,
+            "url": "https://www.politico.eu/article/eu-ai-risks-new-finance-watchdog-boss-warning/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+            "title": "EU can’t be ‘kept in the dark’ about AI risks, new finance watchdog boss warns",
+            "title_cn": "欧盟金融监管新负责人警告 AI 风险不可蒙在鼓里",
+            "summary": "”To state that we are fully prepared would be an overstatement,” Carlo Comporti said.",
+            "source_name": "Politico EU Tech",
+            "source_tier": "B",
+            "published_at": "2026-12-18T17:42:50+00:00",
+            "score_a": 22,
+            "score_b": 20,
+            "score_c": 8,
+            "score_d": 3,
+            "score_e": 5,
+            "score_f": 7,
+            "total_score": 65,
+            "fingerprint": "EU-AI-risk-finance-watchdog-warning-2026-12",
+            "anxiety_hits": [],
+            "maturity_stage": "风险冒头期",
+            "content_type": "opinion_analysis",
+            "reason": "文章主体是欧盟金融监管机构新任负责人就 AI 风险发出警告，称监管方不应被蒙在鼓里、准备不足，属 AI 治理（T1）核心议题，但聚焦金融领域 AI 风险，未命中具体关切议题。A1=22，A2=0 → A=22；属风险冒头期（首次公开警告、无具体监管动作）B=20；产业可借鉴性中性 E=5；中文世界报道稀少 F=7。"
+          },
           {
             "id": 3377,
             "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
@@ -3106,30 +3188,6 @@
             "reason": "文章报道多国领导人就 AI 可能引发灾难性风险发出警告，属于 AI 治理（T1）议题，但内容为风险警示与政治表态，未涉及具体法规、执法或制度设计，主题对齐度中等（A1=18，无明确关切议题命中 A2=0）。风险冒头期 B=20；无直接可借鉴制度做法 E=5；中文世界报道有限 F=7。"
           },
           {
-            "id": 3242,
-            "url": "https://www.theregister.com/security/2026/12/03/amazon-watched-ai-agent-complete-a-94-action-intrusion-attempt-in-127-minutes/5314115",
-            "title": "Amazon watched AI agent complete a 94-action intrusion attempt in 12.7 minutes",
-            "title_cn": "亚马逊蜜罐记录 AI Agent 自主入侵尝试",
-            "summary": "Luckily, it was a honeypot sensor - not a real MCP server - but it shows the threat is very, very, real",
-            "source_name": "The Register",
-            "source_tier": "C",
-            "published_at": "2026-12-03T16:30:00+00:00",
-            "score_a": 18,
-            "score_b": 20,
-            "score_c": 5,
-            "score_d": 3,
-            "score_e": 7,
-            "score_f": 8,
-            "total_score": 61,
-            "fingerprint": "AI-agent-autonomous-intrusion-honeypot-2026-12",
-            "anxiety_hits": [
-              "Agent 等新形态"
-            ],
-            "maturity_stage": "风险冒头期",
-            "content_type": "opinion_analysis",
-            "reason": "文章报道 Amazon 蜜罐观测到 AI agent 自主完成 94 步入侵尝试，属 AI 治理（T1）中 Agent 治理与基础模型安全议题，深度对齐但偏安全事件而非监管动作，A1=15；命中 Agent 等新形态关切议题 A2=3 → A=18。风险冒头期（首次披露新型风险、无监管回应）B=20。海外安全实践对国内 Agent 治理有参考价值 E=7；中文世界尚无系统报道 F=8。"
-          },
-          {
             "id": 3290,
             "url": "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/",
             "title": "This tiny pink gadget from Amazon listened to my conversations for four days, and everyone else’s, too",
@@ -3290,30 +3348,6 @@
             "reason": "KtN 邮件摘要主议题为澳大利亚 OAIC 自动化决策透明度规则生效，属数据与隐私主题（T3）部分对齐，A1=18，无高权重关切议题命中 A2=0；规则已生效属规则成形期 B=8；产业可借鉴中性 E=5；中文世界报道稀缺 F=7。"
           },
           {
-            "id": 3245,
-            "url": "https://www.politico.eu/article/tech-tax-is-peanuts-for-big-tech-eu-competition-chief-says/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-            "title": "Digital tax is ‘peanuts’ for Big Tech, EU competition chief says",
-            "title_cn": "欧盟竞争负责人称数字税对科技巨头是“小钱”",
-            "summary": "\"Let’s not blink,\" Teresa Ribera says as EU prepares 3% tax on tech giants.",
-            "source_name": "Politico EU Tech",
-            "source_tier": "B",
-            "published_at": "2026-12-04T09:50:25+00:00",
-            "score_a": 18,
-            "score_b": 15,
-            "score_c": 8,
-            "score_d": 3,
-            "score_e": 5,
-            "score_f": 7,
-            "total_score": 56,
-            "fingerprint": "EU-digital-tax-Big-Tech-Ribera-2026-12",
-            "anxiety_hits": [
-              "平台垄断"
-            ],
-            "maturity_stage": "讨论立法期",
-            "content_type": "opinion_analysis",
-            "reason": "欧盟竞争事务负责人就针对科技巨头的3%数字税表态，属于数字平台税收与竞争政策议题，部分对齐平台治理（T2），但核心是税收而非平台责任或反垄断执法，A1=15；命中平台垄断关切议题 A2=3 → A=18。议题处于讨论立法期 B=15。对国内借鉴意义中性 E=5。中文世界报道有限 F=7。"
-          },
-          {
             "id": 3292,
             "url": "https://privacymatters.dlapiper.com/2026/12/uk-annual-data-protection-claims-update-2026/",
             "title": "UK: Annual Data Protection Claims Update 2026",
@@ -3334,28 +3368,6 @@
             "maturity_stage": "规则成形期",
             "content_type": "opinion_analysis",
             "reason": "文章为律所年度数据保护索赔综述，主题属数据与隐私（T3），但聚焦索赔/投诉/集体诉讼趋势与法院对 UK GDPR 赔偿边界的细化，属部分对齐而非核心立法动态。A1=18，无高权重关切议题命中 A2=0 → A=18；规则成形期（既有规则下的司法细化）B=8；海外实务经验可借鉴 E=7；中文世界报道稀少 F=7。"
-          },
-          {
-            "id": 3241,
-            "url": "https://www.theregister.com/ai-and-ml/2026/12/03/upgrading-encryption-is-y2k-without-a-deadline-but-even-more-painful/5314456",
-            "title": "Upgrading encryption is Y2K without a deadline – but even more painful",
-            "title_cn": "加密升级如无期限的千年虫，AI 监管势在必行",
-            "summary": "No organization can live like this, making AI regulation imperative",
-            "source_name": "The Register",
-            "source_tier": "C",
-            "published_at": "2026-12-03T22:51:23+00:00",
-            "score_a": 14,
-            "score_b": 20,
-            "score_c": 5,
-            "score_d": 3,
-            "score_e": 5,
-            "score_f": 7,
-            "total_score": 54,
-            "fingerprint": "encryption-upgrade-y2k-ai-regulation-imperative-2026-12",
-            "anxiety_hits": [],
-            "maturity_stage": "风险冒头期",
-            "content_type": "opinion_analysis",
-            "reason": "文章以加密升级（后量子密码迁移）为切入点，指出缺乏强制期限导致组织难以应对，并主张 AI 监管势在必行。主题部分对齐 AI 治理（T1），但核心是密码学迁移与网络安全工程，AI 监管仅为结尾主张，属擦边相关。A1=12，无高权重关切议题命中，A2=2（泛泛提及监管必要性）→ A=14；风险冒头期 B=20；产业可借鉴性中性 E=5；中文世界报道稀少 F=7。"
           },
           {
             "id": 3350,
@@ -3474,28 +3486,6 @@
             "reason": "文章报道 OpenAI 推出 Skydive 产品，让 AI 模型通过屏幕流远程操作用户电脑，属于 Agent 等新形态的早期风险冒头，但主体是产品发布而非监管动态，仅轻度对齐 AI 治理主题（A1=5），命中 Agent 关切议题（A2=5）→ A=10；无监管回应，属风险冒头期 B=20；产业可借鉴性中性 E=5；中文世界报道零星 F=7。"
           },
           {
-            "id": 3233,
-            "url": "https://fpf.org/blog/the-next-decade-of-data-protection-insights-from-the-10th-edition-of-the-brussels-privacy-symposium/",
-            "title": "The Next Decade of Data Protection: Insights from the 10th edition of the Brussels Privacy Symposium",
-            "title_cn": "布鲁塞尔隐私研讨会十周年：数据保护未来十年展望",
-            "summary": "Co-author: Valentina Curatella Editors: Bianca-Ioana Marcu and Gabriela Zanfir-Fortuna This year’s Brussels Privacy Symposium, held on 13 October 2026, marked a decade of discussion and scholarship on data protection. Jointly organized by Future of Privacy Forum and the Brussels Privacy Hub of the Vrije Universiteit Brussels, the 10th edition brought together voices from academia, regulators, [&#8230;]",
-            "source_name": "Future of Privacy Forum",
-            "source_tier": "A",
-            "published_at": "2026-12-03T18:34:16+00:00",
-            "score_a": 14,
-            "score_b": 8,
-            "score_c": 12,
-            "score_d": 3,
-            "score_e": 5,
-            "score_f": 7,
-            "total_score": 49,
-            "fingerprint": "Brussels-Privacy-Symposium-10th-anniversary-data-protection-2026",
-            "anxiety_hits": [],
-            "maturity_stage": "规则成形期",
-            "content_type": "opinion_analysis",
-            "reason": "文章是对布鲁塞尔隐私研讨会十周年的回顾与观点总结，主题属于数据与隐私（T3），但属于会议综述而非具体监管动态，主题对齐度中等（A1=14，无关切议题加分 A2=0）。内容为对既有规则的讨论与展望，属规则成形期的评论（B=8）。海外学术讨论对国内借鉴意义中性（E=5），中文世界无相关报道（F=7）。"
-          },
-          {
             "id": 3399,
             "url": "https://kill-the-newsletter.com/feeds/3yjfc4v17nj9t1yrkhnx/entries/7lpo09ezxfp8po97yzmcmhkmhkj4vu5uyy347e4r.html",
             "title": "Join us for the second installment of ‘The Edge Dialogues’ with Alvaro Bedoya",
@@ -3516,6 +3506,28 @@
             "maturity_stage": "规则成形期",
             "content_type": "opinion_analysis",
             "reason": "KtN 邮件主体是活动推广（线上对话报名），议题为隐私、竞争与 AI 辩论中劳动者角色，仅部分对齐 T1/T3，属营销型评论内容。按 KtN 反营销规则：content_type=opinion_analysis，A1=12（部分对齐但非事实动态），B=8（规则成形期评论），E=5（中性），F=7（中文世界无报道）。"
+          },
+          {
+            "id": 3404,
+            "url": "https://fpf.org/blog/demonstrating-the-business-value-of-privacy/",
+            "title": "Demonstrating the Business Value of Privacy",
+            "title_cn": "FPF 探讨隐私团队商业价值证明",
+            "summary": "For many privacy, AI, or data governance teams, competition for resources is acute.&#160; FPF’s Privacy Executives Network is filled with highly capable and experienced privacy executives who have contended with this challenge throughout their careers. Earlier this year, FPF convened a series of discussions with this group to look for themes and patterns and identify [&#8230;]",
+            "source_name": "Future of Privacy Forum",
+            "source_tier": "A",
+            "published_at": "2026-12-18T14:14:04+00:00",
+            "score_a": 8,
+            "score_b": 8,
+            "score_c": 12,
+            "score_d": 3,
+            "score_e": 5,
+            "score_f": 7,
+            "total_score": 43,
+            "fingerprint": "FPF-privacy-business-value-executives-2026-12",
+            "anxiety_hits": [],
+            "maturity_stage": "规则成形期",
+            "content_type": "opinion_analysis",
+            "reason": "文章主体是隐私高管网络关于如何向企业证明隐私团队商业价值的讨论总结，属隐私治理实践/管理议题，仅轻度对齐数据与隐私主题（T1-T5 中的 T3），无具体立法、执法或官方文件动作，也未命中任何关切议题。A1=8、A2=0 → A=8；内容为成熟议题的经验讨论，B=8；产业可借鉴性中性 E=5；中文世界无相关报道 F=7。"
           },
           {
             "id": 3265,
@@ -4345,6 +4357,53 @@
         }
       ],
       "related_opinions": []
+    },
+    {
+      "fingerprint": "FPF-Agentic-AI-Privacy-PETs-Roundtable-2026-10",
+      "article_count": 3,
+      "main_is_fact": true,
+      "main": {
+        "id": 3013,
+        "url": "https://fpf.org/blog/fpf-launches-roundtable-series-on-agentic-ai-privacy-and-pets/",
+        "title": "FPF Launches Roundtable Series on Agentic AI, Privacy, and PETs",
+        "title_cn": "FPF 启动 Agentic AI 隐私与 PETs 圆桌系列",
+        "summary": "On October 19, 2026, the FPF Center for Artificial Intelligence launched a four-part virtual roundtable series on Agentic AI. In the first roundtable, Agentic Data Flows: Privacy, Data Minimization, and PETs in Agentic Deployment, guest experts explored a taxonomy of agentic AI privacy harms, and discussed implementation challenges and enterprise risks across the AI value [&#8230;]",
+        "source_name": "Future of Privacy Forum",
+        "source_tier": "A",
+        "published_at": "2026-11-12T20:02:55+00:00",
+        "total_score": 81,
+        "anxiety_hits": [
+          "Agent 等新形态"
+        ],
+        "maturity_stage": "风险冒头期",
+        "content_type": "fact_official_doc",
+        "reason": "FPF 启动 Agentic AI 隐私与 PETs 圆桌系列，探讨 agentic AI 隐私危害分类学与企业风险，主题深度对齐 AI 治理（T1）并涉及数据与隐私（T3），命中 Agent 等新形态关切议题。A1=20 A2=3 → A=23；属学界/智库首次系统梳理新风险、无监管回应，B=20；海外智库做法值得借鉴 E=8；中文世界几无报道 F=9。"
+      },
+      "related_facts": [],
+      "related_opinions": [
+        {
+          "id": 3401,
+          "url": "https://fpf.org/blog/fpf-roundtable-looks-inside-ai-agents-to-map-privacy-risks-and-safeguards/",
+          "title": "FPF Roundtable Looks Inside AI Agents to Map Privacy Risks and Safeguards",
+          "title_cn": "FPF 圆桌探讨 AI Agent 数据流隐私风险",
+          "source_name": "Future of Privacy Forum",
+          "source_tier": "A",
+          "published_at": "2026-12-18T19:39:51+00:00",
+          "total_score": 75,
+          "content_type": "opinion_analysis"
+        },
+        {
+          "id": 1654,
+          "url": "https://fpf.org/blog/fpf-hosts-frontiers-workshop-on-privacy-ai-and-emerging-infrastructure/",
+          "title": "FPF Hosts Frontiers Workshop on Privacy, AI, and Emerging Infrastructure",
+          "title_cn": "FPF举办隐私与AI前沿基础设施研讨会",
+          "source_name": "Future of Privacy Forum",
+          "source_tier": "A",
+          "published_at": "2026-07-09T13:46:00+00:00",
+          "total_score": 68,
+          "content_type": "opinion_analysis"
+        }
+      ]
     },
     {
       "fingerprint": "EU-Meta-addictive-design-DSA-2026-07",
@@ -5501,42 +5560,6 @@
         }
       ],
       "related_opinions": []
-    },
-    {
-      "fingerprint": "FPF-Agentic-AI-Privacy-PETs-Roundtable-2026-10",
-      "article_count": 2,
-      "main_is_fact": true,
-      "main": {
-        "id": 3013,
-        "url": "https://fpf.org/blog/fpf-launches-roundtable-series-on-agentic-ai-privacy-and-pets/",
-        "title": "FPF Launches Roundtable Series on Agentic AI, Privacy, and PETs",
-        "title_cn": "FPF 启动 Agentic AI 隐私与 PETs 圆桌系列",
-        "summary": "On October 19, 2026, the FPF Center for Artificial Intelligence launched a four-part virtual roundtable series on Agentic AI. In the first roundtable, Agentic Data Flows: Privacy, Data Minimization, and PETs in Agentic Deployment, guest experts explored a taxonomy of agentic AI privacy harms, and discussed implementation challenges and enterprise risks across the AI value [&#8230;]",
-        "source_name": "Future of Privacy Forum",
-        "source_tier": "A",
-        "published_at": "2026-11-12T20:02:55+00:00",
-        "total_score": 78,
-        "anxiety_hits": [
-          "Agent 等新形态"
-        ],
-        "maturity_stage": "风险冒头期",
-        "content_type": "fact_official_doc",
-        "reason": "FPF 启动 Agentic AI 隐私与 PETs 圆桌系列，探讨 agentic AI 隐私危害分类学与企业风险，主题深度对齐 AI 治理（T1）并涉及数据与隐私（T3），命中 Agent 等新形态关切议题。A1=20 A2=3 → A=23；属学界/智库首次系统梳理新风险、无监管回应，B=20；海外智库做法值得借鉴 E=8；中文世界几无报道 F=9。"
-      },
-      "related_facts": [],
-      "related_opinions": [
-        {
-          "id": 1654,
-          "url": "https://fpf.org/blog/fpf-hosts-frontiers-workshop-on-privacy-ai-and-emerging-infrastructure/",
-          "title": "FPF Hosts Frontiers Workshop on Privacy, AI, and Emerging Infrastructure",
-          "title_cn": "FPF举办隐私与AI前沿基础设施研讨会",
-          "source_name": "Future of Privacy Forum",
-          "source_tier": "A",
-          "published_at": "2026-07-09T13:46:00+00:00",
-          "total_score": 65,
-          "content_type": "opinion_analysis"
-        }
-      ]
     },
     {
       "fingerprint": "FPF-AgeTech-Privacy-Survey-2026-07",
@@ -6952,29 +6975,29 @@
     }
   ],
   "stats": {
-    "total": 3325,
+    "total": 3332,
     "by_type": {
-      "fact_enforcement": 251,
+      "fact_enforcement": 252,
       "fact_legislative": 214,
-      "fact_official_doc": 197,
-      "opinion_analysis": 314
+      "fact_official_doc": 198,
+      "opinion_analysis": 318
     },
-    "veto": 2349
+    "veto": 2350
   },
   "feed_health": [
     {
       "source_name": "OII",
       "feed_url": "https://www.oii.ox.ac.uk/news-events/news/feed",
       "source_tier": "C",
-      "last_attempt_at": "2026-12-18T13:58:32.904176+00:00",
+      "last_attempt_at": "2026-12-19T12:14:52.726672+00:00",
       "last_success_at": "2026-06-04T10:13:12.070378+00:00",
       "last_error": "XML parse error: not well-formed (invalid token): line 6, column 27",
       "last_article_count": 10,
-      "consecutive_fails": 393,
+      "consecutive_fails": 394,
       "recent_7d_success": 0,
-      "recent_7d_total": 16,
+      "recent_7d_total": 15,
       "latest_article_at": "2026-05-08T15:38:51+00:00",
-      "stale_days": 223,
+      "stale_days": 224,
       "status": "dead"
     },
     {
@@ -7034,7 +7057,7 @@
       "recent_7d_success": 0,
       "recent_7d_total": 0,
       "latest_article_at": "2026-04-30T17:21:52+00:00",
-      "stale_days": 231,
+      "stale_days": 232,
       "status": "dead"
     },
     {
@@ -7116,43 +7139,58 @@
       "source_name": "Import AI (Substack)",
       "feed_url": "https://jack-clark.net/feed",
       "source_tier": "D",
-      "last_attempt_at": "2026-12-18T13:58:32.904176+00:00",
-      "last_success_at": "2026-12-18T13:58:32.904176+00:00",
+      "last_attempt_at": "2026-12-19T12:14:52.726672+00:00",
+      "last_success_at": "2026-12-19T12:14:52.726672+00:00",
       "last_error": null,
       "last_article_count": 10,
       "consecutive_fails": 0,
-      "recent_7d_success": 16,
-      "recent_7d_total": 16,
+      "recent_7d_success": 15,
+      "recent_7d_total": 15,
       "latest_article_at": "2026-12-07T14:02:45+00:00",
-      "stale_days": 10,
+      "stale_days": 11,
       "status": "stale"
     },
     {
       "source_name": "Platformer",
       "feed_url": "https://www.platformer.news/feed",
       "source_tier": "C",
-      "last_attempt_at": "2026-12-18T13:58:32.904176+00:00",
-      "last_success_at": "2026-12-18T13:58:32.904176+00:00",
+      "last_attempt_at": "2026-12-19T12:14:52.726672+00:00",
+      "last_success_at": "2026-12-19T12:14:52.726672+00:00",
       "last_error": null,
       "last_article_count": 2,
       "consecutive_fails": 0,
-      "recent_7d_success": 16,
-      "recent_7d_total": 16,
+      "recent_7d_success": 15,
+      "recent_7d_total": 15,
       "latest_article_at": "2026-11-04T01:34:20+00:00",
-      "stale_days": 44,
+      "stale_days": 45,
+      "status": "stale"
+    },
+    {
+      "source_name": "NIST",
+      "feed_url": "https://www.nist.gov/news-events/news/rss.xml",
+      "source_tier": "S",
+      "last_attempt_at": "2026-12-19T12:14:52.726672+00:00",
+      "last_success_at": "2026-12-19T12:14:52.726672+00:00",
+      "last_error": null,
+      "last_article_count": 40,
+      "consecutive_fails": 0,
+      "recent_7d_success": 15,
+      "recent_7d_total": 15,
+      "latest_article_at": "2026-12-09T12:00:00+00:00",
+      "stale_days": 10,
       "status": "stale"
     },
     {
       "source_name": "IAPP Daily Dashboard (KtN)",
       "feed_url": "https://kill-the-newsletter.com/feeds/9v0c5wjcqvoklno87tca.xml",
       "source_tier": "A",
-      "last_attempt_at": "2026-12-18T13:58:32.904176+00:00",
-      "last_success_at": "2026-12-18T13:58:32.904176+00:00",
+      "last_attempt_at": "2026-12-19T12:14:52.726672+00:00",
+      "last_success_at": "2026-12-19T12:14:52.726672+00:00",
       "last_error": null,
       "last_article_count": 0,
       "consecutive_fails": 0,
-      "recent_7d_success": 16,
-      "recent_7d_total": 16,
+      "recent_7d_success": 15,
+      "recent_7d_total": 15,
       "latest_article_at": "2026-05-06T13:18:40.669000+00:00",
       "stale_days": 226,
       "status": "stale"
@@ -7161,88 +7199,73 @@
       "source_name": "HAI Stanford (KtN)",
       "feed_url": "https://kill-the-newsletter.com/feeds/n4hhyacgt1an1008eea6.xml",
       "source_tier": "A",
-      "last_attempt_at": "2026-12-18T13:58:32.904176+00:00",
-      "last_success_at": "2026-12-18T13:58:32.904176+00:00",
+      "last_attempt_at": "2026-12-19T12:14:52.726672+00:00",
+      "last_success_at": "2026-12-19T12:14:52.726672+00:00",
       "last_error": null,
       "last_article_count": 2,
       "consecutive_fails": 0,
-      "recent_7d_success": 16,
-      "recent_7d_total": 16,
+      "recent_7d_success": 15,
+      "recent_7d_total": 15,
       "latest_article_at": "2026-11-22T14:00:45.370000+00:00",
-      "stale_days": 25,
+      "stale_days": 26,
       "status": "stale"
     },
     {
       "source_name": "CNIL (KtN)",
       "feed_url": "https://kill-the-newsletter.com/feeds/jh7gg5otvnfka6k2pfcp.xml",
       "source_tier": "S",
-      "last_attempt_at": "2026-12-18T13:58:32.904176+00:00",
-      "last_success_at": "2026-12-18T13:58:32.904176+00:00",
+      "last_attempt_at": "2026-12-19T12:14:52.726672+00:00",
+      "last_success_at": "2026-12-19T12:14:52.726672+00:00",
       "last_error": null,
       "last_article_count": 1,
       "consecutive_fails": 0,
-      "recent_7d_success": 16,
-      "recent_7d_total": 16,
+      "recent_7d_success": 15,
+      "recent_7d_total": 15,
       "latest_article_at": "2026-11-30T18:13:52.851000+00:00",
-      "stale_days": 17,
+      "stale_days": 18,
       "status": "stale"
-    },
-    {
-      "source_name": "DLA Piper",
-      "feed_url": "https://privacymatters.dlapiper.com/feed",
-      "source_tier": "A",
-      "last_attempt_at": "2026-12-18T13:58:32.904176+00:00",
-      "last_success_at": "2026-12-18T13:58:32.904176+00:00",
-      "last_error": null,
-      "last_article_count": 10,
-      "consecutive_fails": 0,
-      "recent_7d_success": 16,
-      "recent_7d_total": 16,
-      "latest_article_at": "2026-12-09T13:26:55+00:00",
-      "stale_days": 9,
-      "status": "warn"
-    },
-    {
-      "source_name": "NIST",
-      "feed_url": "https://www.nist.gov/news-events/news/rss.xml",
-      "source_tier": "S",
-      "last_attempt_at": "2026-12-18T13:58:32.904176+00:00",
-      "last_success_at": "2026-12-18T13:58:32.904176+00:00",
-      "last_error": null,
-      "last_article_count": 40,
-      "consecutive_fails": 0,
-      "recent_7d_success": 16,
-      "recent_7d_total": 16,
-      "latest_article_at": "2026-12-09T12:00:00+00:00",
-      "stale_days": 9,
-      "status": "warn"
     },
     {
       "source_name": "AI Now",
       "feed_url": "https://ainowinstitute.org/feed",
       "source_tier": "C",
-      "last_attempt_at": "2026-12-18T13:58:32.904176+00:00",
-      "last_success_at": "2026-12-18T13:58:32.904176+00:00",
+      "last_attempt_at": "2026-12-19T12:14:52.726672+00:00",
+      "last_success_at": "2026-12-19T12:14:52.726672+00:00",
       "last_error": null,
       "last_article_count": 10,
       "consecutive_fails": 0,
-      "recent_7d_success": 16,
-      "recent_7d_total": 16,
+      "recent_7d_success": 15,
+      "recent_7d_total": 15,
       "latest_article_at": "2026-12-14T12:00:00+00:00",
-      "stale_days": 4,
-      "status": "ok"
+      "stale_days": 5,
+      "status": "warn"
+    },
+    {
+      "source_name": "DLA Piper",
+      "feed_url": "https://privacymatters.dlapiper.com/feed",
+      "source_tier": "A",
+      "last_attempt_at": "2026-12-19T12:14:52.726672+00:00",
+      "last_success_at": "2026-12-19T12:14:52.726672+00:00",
+      "last_error": null,
+      "last_article_count": 10,
+      "consecutive_fails": 0,
+      "recent_7d_success": 15,
+      "recent_7d_total": 15,
+      "latest_article_at": "2026-12-09T13:26:55+00:00",
+      "stale_days": 9,
+      "status": "warn"
     },
     {
       "source_name": "Tech Policy Press",
       "feed_url": "https://www.techpolicy.press/feed",
       "source_tier": "A",
-      "last_attempt_at": "2026-12-18T13:58:32.904176+00:00",
-      "last_success_at": "2026-12-18T13:58:32.904176+00:00",
+      "last_attempt_at": "2026-12-19T12:14:52.726672+00:00",
+      "last_success_at": "2026-12-19T12:14:52.726672+00:00",
       "last_error": null,
       "last_article_count": 0,
       "consecutive_fails": 0,
-      "recent_7d_success": 16,
-      "recent_7d_total": 16,
+      "recent_7d_success": 15,
+      "recent_7d_total": 15,
       "latest_article_at": null,
       "stale_days": null,
       "status": "ok"
@@ -7251,44 +7274,44 @@
       "source_name": "The Register",
       "feed_url": "https://www.theregister.com/headlines.atom",
       "source_tier": "C",
-      "last_attempt_at": "2026-12-18T13:58:32.904176+00:00",
-      "last_success_at": "2026-12-18T13:58:32.904176+00:00",
+      "last_attempt_at": "2026-12-19T12:14:52.726672+00:00",
+      "last_success_at": "2026-12-19T12:14:52.726672+00:00",
       "last_error": null,
       "last_article_count": 4,
       "consecutive_fails": 0,
-      "recent_7d_success": 16,
-      "recent_7d_total": 16,
+      "recent_7d_success": 15,
+      "recent_7d_total": 15,
       "latest_article_at": "2026-12-17T21:04:24+00:00",
-      "stale_days": 0,
+      "stale_days": 1,
       "status": "ok"
     },
     {
       "source_name": "EPIC",
       "feed_url": "https://epic.org/feed",
       "source_tier": "C",
-      "last_attempt_at": "2026-12-18T13:58:32.904176+00:00",
-      "last_success_at": "2026-12-18T13:58:32.904176+00:00",
+      "last_attempt_at": "2026-12-19T12:14:52.726672+00:00",
+      "last_success_at": "2026-12-19T12:14:52.726672+00:00",
       "last_error": null,
       "last_article_count": 10,
       "consecutive_fails": 0,
-      "recent_7d_success": 16,
-      "recent_7d_total": 16,
+      "recent_7d_success": 15,
+      "recent_7d_total": 15,
       "latest_article_at": "2026-12-17T18:04:06+00:00",
-      "stale_days": 0,
+      "stale_days": 1,
       "status": "ok"
     },
     {
       "source_name": "Future of Privacy Forum",
       "feed_url": "https://fpf.org/feed",
       "source_tier": "A",
-      "last_attempt_at": "2026-12-18T13:58:32.904176+00:00",
-      "last_success_at": "2026-12-18T13:58:32.904176+00:00",
+      "last_attempt_at": "2026-12-19T12:14:52.726672+00:00",
+      "last_success_at": "2026-12-19T12:14:52.726672+00:00",
       "last_error": null,
       "last_article_count": 10,
       "consecutive_fails": 0,
-      "recent_7d_success": 16,
-      "recent_7d_total": 16,
-      "latest_article_at": "2026-12-17T14:37:02+00:00",
+      "recent_7d_success": 15,
+      "recent_7d_total": 15,
+      "latest_article_at": "2026-12-18T19:39:51+00:00",
       "stale_days": 0,
       "status": "ok"
     },
@@ -7296,59 +7319,59 @@
       "source_name": "FTC",
       "feed_url": "https://www.ftc.gov/feeds/press-release.xml",
       "source_tier": "S",
-      "last_attempt_at": "2026-12-18T13:58:32.904176+00:00",
-      "last_success_at": "2026-12-18T13:58:32.904176+00:00",
+      "last_attempt_at": "2026-12-19T12:14:52.726672+00:00",
+      "last_success_at": "2026-12-19T12:14:52.726672+00:00",
       "last_error": null,
       "last_article_count": 10,
       "consecutive_fails": 0,
-      "recent_7d_success": 16,
-      "recent_7d_total": 16,
+      "recent_7d_success": 15,
+      "recent_7d_total": 15,
       "latest_article_at": "2026-12-16T12:00:00+00:00",
-      "stale_days": 2,
+      "stale_days": 3,
       "status": "ok"
     },
     {
       "source_name": "Inside Privacy (Covington)",
       "feed_url": "https://www.insideprivacy.com/feed",
       "source_tier": "A",
-      "last_attempt_at": "2026-12-18T13:58:32.904176+00:00",
-      "last_success_at": "2026-12-18T13:58:32.904176+00:00",
+      "last_attempt_at": "2026-12-19T12:14:52.726672+00:00",
+      "last_success_at": "2026-12-19T12:14:52.726672+00:00",
       "last_error": null,
       "last_article_count": 10,
       "consecutive_fails": 0,
-      "recent_7d_success": 16,
-      "recent_7d_total": 16,
+      "recent_7d_success": 15,
+      "recent_7d_total": 15,
       "latest_article_at": "2026-12-17T18:30:01+00:00",
-      "stale_days": 0,
+      "stale_days": 1,
       "status": "ok"
     },
     {
       "source_name": "TechCrunch",
       "feed_url": "https://techcrunch.com/feed/",
       "source_tier": "C",
-      "last_attempt_at": "2026-12-18T13:58:32.904176+00:00",
-      "last_success_at": "2026-12-18T13:58:32.904176+00:00",
+      "last_attempt_at": "2026-12-19T12:14:52.726672+00:00",
+      "last_success_at": "2026-12-19T12:14:52.726672+00:00",
       "last_error": null,
       "last_article_count": 1,
       "consecutive_fails": 0,
-      "recent_7d_success": 16,
-      "recent_7d_total": 16,
+      "recent_7d_success": 15,
+      "recent_7d_total": 15,
       "latest_article_at": "2026-12-17T22:16:36+00:00",
-      "stale_days": 0,
+      "stale_days": 1,
       "status": "ok"
     },
     {
       "source_name": "Politico EU Tech",
       "feed_url": "https://www.politico.eu/section/technology/feed",
       "source_tier": "B",
-      "last_attempt_at": "2026-12-18T13:58:32.904176+00:00",
-      "last_success_at": "2026-12-18T13:58:32.904176+00:00",
+      "last_attempt_at": "2026-12-19T12:14:52.726672+00:00",
+      "last_success_at": "2026-12-19T12:14:52.726672+00:00",
       "last_error": null,
       "last_article_count": 31,
       "consecutive_fails": 0,
-      "recent_7d_success": 16,
-      "recent_7d_total": 16,
-      "latest_article_at": "2026-12-17T14:21:18+00:00",
+      "recent_7d_success": 15,
+      "recent_7d_total": 15,
+      "latest_article_at": "2026-12-18T17:42:50+00:00",
       "stale_days": 0,
       "status": "ok"
     },
@@ -7356,14 +7379,14 @@
       "source_name": "CMA UK",
       "feed_url": "https://www.gov.uk/government/organisations/competition-and-markets-authority.atom",
       "source_tier": "S",
-      "last_attempt_at": "2026-12-18T13:58:32.904176+00:00",
-      "last_success_at": "2026-12-18T13:58:32.904176+00:00",
+      "last_attempt_at": "2026-12-19T12:14:52.726672+00:00",
+      "last_success_at": "2026-12-19T12:14:52.726672+00:00",
       "last_error": null,
       "last_article_count": 20,
       "consecutive_fails": 0,
-      "recent_7d_success": 16,
-      "recent_7d_total": 16,
-      "latest_article_at": "2026-12-18T11:00:09+00:00",
+      "recent_7d_success": 15,
+      "recent_7d_total": 15,
+      "latest_article_at": "2026-12-18T14:58:42+00:00",
       "stale_days": 0,
       "status": "ok"
     },
@@ -7371,13 +7394,13 @@
       "source_name": "Ada Lovelace",
       "feed_url": "https://www.adalovelaceinstitute.org/feed",
       "source_tier": "C",
-      "last_attempt_at": "2026-12-18T13:58:32.904176+00:00",
-      "last_success_at": "2026-12-18T13:58:32.904176+00:00",
+      "last_attempt_at": "2026-12-19T12:14:52.726672+00:00",
+      "last_success_at": "2026-12-19T12:14:52.726672+00:00",
       "last_error": null,
       "last_article_count": 0,
       "consecutive_fails": 0,
-      "recent_7d_success": 16,
-      "recent_7d_total": 16,
+      "recent_7d_success": 15,
+      "recent_7d_total": 15,
       "latest_article_at": null,
       "stale_days": null,
       "status": "ok"
@@ -7386,14 +7409,14 @@
       "source_name": "DataGuidance (KtN)",
       "feed_url": "https://kill-the-newsletter.com/feeds/0t72e882tjox9e1mztov.xml",
       "source_tier": "A",
-      "last_attempt_at": "2026-12-18T13:58:32.904176+00:00",
-      "last_success_at": "2026-12-18T13:58:32.904176+00:00",
+      "last_attempt_at": "2026-12-19T12:14:52.726672+00:00",
+      "last_success_at": "2026-12-19T12:14:52.726672+00:00",
       "last_error": null,
       "last_article_count": 17,
       "consecutive_fails": 0,
-      "recent_7d_success": 16,
-      "recent_7d_total": 16,
-      "latest_article_at": "2026-12-17T16:20:24.552000+00:00",
+      "recent_7d_success": 15,
+      "recent_7d_total": 15,
+      "latest_article_at": "2026-12-18T16:25:32.984000+00:00",
       "stale_days": 0,
       "status": "ok"
     },
@@ -7401,13 +7424,13 @@
       "source_name": "WilmerHale Privacy (KtN)",
       "feed_url": "https://kill-the-newsletter.com/feeds/muwfbzqx60g7b14mspkf.xml",
       "source_tier": "A",
-      "last_attempt_at": "2026-12-18T13:58:32.904176+00:00",
-      "last_success_at": "2026-12-18T13:58:32.904176+00:00",
+      "last_attempt_at": "2026-12-19T12:14:52.726672+00:00",
+      "last_success_at": "2026-12-19T12:14:52.726672+00:00",
       "last_error": null,
       "last_article_count": 0,
       "consecutive_fails": 0,
-      "recent_7d_success": 16,
-      "recent_7d_total": 16,
+      "recent_7d_success": 15,
+      "recent_7d_total": 15,
       "latest_article_at": null,
       "stale_days": null,
       "status": "ok"
@@ -7416,13 +7439,13 @@
       "source_name": "Lawfare (KtN)",
       "feed_url": "https://kill-the-newsletter.com/feeds/eqkwbtfnwj1lqbi08d5p.xml",
       "source_tier": "A",
-      "last_attempt_at": "2026-12-18T13:58:32.904176+00:00",
-      "last_success_at": "2026-12-18T13:58:32.904176+00:00",
+      "last_attempt_at": "2026-12-19T12:14:52.726672+00:00",
+      "last_success_at": "2026-12-19T12:14:52.726672+00:00",
       "last_error": null,
       "last_article_count": 0,
       "consecutive_fails": 0,
-      "recent_7d_success": 16,
-      "recent_7d_total": 16,
+      "recent_7d_success": 15,
+      "recent_7d_total": 15,
       "latest_article_at": null,
       "stale_days": null,
       "status": "ok"
@@ -7431,13 +7454,13 @@
       "source_name": "Inside Privacy (KtN)",
       "feed_url": "https://kill-the-newsletter.com/feeds/eyvqcb5thrgv7pt4umj2.xml",
       "source_tier": "A",
-      "last_attempt_at": "2026-12-18T13:58:32.904176+00:00",
-      "last_success_at": "2026-12-18T13:58:32.904176+00:00",
+      "last_attempt_at": "2026-12-19T12:14:52.726672+00:00",
+      "last_success_at": "2026-12-19T12:14:52.726672+00:00",
       "last_error": null,
       "last_article_count": 0,
       "consecutive_fails": 0,
-      "recent_7d_success": 16,
-      "recent_7d_total": 16,
+      "recent_7d_success": 15,
+      "recent_7d_total": 15,
       "latest_article_at": null,
       "stale_days": null,
       "status": "ok"
@@ -7446,13 +7469,13 @@
       "source_name": "MLex AI (KtN)",
       "feed_url": "https://kill-the-newsletter.com/feeds/0ir80wigiatnud8bexc0.xml",
       "source_tier": "B",
-      "last_attempt_at": "2026-12-18T13:58:32.904176+00:00",
-      "last_success_at": "2026-12-18T13:58:32.904176+00:00",
+      "last_attempt_at": "2026-12-19T12:14:52.726672+00:00",
+      "last_success_at": "2026-12-19T12:14:52.726672+00:00",
       "last_error": null,
       "last_article_count": 0,
       "consecutive_fails": 0,
-      "recent_7d_success": 16,
-      "recent_7d_total": 16,
+      "recent_7d_success": 15,
+      "recent_7d_total": 15,
       "latest_article_at": null,
       "stale_days": null,
       "status": "ok"
@@ -7461,13 +7484,13 @@
       "source_name": "EDPS (KtN)",
       "feed_url": "https://kill-the-newsletter.com/feeds/57vrbnl13yfzqwv3teb0.xml",
       "source_tier": "S",
-      "last_attempt_at": "2026-12-18T13:58:32.904176+00:00",
-      "last_success_at": "2026-12-18T13:58:32.904176+00:00",
+      "last_attempt_at": "2026-12-19T12:14:52.726672+00:00",
+      "last_success_at": "2026-12-19T12:14:52.726672+00:00",
       "last_error": null,
       "last_article_count": 0,
       "consecutive_fails": 0,
-      "recent_7d_success": 16,
-      "recent_7d_total": 16,
+      "recent_7d_success": 15,
+      "recent_7d_total": 15,
       "latest_article_at": null,
       "stale_days": null,
       "status": "ok"
@@ -7476,43 +7499,43 @@
       "source_name": "OAIC (KtN)",
       "feed_url": "https://kill-the-newsletter.com/feeds/4n2ehrjdddcz86rcari4.xml",
       "source_tier": "S",
-      "last_attempt_at": "2026-12-18T13:58:32.904176+00:00",
-      "last_success_at": "2026-12-18T13:58:32.904176+00:00",
+      "last_attempt_at": "2026-12-19T12:14:52.726672+00:00",
+      "last_success_at": "2026-12-19T12:14:52.726672+00:00",
       "last_error": null,
       "last_article_count": 1,
       "consecutive_fails": 0,
-      "recent_7d_success": 16,
-      "recent_7d_total": 16,
+      "recent_7d_success": 15,
+      "recent_7d_total": 15,
       "latest_article_at": "2026-12-18T03:55:15.062000+00:00",
-      "stale_days": 0,
+      "stale_days": 1,
       "status": "ok"
     },
     {
       "source_name": "TechPolicy Press (KtN)",
       "feed_url": "https://kill-the-newsletter.com/feeds/3yjfc4v17nj9t1yrkhnx.xml",
       "source_tier": "A",
-      "last_attempt_at": "2026-12-18T13:58:32.904176+00:00",
-      "last_success_at": "2026-12-18T13:58:32.904176+00:00",
+      "last_attempt_at": "2026-12-19T12:14:52.726672+00:00",
+      "last_success_at": "2026-12-19T12:14:52.726672+00:00",
       "last_error": null,
       "last_article_count": 5,
       "consecutive_fails": 0,
-      "recent_7d_success": 16,
-      "recent_7d_total": 16,
+      "recent_7d_success": 15,
+      "recent_7d_total": 15,
       "latest_article_at": "2026-12-17T20:39:52.794000+00:00",
-      "stale_days": 0,
+      "stale_days": 1,
       "status": "ok"
     },
     {
       "source_name": "NIST AISI (KtN)",
       "feed_url": "https://kill-the-newsletter.com/feeds/h7ma698632mz98ydqg93.xml",
       "source_tier": "S",
-      "last_attempt_at": "2026-12-18T13:58:32.904176+00:00",
-      "last_success_at": "2026-12-18T13:58:32.904176+00:00",
+      "last_attempt_at": "2026-12-19T12:14:52.726672+00:00",
+      "last_success_at": "2026-12-19T12:14:52.726672+00:00",
       "last_error": null,
       "last_article_count": 0,
       "consecutive_fails": 0,
-      "recent_7d_success": 16,
-      "recent_7d_total": 16,
+      "recent_7d_success": 15,
+      "recent_7d_total": 15,
       "latest_article_at": null,
       "stale_days": null,
       "status": "ok"
@@ -7521,121 +7544,118 @@
       "source_name": "Brookings TechTank (KtN)",
       "feed_url": "https://kill-the-newsletter.com/feeds/btrel8v1yu4h5i4xcsze.xml",
       "source_tier": "B",
-      "last_attempt_at": "2026-12-18T13:58:32.904176+00:00",
-      "last_success_at": "2026-12-18T13:58:32.904176+00:00",
+      "last_attempt_at": "2026-12-19T12:14:52.726672+00:00",
+      "last_success_at": "2026-12-19T12:14:52.726672+00:00",
       "last_error": null,
       "last_article_count": 11,
       "consecutive_fails": 0,
-      "recent_7d_success": 16,
-      "recent_7d_total": 16,
+      "recent_7d_success": 15,
+      "recent_7d_total": 15,
       "latest_article_at": "2026-12-17T11:59:45.761000+00:00",
-      "stale_days": 1,
+      "stale_days": 2,
       "status": "ok"
     }
   ],
   "topics_by_window": {
     "24h": [
       {
-        "emoji": "⚖️",
-        "name": "美国州级 AI 立法与审查",
-        "blurb": "州级 AI 立法与独立审查提案",
-        "article_ids": [
-          3391,
-          3398
-        ]
-      },
-      {
-        "emoji": "🔐",
-        "name": "自动化决策与数字合规",
-        "blurb": "自动化决策透明度与数字综合提案",
-        "article_ids": [
-          3400,
-          3395
-        ]
-      },
-      {
         "emoji": "🤖",
-        "name": "聊天机器人安全与责任",
-        "blurb": "Grok 涉自杀建议诉讼",
+        "name": "AI Agent 隐私与安全治理",
+        "blurb": "Agent 数据流风险与安全承诺",
         "article_ids": [
-          3394
+          3401,
+          3407
         ]
       },
       {
         "emoji": "👶",
-        "name": "未成年人网络与校园保护",
-        "blurb": "马萨诸塞州无手机校园法案",
+        "name": "未成年人网络保护立法",
+        "blurb": "KIDS 法案聚焦未成年人保护",
         "article_ids": [
-          3388
+          3403
+        ]
+      },
+      {
+        "emoji": "⚖️",
+        "name": "州级 AI 立法与监管态势",
+        "blurb": "美国州级 AI 立法趋势分析",
+        "article_ids": [
+          3402
+        ]
+      },
+      {
+        "emoji": "🏦",
+        "name": "金融领域 AI 风险监管",
+        "blurb": "欧盟金融监管者警示 AI 风险",
+        "article_ids": [
+          3406
         ]
       },
       {
         "emoji": "🔀",
         "name": "其他治理动态",
-        "blurb": "隐私与 AI 劳动议题及政策追踪",
+        "blurb": "隐私团队商业价值证明",
         "article_ids": [
-          3399,
-          3389
+          3404
         ]
       }
     ],
     "72h": [
       {
         "emoji": "👶",
-        "name": "未成年人网络保护与AI",
-        "blurb": "未成年人隐私、成瘾与校园手机立法",
+        "name": "未成年人网络保护与平台责任",
+        "blurb": "KIDS法案、TikTok罚单与青少年功能",
         "article_ids": [
-          3374,
+          3403,
+          3384,
           3397,
-          3375,
           3388,
-          3369,
-          3384
+          3375,
+          3369
         ]
       },
       {
         "emoji": "⚖️",
-        "name": "前沿AI监管与州级立法",
-        "blurb": "州级AI立法、总检察长执法与审查机制",
+        "name": "州级AI立法与总检察长执法",
+        "blurb": "州法综述、总检察长诉讼与和解",
         "article_ids": [
           3391,
-          3366,
+          3402,
+          3407,
           3379,
-          3398,
-          3382,
-          3354
+          3382
         ]
       },
       {
         "emoji": "🤖",
-        "name": "AI Agent安全与恶意利用",
-        "blurb": "AI Agent遭攻击及联邦安全警报",
+        "name": "AI Agent 与前沿模型安全",
+        "blurb": "Agent隐私、安全标准与审查员法案",
         "article_ids": [
-          3353,
-          3358
-        ]
-      },
-      {
-        "emoji": "🔐",
-        "name": "AI安全与隐私执法动态",
-        "blurb": "AI安全标准争议与隐私执法",
-        "article_ids": [
-          3394,
+          3401,
           3377,
-          3400,
-          3364,
-          3352
+          3398,
+          3406
         ]
       },
       {
         "emoji": "📢",
-        "name": "算法治理与数字立法",
-        "blurb": "算法管理、定价与欧盟数字提案",
+        "name": "算法治理与数字综合提案",
+        "blurb": "算法管理、定价与欧盟数字综合提案",
         "article_ids": [
           3395,
           3373,
           3380,
+          3400
+        ]
+      },
+      {
+        "emoji": "🔀",
+        "name": "其他治理动态",
+        "blurb": "隐私团队价值与政策追踪等",
+        "article_ids": [
+          3394,
           3399,
+          3404,
           3389
         ]
       }
@@ -7643,12 +7663,10 @@
     "120h": [
       {
         "emoji": "🤖",
-        "name": "AI Agent 竞争与安全治理",
-        "blurb": "监管要求开放接入并警示 Agent 风险",
+        "name": "AI Agent 治理与安全",
+        "blurb": "Agent 数据隐私、恶意利用与产品动态",
         "article_ids": [
-          3334,
-          3360,
-          3365,
+          3401,
           3353,
           3358,
           3339,
@@ -7657,9 +7675,10 @@
       },
       {
         "emoji": "👶",
-        "name": "未成年人网络与 AI 保护",
-        "blurb": "社媒禁令、成瘾设计与隐私和解",
+        "name": "未成年人网络保护",
+        "blurb": "社媒禁令、成瘾设计与青少年隐私",
         "article_ids": [
+          3403,
           3374,
           3349,
           3384,
@@ -7671,57 +7690,61 @@
       },
       {
         "emoji": "⚖️",
-        "name": "前沿 AI 立法与司法问责",
-        "blurb": "州级立法、总检察长诉讼与审查机制",
+        "name": "平台竞争与互操作性",
+        "blurb": "CMA 要求开放 WhatsApp 与移动平台承诺",
+        "article_ids": [
+          3334,
+          3360,
+          3365,
+          3356,
+          3357
+        ]
+      },
+      {
+        "emoji": "📜",
+        "name": "AI 立法与前沿模型监管",
+        "blurb": "州级立法、审查员法案与前沿 AI 诉讼",
         "article_ids": [
           3391,
-          3331,
+          3402,
           3366,
           3379,
           3398,
           3382,
-          3354
+          3345,
+          3346
         ]
       },
       {
-        "emoji": "💼",
-        "name": "AI 劳动与算法管理规制",
-        "blurb": "职场人类控制、算法定价与零工冲击",
+        "emoji": "🏢",
+        "name": "算法管理与职场 AI 规制",
+        "blurb": "职场算法控制、自动化决策与定价监管",
         "article_ids": [
           3351,
           3373,
-          3336,
+          3354,
           3380,
+          3400,
           3399
-        ]
-      },
-      {
-        "emoji": "🛰️",
-        "name": "全球 AI 安全与治理议程",
-        "blurb": "领导人警告、安全标准与透明度指南",
-        "article_ids": [
-          3345,
-          3346,
-          3377,
-          3330,
-          3350,
-          3333,
-          3394
         ]
       },
       {
         "emoji": "🔀",
         "name": "其他治理动态",
-        "blurb": "数据保护、平台承诺与隐私执法",
+        "blurb": "心理健康、间谍软件、隐私团队等",
         "article_ids": [
+          3333,
+          3394,
+          3407,
           3332,
-          3400,
+          3377,
+          3406,
           3395,
-          3356,
-          3357,
           3341,
           3364,
+          3350,
           3352,
+          3404,
           3389
         ]
       }
@@ -7729,23 +7752,23 @@
     "360h": [
       {
         "emoji": "🤖",
-        "name": "AI Agent 监管与安全治理",
-        "blurb": "Agent 规则、安全漏洞与恶意利用",
+        "name": "AI Agent 治理与安全",
+        "blurb": "Agent 监管、标准与安全风险",
         "article_ids": [
           3274,
           3291,
+          3401,
           3266,
           3281,
           3313,
           3353,
-          3242,
           3358
         ]
       },
       {
         "emoji": "⚖️",
-        "name": "平台守门人与竞争执法",
-        "blurb": "CMA 调查 Meta 及 DMA 云监管",
+        "name": "平台竞争与数字市场执法",
+        "blurb": "CMA/DMA 对平台与云服务执法",
         "article_ids": [
           3297,
           3334,
@@ -7755,19 +7778,18 @@
           3360,
           3365,
           3356,
-          3357,
-          3245
+          3357
         ]
       },
       {
         "emoji": "👶",
-        "name": "未成年人网络保护与年龄适配",
-        "blurb": "社媒禁令、年龄设计与隐私和解",
+        "name": "未成年人网络保护",
+        "blurb": "未成年人隐私与社媒限制立法",
         "article_ids": [
+          3403,
           3374,
-          3249,
-          3250,
           3349,
+          3407,
           3384,
           3397,
           3388
@@ -7775,28 +7797,32 @@
       },
       {
         "emoji": "🛡️",
-        "name": "前沿 AI 安全与风险框架",
-        "blurb": "超级智能风险、安全立法与警报",
+        "name": "前沿 AI 安全与风险治理",
+        "blurb": "前沿模型安全、立法与风险预警",
         "article_ids": [
           3284,
-          3316,
           3377,
-          3328,
+          3406,
+          3244,
+          3331,
           3366,
           3379,
-          3398,
-          3345,
-          3346
+          3328,
+          3316,
+          3398
         ]
       },
       {
         "emoji": "💼",
-        "name": "职场算法管理与就业保护",
-        "blurb": "脑数据监控、算法管理与工资实验",
+        "name": "AI 职场与算法管理规制",
+        "blurb": "算法管理、就业与自动化决策",
         "article_ids": [
           3276,
+          3332,
           3351,
           3373,
+          3400,
+          3326,
           3336,
           3380
         ]
@@ -7804,36 +7830,26 @@
       {
         "emoji": "🔀",
         "name": "其他治理动态",
-        "blurb": "隐私、生物识别与数字身份等",
+        "blurb": "隐私、身份与安全等杂项动态",
         "article_ids": [
           3333,
           3391,
           3300,
           3394,
-          3332,
-          3400,
-          3244,
+          3402,
           3275,
-          3331,
-          3395,
           3264,
           3252,
+          3345,
+          3290,
           3354,
           3267,
           3261,
           3341,
-          3326,
+          3346,
           3285,
           3292,
-          3364
-        ]
-      },
-      {
-        "emoji": "🔀",
-        "name": "其他治理动态",
-        "blurb": "未归入主类的候选选题",
-        "article_ids": [
-          3290
+          3395
         ]
       }
     ]
