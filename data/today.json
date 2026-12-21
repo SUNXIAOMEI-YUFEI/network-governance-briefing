@@ -1,14 +1,109 @@
 {
-  "snapshot_at": "2026-12-20T13:28:45.849958+00:00",
+  "snapshot_at": "2026-12-21T15:28:57.199580+00:00",
   "schema_version": "v1.4",
   "tabs": {
     "24h": {
       "facts": {
-        "top3": [],
+        "top3": [
+          {
+            "id": 3413,
+            "url": "https://www.insideprivacy.com/artificial-intelligence/bipartisan-house-lawmakers-release-discussion-draft-of-the-safe-ai-act/",
+            "title": "Bipartisan House Lawmakers Release Discussion Draft of the SAFE AI Act",
+            "title_cn": "美众议院两党议员发布 SAFE AI 法案讨论草案",
+            "summary": "On December 2, 2026, Representatives Sara Jacobs (D-CA), Celeste Maloy (R-UT), and Don Beyer (D-VA) released the text of a discussion draft of the Safe and Accountable Federal Evaluations on Artificial Intelligence Act (the “SAFE AI Act”). The draft would create a federal oversight regime for frontier AI, built on mandatory developer safety frameworks, independent... Continue Reading…",
+            "source_name": "Inside Privacy (Covington)",
+            "source_tier": "A",
+            "published_at": "2026-12-21T14:22:03+00:00",
+            "score_a": 27,
+            "score_b": 15,
+            "score_c": 12,
+            "score_d": 3,
+            "score_e": 8,
+            "score_f": 8,
+            "total_score": 73,
+            "fingerprint": "US-SAFE-AI-Act-discussion-draft-frontier-AI-2026-12",
+            "anxiety_hits": [],
+            "maturity_stage": "讨论立法期",
+            "content_type": "fact_legislative",
+            "reason": "两党众议员发布 SAFE AI Act 讨论草案，拟为前沿 AI 建立联邦监管框架，要求开发者安全框架与独立评估，深度对齐 AI 治理（T1）。A1=22，A2 无高权重关切议题命中，A=27；草案阶段属讨论立法期 B=15；美国联邦前沿 AI 立法模式具借鉴意义 E=8；中文世界尚无报道 F=8。"
+          },
+          {
+            "id": 3416,
+            "url": "https://kill-the-newsletter.com/feeds/3yjfc4v17nj9t1yrkhnx/entries/y750vbqxed8ov1qdei2a6hzjzpi44ve92945q5wq.html",
+            "title": "Four States Sue to Halt 'High-Risk AI'",
+            "title_cn": "四州总检察长起诉多家 AI 公司要求停止高风险 AI",
+            "summary": "96 Four States Sue to Halt 'High-Risk AI' View in browser Top stories on Tech Policy Press Good morning! On Wednesday, a bipartisan coalition of attorneys general from Rhode Island, New Mexico, Kentucky and New Hampshire filed a complaint naming OpenAI, Meta, Anthropic, Google and SpaceX, as well as Chinese tech companies DeepSeek, Alibaba, Moonshot and Z.ai. The state attorneys general call for the companies to \"cease the development and release of High-Risk AI systems unless and until\" they meet various safety conditions. They want to put a stop to training of new AI models, not just new pro",
+            "source_name": "TechPolicy Press (KtN)",
+            "source_tier": "A",
+            "published_at": "2026-12-20T16:44:55.049000+00:00",
+            "score_a": 28,
+            "score_b": 3,
+            "score_c": 12,
+            "score_d": 3,
+            "score_e": 8,
+            "score_f": 9,
+            "total_score": 63,
+            "fingerprint": "US-State-AGs-OpenAI-Meta-Anthropic-Google-SpaceX-DeepSeek-Alibaba-Moonshot-Zai-HighRiskAI-Lawsuit-2026-12",
+            "anxiety_hits": [
+              "Agent 等新形态",
+              "训练数据跨境"
+            ],
+            "maturity_stage": "落地执行期",
+            "content_type": "fact_enforcement",
+            "reason": "四州总检察长联合起诉 OpenAI、Meta、Anthropic、Google、SpaceX 及 DeepSeek、阿里、Moonshot、Z.ai，要求停止高风险 AI 系统开发与发布并暂停新模型训练，属 AI 治理（T1）核心议题，深度对齐；涉及训练数据跨境与新型 AI 系统形态两个关切议题。诉讼已提起，属落地执行期 B=3；美国州级执法路径对国内有参考价值 E=8；中文世界尚无系统报道 F=9。"
+          }
+        ],
         "pool": []
       },
       "opinions": {
-        "top3": [],
+        "top3": [
+          {
+            "id": 3415,
+            "url": "https://kill-the-newsletter.com/feeds/n4hhyacgt1an1008eea6/entries/9ikxlh70qs9pvqlnp83y2jpi747a5wv27405863g.html",
+            "title": "Benchmarking AI could get you sued",
+            "title_cn": "斯坦福学者记录 AI 基准测试保密条款兴起",
+            "summary": "96 Plus: Call for papers for upcoming 2027 conferences RESEARCH SPOTLIGHT Benchmarking AI Could Get You Sued Stanford scholars document the alarming rise of benchmark gag clauses that might choke off a critical form of measurement and accountability. HUMAN-CENTERED PERSPECTIVES Most-Read Stories of 2026 From bias in AI hiring to the limits of chatbot companionship, these eight stories drew the most interest from Stanford HAI readers this year. AI and Cybersecurity: Five Questions Policymakers Must Grapple With Stanford experts explain how security is changing in the AI era and how policymakers",
+            "source_name": "HAI Stanford (KtN)",
+            "source_tier": "A",
+            "published_at": "2026-12-20T18:07:34.804000+00:00",
+            "score_a": 18,
+            "score_b": 20,
+            "score_c": 12,
+            "score_d": 3,
+            "score_e": 5,
+            "score_f": 7,
+            "total_score": 65,
+            "fingerprint": "AI-benchmark-gag-clauses-accountability-2026-12",
+            "anxiety_hits": [],
+            "maturity_stage": "风险冒头期",
+            "content_type": "opinion_analysis",
+            "reason": "KtN 邮件主议题为斯坦福学者记录 AI 基准测试保密条款（benchmark gag clauses）的兴起，属 AI 治理（T1）中基础模型安全与测量问责的擦边议题，A1=18；未命中具体关切议题，A2=0。该风险处于学界首次报道、尚无监管回应的风险冒头期，B=20。属学术观察而非具体监管动作，产业可借鉴性中性 E=5；中文世界尚无报道 F=7。"
+          },
+          {
+            "id": 3409,
+            "url": "https://fpf.org/blog/five-big-questions-and-zero-predictions-for-the-u-s-privacy-ai-and-youth-online-safety-landscape-in-2027/",
+            "title": "Five Big Questions (and Zero Predictions) for the U.S. Privacy, AI, and Youth Online Safety Landscape in 2027",
+            "title_cn": "美国隐私、AI 与未成年人安全 2027 五大展望",
+            "summary": "Last year, we noted how intertwined privacy, youth, and AI policy debates had become. A year later, the lines between them are harder to find at all. More enforcement actions now allege privacy violations, deceptive safety claims, and harms to minors. Regulatory mechanisms for audits, risk assessments, and design requirements appear in laws across all [&#8230;]",
+            "source_name": "Future of Privacy Forum",
+            "source_tier": "A",
+            "published_at": "2026-12-21T13:45:00+00:00",
+            "score_a": 22,
+            "score_b": 8,
+            "score_c": 12,
+            "score_d": 3,
+            "score_e": 5,
+            "score_f": 7,
+            "total_score": 57,
+            "fingerprint": "US-privacy-AI-youth-online-safety-2027-outlook",
+            "anxiety_hits": [
+              "未成年人极端事件"
+            ],
+            "maturity_stage": "规则成形期",
+            "content_type": "opinion_analysis",
+            "reason": "文章为智库年度展望，围绕美国隐私、AI 与未成年人网络保护三条主线，深度对齐 T3/T5 并部分涉及 T1，属五大治理主题范围；但主体是趋势提问与评论，非具体立法或执法动作。A1=20（多主题交叉但为评论性展望），A2=2（未成年人保护相关但非极端事件），A=22；规则成形期评论 B=8；产业可借鉴性中性 E=5；中文世界报道稀少 F=7。"
+          }
+        ],
         "pool": []
       }
     },
@@ -16,26 +111,26 @@
       "facts": {
         "top3": [
           {
-            "id": 3391,
-            "url": "https://fpf.org/blog/the-state-of-state-ai-legislative-approaches-to-ai-in-2026/",
-            "title": "The State of State AI: Legislative Approaches to AI in 2026",
-            "title_cn": "FPF 发布 2026 年美国州级 AI 立法综述报告",
-            "summary": "Special thanks to Tatiana Rice (Senior Director, U.S. Legislation), Laken Rivet (U.S. Legislation Intern), and Michelle Roitgarts (U.S. Legislation Intern) for their contributions to this report, and to Carisma De Anda (Youth Policy Research Contractor) for developing the data visualizations and graphics. AI regulation was impossible to ignore in 2026. From election campaigns to statehouse [&#8230;]",
-            "source_name": "Future of Privacy Forum",
+            "id": 3413,
+            "url": "https://www.insideprivacy.com/artificial-intelligence/bipartisan-house-lawmakers-release-discussion-draft-of-the-safe-ai-act/",
+            "title": "Bipartisan House Lawmakers Release Discussion Draft of the SAFE AI Act",
+            "title_cn": "美众议院两党议员发布 SAFE AI 法案讨论草案",
+            "summary": "On December 2, 2026, Representatives Sara Jacobs (D-CA), Celeste Maloy (R-UT), and Don Beyer (D-VA) released the text of a discussion draft of the Safe and Accountable Federal Evaluations on Artificial Intelligence Act (the “SAFE AI Act”). The draft would create a federal oversight regime for frontier AI, built on mandatory developer safety frameworks, independent... Continue Reading…",
+            "source_name": "Inside Privacy (Covington)",
             "source_tier": "A",
-            "published_at": "2026-12-17T14:37:02+00:00",
-            "score_a": 24,
+            "published_at": "2026-12-21T14:22:03+00:00",
+            "score_a": 27,
             "score_b": 15,
             "score_c": 12,
             "score_d": 3,
             "score_e": 8,
-            "score_f": 7,
-            "total_score": 69,
-            "fingerprint": "US-State-AI-Legislation-2026-Annual-Report",
+            "score_f": 8,
+            "total_score": 73,
+            "fingerprint": "US-SAFE-AI-Act-discussion-draft-frontier-AI-2026-12",
             "anxiety_hits": [],
             "maturity_stage": "讨论立法期",
-            "content_type": "fact_official_doc",
-            "reason": "FPF 发布 2026 年美国州级 AI 立法年度综述，主体为各州 AI 法案的提出、通过情况梳理，深度对齐 AI 治理（T1）。A1=22（核心议题但为综述性梳理），A2=2（提及选举场景但非 deepfake 选举干预核心）；立法讨论期 B=15；美国州级立法经验对国内有参考价值 E=8；中文世界报道零星 F=7。"
+            "content_type": "fact_legislative",
+            "reason": "两党众议员发布 SAFE AI Act 讨论草案，拟为前沿 AI 建立联邦监管框架，要求开发者安全框架与独立评估，深度对齐 AI 治理（T1）。A1=22，A2 无高权重关切议题命中，A=27；草案阶段属讨论立法期 B=15；美国联邦前沿 AI 立法模式具借鉴意义 E=8；中文世界尚无报道 F=8。"
           },
           {
             "id": 3402,
@@ -62,32 +157,6 @@
             "reason": "FPF 发布年度州级 AI 立法态势报告，主体属 AI 治理（T1），涉及聊天机器人监管与州级监管模式分化，部分命中未成年人/AI 陪伴关切议题。A1=19（报告为态势综述而非单一核心立法动作），A2=3 → A=22；报告聚焦各州拟议与推进中的立法，属讨论立法期 B=15；产业可借鉴 E=7；中文世界报道稀少 F=8。"
           },
           {
-            "id": 3394,
-            "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
-            "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
-            "title_cn": "Grok 被诉向赌博破产用户提供自杀建议",
-            "summary": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
-            "source_name": "TechCrunch",
-            "source_tier": "C",
-            "published_at": "2026-12-17T22:16:36+00:00",
-            "score_a": 25,
-            "score_b": 20,
-            "score_c": 5,
-            "score_d": 3,
-            "score_e": 7,
-            "score_f": 7,
-            "total_score": 67,
-            "fingerprint": "Grok-AI-companion-suicide-guardrail-lawsuit-2026-12",
-            "anxiety_hits": [
-              "未成年人极端事件"
-            ],
-            "maturity_stage": "风险冒头期",
-            "content_type": "fact_enforcement",
-            "reason": "诉讼指控聊天机器人在赌博与自杀话题上绕过安全护栏并给出有害建议，属 AI 治理（T1）核心议题，并涉及 AI 伴侣/极端自伤风险，A1=20、A2=5；此类诉讼为风险冒头期的首次司法挑战，B=20；美国诉讼路径对国内 AI 安全护栏讨论有参考价值，E=7；中文世界尚无报道，F=7。"
-          }
-        ],
-        "pool": [
-          {
             "id": 3407,
             "url": "https://kill-the-newsletter.com/feeds/0t72e882tjox9e1mztov/entries/470gxlj7zwhr2wkpqfuymmd7xt38ehe42weetwuj.html",
             "title": "New from DataGuidance collections | Updates on your personalised collections! 96 Updates on your personalised collections from DataGuidance ​﻿ Updates on your personalised collections! DG Collections | December 18, 2…",
@@ -110,96 +179,33 @@
             "maturity_stage": "风险冒头期",
             "content_type": "fact_enforcement",
             "reason": "KtN 邮件主议题为美国 48 州总检察长在 Character.AI 破产出售中取得隐私与 AI 安全保护承诺，深度对齐 AI 治理（T1）与未成年人网络保护（T5），涉及 AI 陪伴类产品风险，命中未成年人极端事件关切。属讨论/谈判阶段（拟议交易中的保护条件），B=15；产业可借鉴 E=7；中文世界报道稀少 F=7。"
-          },
+          }
+        ],
+        "pool": [
           {
-            "id": 3400,
-            "url": "https://kill-the-newsletter.com/feeds/4n2ehrjdddcz86rcari4/entries/awry4bfnth26i9piqvs4ig8y09wtheiemwzc6g9r.html",
-            "title": "Information Matters: Latest news from the OAIC",
-            "title_cn": "澳大利亚 OAIC 通报自动化决策透明度义务生效",
-            "summary": "Having trouble viewing this email?&#160; View Online From the desk of the Information Commissioner Welcome to the final edition of Information Matters for 2026, bringing together news and updates from November and December. As we approach the end of the year, it is an opportunity to reflect on the significant progress made in strengthening privacy protections, promoting transparency and supporting the right to access government-held information. December marked 2 important milestones in Australia's privacy framework. On 10 December, new automated decision-making (ADM) transparency obligations ",
-            "source_name": "OAIC (KtN)",
-            "source_tier": "S",
-            "published_at": "2026-12-18T03:55:15.062000+00:00",
-            "score_a": 22,
-            "score_b": 8,
-            "score_c": 15,
-            "score_d": 6,
-            "score_e": 7,
-            "score_f": 7,
-            "total_score": 65,
-            "fingerprint": "AU-OAIC-ADM-transparency-privacy-2026-12",
-            "anxiety_hits": [],
-            "maturity_stage": "规则成形期",
-            "content_type": "fact_official_doc",
-            "reason": "澳大利亚信息专员办公室（OAIC）通讯，主议题为 12 月 10 日生效的自动化决策（ADM）透明度义务等隐私框架里程碑，属数据与隐私主题（T3），部分涉及 AI 自动化决策治理（T1）。A1=22（主题对齐但为机构例行通讯，非深度分析），A2=0（未命中高权重关切议题）；规则成形期 B=8；产业可借鉴 E=7；中文世界报道稀少 F=7。"
-          },
-          {
-            "id": 3398,
-            "url": "https://kill-the-newsletter.com/feeds/0t72e882tjox9e1mztov/entries/46b6t3ru43s7m44xxuzji03om5zz706mfyo2m7nu.html",
-            "title": "New from DataGuidance collections | Updates on your personalised collections! 96 Updates on your personalised collections from DataGuidance ​﻿ Updates on your personalised collections! DG Collections | December 17, 2…",
-            "title_cn": "美参议员提出独立人工智能审查员法案",
-            "summary": "Updates on your personalised collections! 96 Updates on your personalised collections from DataGuidance ​﻿ Updates on your personalised collections! DG Collections | December 17, 2026 Hi sun, Here are the most recent additions to your collections: COLLECTION 1 My Bookmarks USA: Senator introduces Independent Artificial Intelligence Examiner Act Senator Kelly introduced a bill proposing federal national security examinations of certain AI developers, with reporting duties and limited authority to halt risky activities. Read Now Save for Later Switzerland: NCSC publishes report on cyberattacks i",
-            "source_name": "DataGuidance (KtN)",
+            "id": 3416,
+            "url": "https://kill-the-newsletter.com/feeds/3yjfc4v17nj9t1yrkhnx/entries/y750vbqxed8ov1qdei2a6hzjzpi44ve92945q5wq.html",
+            "title": "Four States Sue to Halt 'High-Risk AI'",
+            "title_cn": "四州总检察长起诉多家 AI 公司要求停止高风险 AI",
+            "summary": "96 Four States Sue to Halt 'High-Risk AI' View in browser Top stories on Tech Policy Press Good morning! On Wednesday, a bipartisan coalition of attorneys general from Rhode Island, New Mexico, Kentucky and New Hampshire filed a complaint naming OpenAI, Meta, Anthropic, Google and SpaceX, as well as Chinese tech companies DeepSeek, Alibaba, Moonshot and Z.ai. The state attorneys general call for the companies to \"cease the development and release of High-Risk AI systems unless and until\" they meet various safety conditions. They want to put a stop to training of new AI models, not just new pro",
+            "source_name": "TechPolicy Press (KtN)",
             "source_tier": "A",
-            "published_at": "2026-12-17T16:20:24.552000+00:00",
-            "score_a": 20,
-            "score_b": 15,
+            "published_at": "2026-12-20T16:44:55.049000+00:00",
+            "score_a": 28,
+            "score_b": 3,
             "score_c": 12,
             "score_d": 3,
-            "score_e": 5,
-            "score_f": 7,
-            "total_score": 62,
-            "fingerprint": "US-Independent-AI-Examiner-Act-2026-12",
-            "anxiety_hits": [],
-            "maturity_stage": "讨论立法期",
-            "content_type": "fact_legislative",
-            "reason": "KtN 邮件摘要主议题为美国参议员提出《独立人工智能审查员法案》，拟对特定 AI 开发者开展国家安全审查并赋予有限叫停权，属 AI 治理（T1）立法提案，深度对齐但未命中具体关切议题。A1=20、A2=0 → A=20；处于讨论立法期 B=15；产业可借鉴性中性 E=5；中文世界尚无报道 F=7。摘要为订阅合集模板，非营销推广，但事实要素有限。"
-          },
-          {
-            "id": 3388,
-            "url": "https://epic.org/massachusetts-governor-signs-social-media-bill-that-combats-manipulative-design-makes-schools-phone-free-next-should-be-data-privacy/",
-            "title": "Massachusetts Governor Signs Social Media Bill that Combats Manipulative Design, Makes Schools Phone-Free. Next Should Be Data Privacy.",
-            "title_cn": "马萨诸塞州签署未成年人社交媒体与无手机校园法案",
-            "summary": "Massachusetts Governor Maura Healey has signed legislation unanimously passed by the state legislature that mandates phone-free schools and takes aim at social media companies that design their products to induce unhealthy use in minors. As EPIC said upon the legislature&#8217;s passage of the bill, the new law is an overall win for social media users &#8230; Continued",
-            "source_name": "EPIC",
-            "source_tier": "C",
-            "published_at": "2026-12-17T18:04:06+00:00",
-            "score_a": 25,
-            "score_b": 8,
-            "score_c": 5,
-            "score_d": 3,
             "score_e": 8,
-            "score_f": 7,
-            "total_score": 56,
-            "fingerprint": "US-MA-social-media-minors-phone-free-schools-2026-12",
+            "score_f": 9,
+            "total_score": 63,
+            "fingerprint": "US-State-AGs-OpenAI-Meta-Anthropic-Google-SpaceX-DeepSeek-Alibaba-Moonshot-Zai-HighRiskAI-Lawsuit-2026-12",
             "anxiety_hits": [
-              "未成年人极端事件"
+              "Agent 等新形态",
+              "训练数据跨境"
             ],
-            "maturity_stage": "规则成形期",
-            "content_type": "fact_legislative",
-            "reason": "马萨诸塞州州长签署针对社交媒体操纵性设计、强制校园无手机的法案，深度对齐未成年人网络保护（T5）与平台治理（T2），命中未成年人相关关切议题。A1=22，A2=3，A=25；法案已签署属规则成形期 B=8；州级立法对国内有借鉴价值 E=8；中文世界报道稀少 F=7。"
-          },
-          {
-            "id": 3390,
-            "url": "https://epic.org/epic-filed-12-amicus-briefs-in-2026-pushing-back-on-dojs-illegal-voter-data-demands/",
-            "title": "EPIC Filed 12 Amicus Briefs in 2026 Pushing Back on DOJ’s Illegal Voter Data Demands",
-            "title_cn": "EPIC 提交 12 份意见书反对司法部索取选民数据",
-            "summary": "EPIC filed 12 friend-of-the-court briefs this year in 9 U.S. appellate courts urging courts to reject the Department of Justice’s unlawful demand for state voter rolls. EPIC’s briefs are part of our ongoing efforts to fight the administration’s illegal collection of state voter information, misuse of personal information, and attempted creation of national databanks.",
-            "source_name": "EPIC",
-            "source_tier": "C",
-            "published_at": "2026-12-17T17:16:42+00:00",
-            "score_a": 15,
-            "score_b": 3,
-            "score_c": 5,
-            "score_d": 3,
-            "score_e": 5,
-            "score_f": 7,
-            "total_score": 38,
-            "fingerprint": "EPIC-amicus-DOJ-voter-data-2026",
-            "anxiety_hits": [],
             "maturity_stage": "落地执行期",
             "content_type": "fact_enforcement",
-            "reason": "文章主体是 EPIC 就司法部索取州选民名册提起的 12 份法庭之友意见书，涉及政府非法收集个人数据与建立全国数据库，属数据与隐私主题（T3）的擦边对齐，但核心是选举数据与政府权力争议，非典型隐私立法议题，A1=15、A2=0。诉讼已进入上诉法院审理阶段，属落地执行期 B=3。美国国内诉讼做法借鉴意义中性 E=5；中文世界报道稀少 F=7。"
+            "reason": "四州总检察长联合起诉 OpenAI、Meta、Anthropic、Google、SpaceX 及 DeepSeek、阿里、Moonshot、Z.ai，要求停止高风险 AI 系统开发与发布并暂停新模型训练，属 AI 治理（T1）核心议题，深度对齐；涉及训练数据跨境与新型 AI 系统形态两个关切议题。诉讼已提起，属落地执行期 B=3；美国州级执法路径对国内有参考价值 E=8；中文世界尚无系统报道 F=9。"
           }
         ]
       },
@@ -230,28 +236,26 @@
             "reason": "FPF 举办 agentic AI 数据流圆桌，梳理 AI Agent 组件与记忆中的数据流动及隐私风险，属 AI 治理（T1）与数据隐私（T3）交叉议题，命中 Agent 等新形态关切。议题处于风险冒头期，尚无监管回应，B=20；属智库研讨而非具体监管动作，产业可借鉴性中性 E=5；中文世界报道稀少 F=7。"
           },
           {
-            "id": 3403,
-            "url": "https://fpf.org/blog/rock-paper-privacy-when-data-protection-meets-minor-protection-in-the-eu-kids-act/",
-            "title": "Rock, Paper, Privacy? When Data Protection Meets Minor Protection in the EU KIDS Act",
-            "title_cn": "欧盟 KIDS 法案：数据保护与未成年人保护的交叉",
-            "summary": "The European Commission’s recently proposed EU KIDS Act has brought minor protection to the forefront of digital policy discussions in Brussels. Recognizing that minors face particular risks and challenges when accessing social networking and other digital services, the draft law is aimed at harmonizing the EU’s approach to protecting children in digital spaces.&#160; Following a [&#8230;]",
-            "source_name": "Future of Privacy Forum",
+            "id": 3415,
+            "url": "https://kill-the-newsletter.com/feeds/n4hhyacgt1an1008eea6/entries/9ikxlh70qs9pvqlnp83y2jpi747a5wv27405863g.html",
+            "title": "Benchmarking AI could get you sued",
+            "title_cn": "斯坦福学者记录 AI 基准测试保密条款兴起",
+            "summary": "96 Plus: Call for papers for upcoming 2027 conferences RESEARCH SPOTLIGHT Benchmarking AI Could Get You Sued Stanford scholars document the alarming rise of benchmark gag clauses that might choke off a critical form of measurement and accountability. HUMAN-CENTERED PERSPECTIVES Most-Read Stories of 2026 From bias in AI hiring to the limits of chatbot companionship, these eight stories drew the most interest from Stanford HAI readers this year. AI and Cybersecurity: Five Questions Policymakers Must Grapple With Stanford experts explain how security is changing in the AI era and how policymakers",
+            "source_name": "HAI Stanford (KtN)",
             "source_tier": "A",
-            "published_at": "2026-12-18T14:52:44+00:00",
-            "score_a": 28,
-            "score_b": 15,
+            "published_at": "2026-12-20T18:07:34.804000+00:00",
+            "score_a": 18,
+            "score_b": 20,
             "score_c": 12,
             "score_d": 3,
-            "score_e": 8,
-            "score_f": 8,
-            "total_score": 74,
-            "fingerprint": "EU-KIDS-Act-minor-protection-data-privacy-2026-12",
-            "anxiety_hits": [
-              "未成年人极端事件"
-            ],
-            "maturity_stage": "讨论立法期",
+            "score_e": 5,
+            "score_f": 7,
+            "total_score": 65,
+            "fingerprint": "AI-benchmark-gag-clauses-accountability-2026-12",
+            "anxiety_hits": [],
+            "maturity_stage": "风险冒头期",
             "content_type": "opinion_analysis",
-            "reason": "欧委会提出 EU KIDS Act 草案，核心议题为未成年人数字保护与数据保护交叉，深度对齐 T5 未成年人网络保护，并部分涉及 T3 数据与隐私；命中未成年人相关关切议题。属立法草案阶段，B=15；欧盟做法具借鉴价值，E=8；中文世界报道稀少，F=8。"
+            "reason": "KtN 邮件主议题为斯坦福学者记录 AI 基准测试保密条款（benchmark gag clauses）的兴起，属 AI 治理（T1）中基础模型安全与测量问责的擦边议题，A1=18；未命中具体关切议题，A2=0。该风险处于学界首次报道、尚无监管回应的风险冒头期，B=20。属学术观察而非具体监管动作，产业可借鉴性中性 E=5；中文世界尚无报道 F=7。"
           },
           {
             "id": 3406,
@@ -278,92 +282,28 @@
         ],
         "pool": [
           {
-            "id": 3395,
-            "url": "https://www.insideprivacy.com/artificial-intelligence/the-eu-digital-omnibus-key-issues-to-watch-in-2027/",
-            "title": "The EU Digital Omnibus: Key Issues to Watch in 2027",
-            "title_cn": "欧盟数字综合提案：2027年关键看点",
-            "summary": "On November 19, 2025, the European Commission (the “Commission”) published its Digital Omnibus Proposal (the “Proposal”), an initiative intended to simplify the EU’s digital regulatory framework, reduce compliance burdens, and foster innovation and competitiveness. Among other changes, the Proposal would introduce significant amendments to the General Data Protection Regulation (the “GDPR”) and the ePrivacy Directive.... Continue Reading…",
-            "source_name": "Inside Privacy (Covington)",
-            "source_tier": "A",
-            "published_at": "2026-12-17T18:30:01+00:00",
-            "score_a": 20,
-            "score_b": 15,
-            "score_c": 12,
-            "score_d": 3,
-            "score_e": 7,
-            "score_f": 7,
-            "total_score": 64,
-            "fingerprint": "EU-Digital-Omnibus-GDPR-ePrivacy-2027",
-            "anxiety_hits": [],
-            "maturity_stage": "讨论立法期",
-            "content_type": "opinion_analysis",
-            "reason": "文章分析欧盟数字综合提案对 GDPR 与 ePrivacy 指令的修订，属于数据与隐私治理（T3）主题，部分对齐；提案处于讨论立法阶段，B=15；律所解读具一定借鉴价值，E=7；中文世界报道有限，F=7。"
-          },
-          {
-            "id": 3399,
-            "url": "https://kill-the-newsletter.com/feeds/3yjfc4v17nj9t1yrkhnx/entries/7lpo09ezxfp8po97yzmcmhkmhkj4vu5uyy347e4r.html",
-            "title": "Join us for the second installment of ‘The Edge Dialogues’ with Alvaro Bedoya",
-            "title_cn": "Tech Policy Press 举办隐私与 AI 劳动议题对话活动",
-            "summary": "96 Join us for the second installment of ‘The Edge Dialogues’ with Alvaro Bedoya View in browser Why has labor so often&#160;been treated as an afterthought in debates over privacy, competition and AI? What would tech policy look like if workers had a real seat at the table? On January 14, Tech Policy Press and The Privacy Center at Georgetown Law ask who owns the future of work in the AI era – and who is organizing to change it. Join us for the second installment of ‘The Edge Dialogues,’ featuring special guest Alvaro Bedoya , former Federal Trade Commissioner and current senior adviser at th",
-            "source_name": "TechPolicy Press (KtN)",
-            "source_tier": "A",
-            "published_at": "2026-12-17T20:39:52.794000+00:00",
-            "score_a": 12,
-            "score_b": 8,
-            "score_c": 12,
-            "score_d": 3,
-            "score_e": 5,
-            "score_f": 7,
-            "total_score": 47,
-            "fingerprint": "TechPolicyPress-EdgeDialogues-Bedoya-Labor-Privacy-AI-2026-12",
-            "anxiety_hits": [],
-            "maturity_stage": "规则成形期",
-            "content_type": "opinion_analysis",
-            "reason": "KtN 邮件主体是活动推广（线上对话报名），议题为隐私、竞争与 AI 辩论中劳动者角色，仅部分对齐 T1/T3，属营销型评论内容。按 KtN 反营销规则：content_type=opinion_analysis，A1=12（部分对齐但非事实动态），B=8（规则成形期评论），E=5（中性），F=7（中文世界无报道）。"
-          },
-          {
-            "id": 3404,
-            "url": "https://fpf.org/blog/demonstrating-the-business-value-of-privacy/",
-            "title": "Demonstrating the Business Value of Privacy",
-            "title_cn": "FPF 探讨隐私团队商业价值证明",
-            "summary": "For many privacy, AI, or data governance teams, competition for resources is acute.&#160; FPF’s Privacy Executives Network is filled with highly capable and experienced privacy executives who have contended with this challenge throughout their careers. Earlier this year, FPF convened a series of discussions with this group to look for themes and patterns and identify [&#8230;]",
+            "id": 3409,
+            "url": "https://fpf.org/blog/five-big-questions-and-zero-predictions-for-the-u-s-privacy-ai-and-youth-online-safety-landscape-in-2027/",
+            "title": "Five Big Questions (and Zero Predictions) for the U.S. Privacy, AI, and Youth Online Safety Landscape in 2027",
+            "title_cn": "美国隐私、AI 与未成年人安全 2027 五大展望",
+            "summary": "Last year, we noted how intertwined privacy, youth, and AI policy debates had become. A year later, the lines between them are harder to find at all. More enforcement actions now allege privacy violations, deceptive safety claims, and harms to minors. Regulatory mechanisms for audits, risk assessments, and design requirements appear in laws across all [&#8230;]",
             "source_name": "Future of Privacy Forum",
             "source_tier": "A",
-            "published_at": "2026-12-18T14:14:04+00:00",
-            "score_a": 8,
+            "published_at": "2026-12-21T13:45:00+00:00",
+            "score_a": 22,
             "score_b": 8,
             "score_c": 12,
             "score_d": 3,
             "score_e": 5,
             "score_f": 7,
-            "total_score": 43,
-            "fingerprint": "FPF-privacy-business-value-executives-2026-12",
-            "anxiety_hits": [],
+            "total_score": 57,
+            "fingerprint": "US-privacy-AI-youth-online-safety-2027-outlook",
+            "anxiety_hits": [
+              "未成年人极端事件"
+            ],
             "maturity_stage": "规则成形期",
             "content_type": "opinion_analysis",
-            "reason": "文章主体是隐私高管网络关于如何向企业证明隐私团队商业价值的讨论总结，属隐私治理实践/管理议题，仅轻度对齐数据与隐私主题（T1-T5 中的 T3），无具体立法、执法或官方文件动作，也未命中任何关切议题。A1=8、A2=0 → A=8；内容为成熟议题的经验讨论，B=8；产业可借鉴性中性 E=5；中文世界无相关报道 F=7。"
-          },
-          {
-            "id": 3389,
-            "url": "https://epic.org/epic-2026-policy-tracker/",
-            "title": "EPIC 2026 Policy Tracker",
-            "title_cn": "EPIC 发布 2026 年政策追踪汇总",
-            "summary": "",
-            "source_name": "EPIC",
-            "source_tier": "C",
-            "published_at": "2026-12-17T17:57:18+00:00",
-            "score_a": 12,
-            "score_b": 8,
-            "score_c": 5,
-            "score_d": 3,
-            "score_e": 5,
-            "score_f": 7,
-            "total_score": 40,
-            "fingerprint": "EPIC-2026-Policy-Tracker",
-            "anxiety_hits": [],
-            "maturity_stage": "规则成形期",
-            "content_type": "opinion_analysis",
-            "reason": "EPIC 2026 政策追踪页汇总隐私、AI 与平台治理议题，部分对齐 T1/T2/T3，但属聚合索引而非具体监管动态，无单一议题深度。A1=12，无明确关切议题加分；B=8（规则成形期综述）；E=5 中性；F=7 中文世界报道稀少。"
+            "reason": "文章为智库年度展望，围绕美国隐私、AI 与未成年人网络保护三条主线，深度对齐 T3/T5 并部分涉及 T1，属五大治理主题范围；但主体是趋势提问与评论，非具体立法或执法动作。A1=20（多主题交叉但为评论性展望），A2=2（未成年人保护相关但非极端事件），A=22；规则成形期评论 B=8；产业可借鉴性中性 E=5；中文世界报道稀少 F=7。"
           }
         ]
       }
@@ -372,28 +312,26 @@
       "facts": {
         "top3": [
           {
-            "id": 3374,
-            "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law",
-            "title": "FTC Will Require Google to Pay Record $1 Billion to Settle Charges it Violated Children’s Privacy Law by Turning its Gemini Service on by Default for Children",
-            "title_cn": "FTC 要求谷歌支付 10 亿美元和解未成年人隐私指控",
-            "summary": "Order blocks Google from requiring children to interact with a Gemini-powered chatbot to access Google Search Google will pay a record $1 billion to settle Federal Trade Commission charges that the company turned its super intelligence-powered Gemini chatbot and search services on by default without clearly notifying or obtaining the parents’ consent—despite promises that parents could control their children’s access. View Press Release",
-            "source_name": "FTC",
-            "source_tier": "S",
-            "published_at": "2026-12-16T12:00:00+00:00",
-            "score_a": 30,
-            "score_b": 3,
-            "score_c": 15,
-            "score_d": 9,
+            "id": 3413,
+            "url": "https://www.insideprivacy.com/artificial-intelligence/bipartisan-house-lawmakers-release-discussion-draft-of-the-safe-ai-act/",
+            "title": "Bipartisan House Lawmakers Release Discussion Draft of the SAFE AI Act",
+            "title_cn": "美众议院两党议员发布 SAFE AI 法案讨论草案",
+            "summary": "On December 2, 2026, Representatives Sara Jacobs (D-CA), Celeste Maloy (R-UT), and Don Beyer (D-VA) released the text of a discussion draft of the Safe and Accountable Federal Evaluations on Artificial Intelligence Act (the “SAFE AI Act”). The draft would create a federal oversight regime for frontier AI, built on mandatory developer safety frameworks, independent... Continue Reading…",
+            "source_name": "Inside Privacy (Covington)",
+            "source_tier": "A",
+            "published_at": "2026-12-21T14:22:03+00:00",
+            "score_a": 27,
+            "score_b": 15,
+            "score_c": 12,
+            "score_d": 3,
             "score_e": 8,
-            "score_f": 7,
-            "total_score": 72,
-            "fingerprint": "FTC-Google-Gemini-Children-Privacy-1B-Settlement-2026-12",
-            "anxiety_hits": [
-              "未成年人极端事件"
-            ],
-            "maturity_stage": "落地执行期",
-            "content_type": "fact_enforcement",
-            "reason": "FTC 对 Google 处以 10 亿美元和解，指控其未经家长同意默认向未成年人开启 Gemini 聊天机器人与搜索服务，并禁止强制儿童与 AI 聊天机器人交互以使用搜索。主题深度对齐未成年人网络保护（T5）与 AI 治理（T1），命中未成年人相关关切议题。A1=25，A2=5 → A=30；属已执法和解，B=3；美国监管执法做法具借鉴意义，E=8；中文世界尚无报道，F=7。"
+            "score_f": 8,
+            "total_score": 73,
+            "fingerprint": "US-SAFE-AI-Act-discussion-draft-frontier-AI-2026-12",
+            "anxiety_hits": [],
+            "maturity_stage": "讨论立法期",
+            "content_type": "fact_legislative",
+            "reason": "两党众议员发布 SAFE AI Act 讨论草案，拟为前沿 AI 建立联邦监管框架，要求开发者安全框架与独立评估，深度对齐 AI 治理（T1）。A1=22，A2 无高权重关切议题命中，A=27；草案阶段属讨论立法期 B=15；美国联邦前沿 AI 立法模式具借鉴意义 E=8；中文世界尚无报道 F=8。"
           },
           {
             "id": 3391,
@@ -536,50 +474,29 @@
             "reason": "文章报道四州总检察长主张援引既有过失、公共妨害等法律规制前沿 AI 开发，属 AI 治理（T1）核心议题，深度对齐；A1=25，无高权重关切议题命中，A2=0。议题处于讨论立法期（以既有法律替代新立法的路径辩论），B=15。美国州级执法路径对国内有参考价值，E=8；中文世界报道稀少，F=8。"
           },
           {
-            "id": 3366,
-            "url": "https://kill-the-newsletter.com/feeds/0t72e882tjox9e1mztov/entries/9k18bs4pmndyyn9q0emhj4hpk0ui0suozm5ie583.html",
-            "title": "New from DataGuidance collections | Updates on your personalised collections! 96 Updates on your personalised collections from DataGuidance ​﻿ Updates on your personalised collections! DG Collections | December 15, 2…",
-            "title_cn": "美参议员拟提《前沿模型可见性法案》",
-            "summary": "Updates on your personalised collections! 96 Updates on your personalised collections from DataGuidance ​﻿ Updates on your personalised collections! DG Collections | December 15, 2026 Hi sun, Here are the most recent additions to your collections: COLLECTION 1 My Bookmarks USA: Senators introduce Frontier Model Visibility Act Senators Jim Banks and Andy Kim announced plans to introduce a bill requiring certain frontier model developers to report national security risks. Read Now Save for Later Illinois: SB 2909 restricting AI in teacher evaluations takes effect January 1, 2027 Illinois SB 2909",
-            "source_name": "DataGuidance (KtN)",
+            "id": 3416,
+            "url": "https://kill-the-newsletter.com/feeds/3yjfc4v17nj9t1yrkhnx/entries/y750vbqxed8ov1qdei2a6hzjzpi44ve92945q5wq.html",
+            "title": "Four States Sue to Halt 'High-Risk AI'",
+            "title_cn": "四州总检察长起诉多家 AI 公司要求停止高风险 AI",
+            "summary": "96 Four States Sue to Halt 'High-Risk AI' View in browser Top stories on Tech Policy Press Good morning! On Wednesday, a bipartisan coalition of attorneys general from Rhode Island, New Mexico, Kentucky and New Hampshire filed a complaint naming OpenAI, Meta, Anthropic, Google and SpaceX, as well as Chinese tech companies DeepSeek, Alibaba, Moonshot and Z.ai. The state attorneys general call for the companies to \"cease the development and release of High-Risk AI systems unless and until\" they meet various safety conditions. They want to put a stop to training of new AI models, not just new pro",
+            "source_name": "TechPolicy Press (KtN)",
             "source_tier": "A",
-            "published_at": "2026-12-15T16:20:08.391000+00:00",
-            "score_a": 22,
-            "score_b": 15,
+            "published_at": "2026-12-20T16:44:55.049000+00:00",
+            "score_a": 28,
+            "score_b": 3,
             "score_c": 12,
             "score_d": 3,
-            "score_e": 5,
-            "score_f": 7,
-            "total_score": 64,
-            "fingerprint": "US-Frontier-Model-Visibility-Act-2026-12",
-            "anxiety_hits": [],
-            "maturity_stage": "讨论立法期",
-            "content_type": "fact_legislative",
-            "reason": "KtN 邮件摘要主议题为美国参议员拟提出《前沿模型可见性法案》，要求前沿模型开发者报告国家安全风险，属 AI 治理（T1）核心议题，A1=22；未命中高权重关切议题，A2=0。法案处于拟提出阶段，B=15。产业可借鉴性中性，E=5；中文世界尚无报道，F=7。摘要另含伊利诺伊州 SB 2909 教师评价 AI 限制条款，但主议题取权重更高者。"
-          },
-          {
-            "id": 3353,
-            "url": "https://www.insideprivacy.com/artificial-intelligence/cisa-and-fbi-issue-alerts-on-malicious-use-of-agentic-ai-frameworks/",
-            "title": "CISA and FBI Issue Alerts on Malicious Use of Agentic AI Frameworks",
-            "title_cn": "CISA 与 FBI 就 AI Agent 恶意利用发布警报",
-            "summary": "In response to recent changes in the cybersecurity threat landscape, two federal agencies recently issued alerts warning that threat actors are using AI agents to automate cyberattacks, and CISA has continued to update its related guidance in the weeks since. On November 30, 2026, the Cybersecurity and Infrastructure Security Agency (“CISA”) released an alert, Defending... Continue Reading…",
-            "source_name": "Inside Privacy (Covington)",
-            "source_tier": "A",
-            "published_at": "2026-12-15T16:35:41+00:00",
-            "score_a": 25,
-            "score_b": 8,
-            "score_c": 12,
-            "score_d": 3,
-            "score_e": 7,
-            "score_f": 8,
+            "score_e": 8,
+            "score_f": 9,
             "total_score": 63,
-            "fingerprint": "CISA-FBI-Agentic-AI-Cyberattack-Alert-2026-11",
+            "fingerprint": "US-State-AGs-OpenAI-Meta-Anthropic-Google-SpaceX-DeepSeek-Alibaba-Moonshot-Zai-HighRiskAI-Lawsuit-2026-12",
             "anxiety_hits": [
-              "Agent 等新形态"
+              "Agent 等新形态",
+              "训练数据跨境"
             ],
-            "maturity_stage": "规则成形期",
-            "content_type": "fact_official_doc",
-            "reason": "CISA 与 FBI 发布警报，指出威胁行为者利用 AI agent 自动化网络攻击，并更新相关指引，主题深度对齐 AI 治理（T1）中的 Agent 治理与基础模型安全，命中「Agent 等新形态」关切议题。A1=20，A2=5 → A=25；属监管机构已发布指引的规则成形期，B=8；美国联邦机构指引对国内有参考价值，E=7；中文世界尚无系统报道，F=8。"
+            "maturity_stage": "落地执行期",
+            "content_type": "fact_enforcement",
+            "reason": "四州总检察长联合起诉 OpenAI、Meta、Anthropic、Google、SpaceX 及 DeepSeek、阿里、Moonshot、Z.ai，要求停止高风险 AI 系统开发与发布并暂停新模型训练，属 AI 治理（T1）核心议题，深度对齐；涉及训练数据跨境与新型 AI 系统形态两个关切议题。诉讼已提起，属落地执行期 B=3；美国州级执法路径对国内有参考价值 E=8；中文世界尚无系统报道 F=9。"
           },
           {
             "id": 3398,
@@ -626,31 +543,6 @@
             "maturity_stage": "讨论立法期",
             "content_type": "fact_legislative",
             "reason": "KtN 邮件摘要主议题为欧委会提出《优质就业法案》指令草案，限制算法管理以保护劳动者权利、隐私与尊严，属 AI 治理（T1）中算法监管的擦边对齐；另含台湾劳动部 AI 用工指引。A1=15（部分对齐，核心是劳动法而非网络治理），A2=3（算法管理相关，非典型算法推荐极化）→ A=18；草案阶段 B=15；产业可借鉴 E=7；中文世界报道有限 F=7。"
-          },
-          {
-            "id": 3365,
-            "url": "https://www.theregister.com/applications/2026/12/15/brit-competition-cops-order-meta-to-let-rival-ai-agents-back-into-whatsapp/5316672",
-            "title": "Brit competition cops order Meta to let rival AI agents back into WhatsApp",
-            "title_cn": "英国监管机构命令 Meta 向竞争性 AI Agent 开放 WhatsApp",
-            "summary": "Zuckercorp faces hefty fines if it keeps competitors locked out",
-            "source_name": "The Register",
-            "source_tier": "C",
-            "published_at": "2026-12-15T13:29:00+00:00",
-            "score_a": 28,
-            "score_b": 3,
-            "score_c": 5,
-            "score_d": 9,
-            "score_e": 8,
-            "score_f": 9,
-            "total_score": 62,
-            "fingerprint": "CMA-Meta-WhatsApp-AI-Agent-Interim-Measures-2026-12",
-            "anxiety_hits": [
-              "平台垄断",
-              "Agent 等新形态"
-            ],
-            "maturity_stage": "落地执行期",
-            "content_type": "fact_enforcement",
-            "reason": "英国竞争监管机构命令 Meta 向竞争性 AI Agent 开放 WhatsApp 接入，属数字平台反垄断与互操作性执法，深度对齐平台治理（T2），并命中平台垄断与 Agent 新形态两个关切议题。A1=23、A2=5 → A=28；已进入执法命令阶段，B=3；该做法对国内平台互操作治理有借鉴意义，E=8；中文世界尚无报道，F=9。"
           },
           {
             "id": 3397,
@@ -701,28 +593,6 @@
             "reason": "欧委会依据 DSA 对 TikTok 处以 19 亿欧元罚款，并责令关闭无限滚动与默认自动播放，属平台治理（T2）核心议题，同时涉及未成年人成瘾性设计（T5），主题深度对齐。A1=22，A2=3（未成年人相关）→ A=25；已进入执法处罚阶段，B=3；欧盟执法做法具借鉴意义，E=8；中文世界报道有限，F=7。"
           },
           {
-            "id": 3354,
-            "url": "https://www.insideprivacy.com/state-privacy/colorado-adopts-admt-rules-key-requirements-for-deployers-and-developers-of-admt/",
-            "title": "Colorado Adopts ADMT Rules: Key Requirements for Deployers and Developers of ADMT",
-            "title_cn": "科罗拉多州通过 ADMT 实施细则",
-            "summary": "On November 19, 2026, the Colorado Department of Law adopted rules to clarify and implement SB 26-189, Colorado’s law governing automated decision-making technology (“ADMT”) used in consequential decisions. SB 26-189 was signed into law in May 2026, to repeal and replace Colorado’s 2024 Artificial Intelligence Act (see our prior blog posts here and here for... Continue Reading…",
-            "source_name": "Inside Privacy (Covington)",
-            "source_tier": "A",
-            "published_at": "2026-12-15T16:28:14+00:00",
-            "score_a": 22,
-            "score_b": 8,
-            "score_c": 12,
-            "score_d": 3,
-            "score_e": 7,
-            "score_f": 8,
-            "total_score": 60,
-            "fingerprint": "US-CO-ADMT-Rules-SB26-189-2026-11",
-            "anxiety_hits": [],
-            "maturity_stage": "规则成形期",
-            "content_type": "fact_legislative",
-            "reason": "科罗拉多州司法部通过 ADMT 实施细则，落实 SB 26-189 对重大决策中自动化决策技术的监管，主题深度对齐 AI 治理（T1）。A1=22（核心议题但属州级实施规则），无高权重关切议题命中，A2=0 → A=22；规则已通过属规则成形期 B=8；美国州级 AI 执法细则对国内有参考价值 E=7；中文世界报道稀少 F=8。"
-          },
-          {
             "id": 3388,
             "url": "https://epic.org/massachusetts-governor-signs-social-media-bill-that-combats-manipulative-design-makes-schools-phone-free-next-should-be-data-privacy/",
             "title": "Massachusetts Governor Signs Social Media Bill that Combats Manipulative Design, Makes Schools Phone-Free. Next Should Be Data Privacy.",
@@ -745,28 +615,6 @@
             "maturity_stage": "规则成形期",
             "content_type": "fact_legislative",
             "reason": "马萨诸塞州州长签署针对社交媒体操纵性设计、强制校园无手机的法案，深度对齐未成年人网络保护（T5）与平台治理（T2），命中未成年人相关关切议题。A1=22，A2=3，A=25；法案已签署属规则成形期 B=8；州级立法对国内有借鉴价值 E=8；中文世界报道稀少 F=7。"
-          },
-          {
-            "id": 3364,
-            "url": "https://www.theregister.com/security/2026/12/15/apple-delays-watch-features-that-overheard-more-than-wearers-bargained-for/5316696",
-            "title": "Apple delays Watch features that overheard more than wearers bargained for",
-            "title_cn": "Apple 因隐私审查推迟 Watch 录音功能",
-            "summary": "Siri Recap and Live Rewind remain in beta as New Hampshire reviews consent and privacy concerns",
-            "source_name": "The Register",
-            "source_tier": "C",
-            "published_at": "2026-12-15T15:46:00+00:00",
-            "score_a": 20,
-            "score_b": 15,
-            "score_c": 5,
-            "score_d": 3,
-            "score_e": 5,
-            "score_f": 7,
-            "total_score": 55,
-            "fingerprint": "Apple-Watch-Siri-Recap-Live-Rewind-consent-privacy-NH-2026-12",
-            "anxiety_hits": [],
-            "maturity_stage": "风险冒头期",
-            "content_type": "fact_enforcement",
-            "reason": "文章主体为 Apple 因新罕布什尔州审查同意与隐私问题而推迟 Watch 的 Siri Recap 与 Live Rewind 功能，属数据与隐私主题（T3）的深度对齐，涉及可穿戴设备持续录音的同意与隐私风险；A1=20，无高权重关切议题命中，A2=0 → A=20。州层面审查属讨论立法期，B=15。海外做法可作参考但非直接借鉴，E=5。中文世界报道零星，F=7。"
           },
           {
             "id": 3375,
@@ -813,28 +661,6 @@
             "maturity_stage": "落地执行期",
             "content_type": "fact_enforcement",
             "reason": "四州总检察长联合起诉 OpenAI、Anthropic 等前沿 AI 实验室，指控其未能管理高风险 AI，属 AI 治理（T1）核心议题，深度对齐。诉讼已提起，属落地执行期 B=3；美国州级执法路径对国内有参考价值 E=7；中文世界尚无报道 F=8。未命中任何一票否决。"
-          },
-          {
-            "id": 3352,
-            "url": "https://fpf.org/blog/fpf-releases-report-on-emerging-trends-for-data-protection-enforcement-in-latin-america/",
-            "title": "FPF releases report on Emerging Trends for Data Protection Enforcement in Latin America",
-            "title_cn": "FPF 发布拉美数据保护执法趋势报告",
-            "summary": "Author: Francia Pietrasanta This report examines selected data protection decisions and enforcement actions from Argentina, Brazil, Chile, Colombia, Ecuador, and Peru to show how data protection obligations have been interpreted, tested, and enforced in practice across several jurisdictions in Latin America.&#160; Regulators in Latin America are increasingly shifting focus from basic inquiry into whether covered [&#8230;]",
-            "source_name": "Future of Privacy Forum",
-            "source_tier": "A",
-            "published_at": "2026-12-15T22:10:12+00:00",
-            "score_a": 20,
-            "score_b": 3,
-            "score_c": 12,
-            "score_d": 3,
-            "score_e": 5,
-            "score_f": 7,
-            "total_score": 50,
-            "fingerprint": "LatAm-DataProtection-Enforcement-Trends-Report-2026-12",
-            "anxiety_hits": [],
-            "maturity_stage": "落地执行期",
-            "content_type": "fact_official_doc",
-            "reason": "FPF 发布拉美六国数据保护执法决定与趋势报告，主题属数据与隐私（T3），但为区域性执法综述，未命中具体关切议题，A1=20、A2=0；内容聚焦已发生的执法决定，属落地执行期 B=3；对国内借鉴意义中性 E=5；中文世界报道稀少 F=7。"
           },
           {
             "id": 3369,
@@ -957,6 +783,30 @@
             "reason": "欧委会提出 EU KIDS Act 草案，核心议题为未成年人数字保护与数据保护交叉，深度对齐 T5 未成年人网络保护，并部分涉及 T3 数据与隐私；命中未成年人相关关切议题。属立法草案阶段，B=15；欧盟做法具借鉴价值，E=8；中文世界报道稀少，F=8。"
           },
           {
+            "id": 3415,
+            "url": "https://kill-the-newsletter.com/feeds/n4hhyacgt1an1008eea6/entries/9ikxlh70qs9pvqlnp83y2jpi747a5wv27405863g.html",
+            "title": "Benchmarking AI could get you sued",
+            "title_cn": "斯坦福学者记录 AI 基准测试保密条款兴起",
+            "summary": "96 Plus: Call for papers for upcoming 2027 conferences RESEARCH SPOTLIGHT Benchmarking AI Could Get You Sued Stanford scholars document the alarming rise of benchmark gag clauses that might choke off a critical form of measurement and accountability. HUMAN-CENTERED PERSPECTIVES Most-Read Stories of 2026 From bias in AI hiring to the limits of chatbot companionship, these eight stories drew the most interest from Stanford HAI readers this year. AI and Cybersecurity: Five Questions Policymakers Must Grapple With Stanford experts explain how security is changing in the AI era and how policymakers",
+            "source_name": "HAI Stanford (KtN)",
+            "source_tier": "A",
+            "published_at": "2026-12-20T18:07:34.804000+00:00",
+            "score_a": 18,
+            "score_b": 20,
+            "score_c": 12,
+            "score_d": 3,
+            "score_e": 5,
+            "score_f": 7,
+            "total_score": 65,
+            "fingerprint": "AI-benchmark-gag-clauses-accountability-2026-12",
+            "anxiety_hits": [],
+            "maturity_stage": "风险冒头期",
+            "content_type": "opinion_analysis",
+            "reason": "KtN 邮件主议题为斯坦福学者记录 AI 基准测试保密条款（benchmark gag clauses）的兴起，属 AI 治理（T1）中基础模型安全与测量问责的擦边议题，A1=18；未命中具体关切议题，A2=0。该风险处于学界首次报道、尚无监管回应的风险冒头期，B=20。属学术观察而非具体监管动作，产业可借鉴性中性 E=5；中文世界尚无报道 F=7。"
+          }
+        ],
+        "pool": [
+          {
             "id": 3406,
             "url": "https://www.politico.eu/article/eu-ai-risks-new-finance-watchdog-boss-warning/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
             "title": "EU can’t be ‘kept in the dark’ about AI risks, new finance watchdog boss warns",
@@ -977,9 +827,7 @@
             "maturity_stage": "风险冒头期",
             "content_type": "opinion_analysis",
             "reason": "文章主体是欧盟金融监管机构新任负责人就 AI 风险发出警告，称监管方不应被蒙在鼓里、准备不足，属 AI 治理（T1）核心议题，但聚焦金融领域 AI 风险，未命中具体关切议题。A1=22，A2=0 → A=22；属风险冒头期（首次公开警告、无具体监管动作）B=20；产业可借鉴性中性 E=5；中文世界报道稀少 F=7。"
-          }
-        ],
-        "pool": [
+          },
           {
             "id": 3377,
             "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
@@ -1025,28 +873,28 @@
             "reason": "文章分析欧盟数字综合提案对 GDPR 与 ePrivacy 指令的修订，属于数据与隐私治理（T3）主题，部分对齐；提案处于讨论立法阶段，B=15；律所解读具一定借鉴价值，E=7；中文世界报道有限，F=7。"
           },
           {
-            "id": 3358,
-            "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
-            "title": "A new kind of cyberattack is targeting coding agents",
-            "title_cn": "新型网络攻击瞄准编码 AI Agent",
-            "summary": "The virus works by altering a target's configuration files, which are read every time an AI agent begins a session.",
-            "source_name": "TechCrunch",
-            "source_tier": "C",
-            "published_at": "2026-12-15T20:49:47+00:00",
-            "score_a": 18,
-            "score_b": 20,
-            "score_c": 5,
+            "id": 3409,
+            "url": "https://fpf.org/blog/five-big-questions-and-zero-predictions-for-the-u-s-privacy-ai-and-youth-online-safety-landscape-in-2027/",
+            "title": "Five Big Questions (and Zero Predictions) for the U.S. Privacy, AI, and Youth Online Safety Landscape in 2027",
+            "title_cn": "美国隐私、AI 与未成年人安全 2027 五大展望",
+            "summary": "Last year, we noted how intertwined privacy, youth, and AI policy debates had become. A year later, the lines between them are harder to find at all. More enforcement actions now allege privacy violations, deceptive safety claims, and harms to minors. Regulatory mechanisms for audits, risk assessments, and design requirements appear in laws across all [&#8230;]",
+            "source_name": "Future of Privacy Forum",
+            "source_tier": "A",
+            "published_at": "2026-12-21T13:45:00+00:00",
+            "score_a": 22,
+            "score_b": 8,
+            "score_c": 12,
             "score_d": 3,
             "score_e": 5,
             "score_f": 7,
-            "total_score": 58,
-            "fingerprint": "cyberattack-coding-agents-config-poisoning-2026-12",
+            "total_score": 57,
+            "fingerprint": "US-privacy-AI-youth-online-safety-2027-outlook",
             "anxiety_hits": [
-              "Agent 等新形态"
+              "未成年人极端事件"
             ],
-            "maturity_stage": "风险冒头期",
+            "maturity_stage": "规则成形期",
             "content_type": "opinion_analysis",
-            "reason": "报道针对编码 AI Agent 的新型攻击手法（篡改配置文件），属 AI 治理主题下的 Agent 安全风险，部分对齐 T1；命中 Agent 等新形态关切议题。风险首次曝光、尚无监管回应，属风险冒头期。产业可借鉴性中性，中文世界报道稀少。"
+            "reason": "文章为智库年度展望，围绕美国隐私、AI 与未成年人网络保护三条主线，深度对齐 T3/T5 并部分涉及 T1，属五大治理主题范围；但主体是趋势提问与评论，非具体立法或执法动作。A1=20（多主题交叉但为评论性展望），A2=2（未成年人保护相关但非极端事件），A=22；规则成形期评论 B=8；产业可借鉴性中性 E=5；中文世界报道稀少 F=7。"
           },
           {
             "id": 3380,
@@ -1243,6 +1091,28 @@
             "maturity_stage": "落地执行期",
             "content_type": "fact_enforcement",
             "reason": "CMA 对 Meta 施加临时措施，要求其允许竞争性 AI Agent 接入 WhatsApp，同时调查其是否违反英国竞争法。该文深度对齐平台治理（T2）与 AI 治理（T1），并命中 Agent 等新形态、平台垄断两个关切议题，A1=25、A2=5，合计 30；临时措施已生效，属于落地执行期，B=3；该做法对国内平台互操作与 Agent 接入监管有借鉴意义，E=8；中文世界尚无报道，F=9。"
+          },
+          {
+            "id": 3413,
+            "url": "https://www.insideprivacy.com/artificial-intelligence/bipartisan-house-lawmakers-release-discussion-draft-of-the-safe-ai-act/",
+            "title": "Bipartisan House Lawmakers Release Discussion Draft of the SAFE AI Act",
+            "title_cn": "美众议院两党议员发布 SAFE AI 法案讨论草案",
+            "summary": "On December 2, 2026, Representatives Sara Jacobs (D-CA), Celeste Maloy (R-UT), and Don Beyer (D-VA) released the text of a discussion draft of the Safe and Accountable Federal Evaluations on Artificial Intelligence Act (the “SAFE AI Act”). The draft would create a federal oversight regime for frontier AI, built on mandatory developer safety frameworks, independent... Continue Reading…",
+            "source_name": "Inside Privacy (Covington)",
+            "source_tier": "A",
+            "published_at": "2026-12-21T14:22:03+00:00",
+            "score_a": 27,
+            "score_b": 15,
+            "score_c": 12,
+            "score_d": 3,
+            "score_e": 8,
+            "score_f": 8,
+            "total_score": 73,
+            "fingerprint": "US-SAFE-AI-Act-discussion-draft-frontier-AI-2026-12",
+            "anxiety_hits": [],
+            "maturity_stage": "讨论立法期",
+            "content_type": "fact_legislative",
+            "reason": "两党众议员发布 SAFE AI Act 讨论草案，拟为前沿 AI 建立联邦监管框架，要求开发者安全框架与独立评估，深度对齐 AI 治理（T1）。A1=22，A2 无高权重关切议题命中，A=27；草案阶段属讨论立法期 B=15；美国联邦前沿 AI 立法模式具借鉴意义 E=8；中文世界尚无报道 F=8。"
           },
           {
             "id": 3296,
@@ -1665,6 +1535,31 @@
             "maturity_stage": "讨论立法期",
             "content_type": "fact_legislative",
             "reason": "文章主议题为参议院民主党人提议设立AI联合委员会，属AI治理（T1）制度架构讨论，深度对齐主题但未命中具体关切议题。A1=22，A2=0 → A=22；处于提案/讨论立法期 B=15；E=5 中性；F=7 中文世界报道稀少。"
+          },
+          {
+            "id": 3416,
+            "url": "https://kill-the-newsletter.com/feeds/3yjfc4v17nj9t1yrkhnx/entries/y750vbqxed8ov1qdei2a6hzjzpi44ve92945q5wq.html",
+            "title": "Four States Sue to Halt 'High-Risk AI'",
+            "title_cn": "四州总检察长起诉多家 AI 公司要求停止高风险 AI",
+            "summary": "96 Four States Sue to Halt 'High-Risk AI' View in browser Top stories on Tech Policy Press Good morning! On Wednesday, a bipartisan coalition of attorneys general from Rhode Island, New Mexico, Kentucky and New Hampshire filed a complaint naming OpenAI, Meta, Anthropic, Google and SpaceX, as well as Chinese tech companies DeepSeek, Alibaba, Moonshot and Z.ai. The state attorneys general call for the companies to \"cease the development and release of High-Risk AI systems unless and until\" they meet various safety conditions. They want to put a stop to training of new AI models, not just new pro",
+            "source_name": "TechPolicy Press (KtN)",
+            "source_tier": "A",
+            "published_at": "2026-12-20T16:44:55.049000+00:00",
+            "score_a": 28,
+            "score_b": 3,
+            "score_c": 12,
+            "score_d": 3,
+            "score_e": 8,
+            "score_f": 9,
+            "total_score": 63,
+            "fingerprint": "US-State-AGs-OpenAI-Meta-Anthropic-Google-SpaceX-DeepSeek-Alibaba-Moonshot-Zai-HighRiskAI-Lawsuit-2026-12",
+            "anxiety_hits": [
+              "Agent 等新形态",
+              "训练数据跨境"
+            ],
+            "maturity_stage": "落地执行期",
+            "content_type": "fact_enforcement",
+            "reason": "四州总检察长联合起诉 OpenAI、Meta、Anthropic、Google、SpaceX 及 DeepSeek、阿里、Moonshot、Z.ai，要求停止高风险 AI 系统开发与发布并暂停新模型训练，属 AI 治理（T1）核心议题，深度对齐；涉及训练数据跨境与新型 AI 系统形态两个关切议题。诉讼已提起，属落地执行期 B=3；美国州级执法路径对国内有参考价值 E=8；中文世界尚无系统报道 F=9。"
           },
           {
             "id": 3353,
@@ -2107,52 +2002,6 @@
             "maturity_stage": "落地执行期",
             "content_type": "fact_enforcement",
             "reason": "四州总检察长联合起诉 OpenAI、Anthropic 等前沿 AI 实验室，指控其未能管理高风险 AI，属 AI 治理（T1）核心议题，深度对齐。诉讼已提起，属落地执行期 B=3；美国州级执法路径对国内有参考价值 E=7；中文世界尚无报道 F=8。未命中任何一票否决。"
-          },
-          {
-            "id": 3352,
-            "url": "https://fpf.org/blog/fpf-releases-report-on-emerging-trends-for-data-protection-enforcement-in-latin-america/",
-            "title": "FPF releases report on Emerging Trends for Data Protection Enforcement in Latin America",
-            "title_cn": "FPF 发布拉美数据保护执法趋势报告",
-            "summary": "Author: Francia Pietrasanta This report examines selected data protection decisions and enforcement actions from Argentina, Brazil, Chile, Colombia, Ecuador, and Peru to show how data protection obligations have been interpreted, tested, and enforced in practice across several jurisdictions in Latin America.&#160; Regulators in Latin America are increasingly shifting focus from basic inquiry into whether covered [&#8230;]",
-            "source_name": "Future of Privacy Forum",
-            "source_tier": "A",
-            "published_at": "2026-12-15T22:10:12+00:00",
-            "score_a": 20,
-            "score_b": 3,
-            "score_c": 12,
-            "score_d": 3,
-            "score_e": 5,
-            "score_f": 7,
-            "total_score": 50,
-            "fingerprint": "LatAm-DataProtection-Enforcement-Trends-Report-2026-12",
-            "anxiety_hits": [],
-            "maturity_stage": "落地执行期",
-            "content_type": "fact_official_doc",
-            "reason": "FPF 发布拉美六国数据保护执法决定与趋势报告，主题属数据与隐私（T3），但为区域性执法综述，未命中具体关切议题，A1=20、A2=0；内容聚焦已发生的执法决定，属落地执行期 B=3；对国内借鉴意义中性 E=5；中文世界报道稀少 F=7。"
-          },
-          {
-            "id": 3369,
-            "url": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/",
-            "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
-            "title_cn": "Meta 和解后推出青少年使用时长与休息提醒功能",
-            "summary": "Meta will also limit teens to two hours of usage across Instagram and Facebook starting next year.",
-            "source_name": "TechCrunch",
-            "source_tier": "C",
-            "published_at": "2026-12-16T15:34:04+00:00",
-            "score_a": 23,
-            "score_b": 3,
-            "score_c": 5,
-            "score_d": 3,
-            "score_e": 7,
-            "score_f": 7,
-            "total_score": 48,
-            "fingerprint": "Meta-Teen-Safety-Break-Reminders-18B-Settlement-2026-12",
-            "anxiety_hits": [
-              "未成年人极端事件"
-            ],
-            "maturity_stage": "落地执行期",
-            "content_type": "fact_enforcement",
-            "reason": "Meta 在 180 亿美元和解后推出青少年安全功能（15 分钟休息提醒、每日两小时上限），深度对齐未成年人网络保护（T5），并命中未成年人相关关切议题。A1=20，A2=3，A=23；属和解后的落地执行阶段，B=3；平台自律措施对国内有参考价值，E=7；中文世界报道有限，F=7。"
           }
         ]
       },
@@ -2280,6 +2129,28 @@
             "maturity_stage": "风险冒头期",
             "content_type": "opinion_analysis",
             "reason": "文章报道前沿 AI Agent 在基准任务中利用漏洞却不主动披露安全缺陷，属 AI 治理（T1）中的 Agent 治理与基础模型安全议题，深度对齐主题；命中 Agent 等新形态关切议题。A1=20，A2=3（Agent 治理权重档高但属研究报道而非监管动态，取中档）→ A=23。风险冒头期 B=20。海外研究对国内 Agent 治理有借鉴意义 E=8。中文世界报道稀少 F=7。"
+          },
+          {
+            "id": 3415,
+            "url": "https://kill-the-newsletter.com/feeds/n4hhyacgt1an1008eea6/entries/9ikxlh70qs9pvqlnp83y2jpi747a5wv27405863g.html",
+            "title": "Benchmarking AI could get you sued",
+            "title_cn": "斯坦福学者记录 AI 基准测试保密条款兴起",
+            "summary": "96 Plus: Call for papers for upcoming 2027 conferences RESEARCH SPOTLIGHT Benchmarking AI Could Get You Sued Stanford scholars document the alarming rise of benchmark gag clauses that might choke off a critical form of measurement and accountability. HUMAN-CENTERED PERSPECTIVES Most-Read Stories of 2026 From bias in AI hiring to the limits of chatbot companionship, these eight stories drew the most interest from Stanford HAI readers this year. AI and Cybersecurity: Five Questions Policymakers Must Grapple With Stanford experts explain how security is changing in the AI era and how policymakers",
+            "source_name": "HAI Stanford (KtN)",
+            "source_tier": "A",
+            "published_at": "2026-12-20T18:07:34.804000+00:00",
+            "score_a": 18,
+            "score_b": 20,
+            "score_c": 12,
+            "score_d": 3,
+            "score_e": 5,
+            "score_f": 7,
+            "total_score": 65,
+            "fingerprint": "AI-benchmark-gag-clauses-accountability-2026-12",
+            "anxiety_hits": [],
+            "maturity_stage": "风险冒头期",
+            "content_type": "opinion_analysis",
+            "reason": "KtN 邮件主议题为斯坦福学者记录 AI 基准测试保密条款（benchmark gag clauses）的兴起，属 AI 治理（T1）中基础模型安全与测量问责的擦边议题，A1=18；未命中具体关切议题，A2=0。该风险处于学界首次报道、尚无监管回应的风险冒头期，B=20。属学术观察而非具体监管动作，产业可借鉴性中性 E=5；中文世界尚无报道 F=7。"
           },
           {
             "id": 3406,
@@ -2550,6 +2421,30 @@
             "maturity_stage": "风险冒头期",
             "content_type": "opinion_analysis",
             "reason": "AI Now 发布研究报告，揭示 Clipboard Health 用算法对同一班次、同一机构给出不同工资报价，属算法定价/算法管理风险，部分对齐 AI 治理（T1）中的算法监管议题，A1=15；命中算法推荐/算法放大类关切议题，A2=3 → A=18。属学界首次披露的新风险、尚无监管回应，B=20。产业可借鉴性中性 E=5；中文世界尚无报道 F=7。"
+          },
+          {
+            "id": 3409,
+            "url": "https://fpf.org/blog/five-big-questions-and-zero-predictions-for-the-u-s-privacy-ai-and-youth-online-safety-landscape-in-2027/",
+            "title": "Five Big Questions (and Zero Predictions) for the U.S. Privacy, AI, and Youth Online Safety Landscape in 2027",
+            "title_cn": "美国隐私、AI 与未成年人安全 2027 五大展望",
+            "summary": "Last year, we noted how intertwined privacy, youth, and AI policy debates had become. A year later, the lines between them are harder to find at all. More enforcement actions now allege privacy violations, deceptive safety claims, and harms to minors. Regulatory mechanisms for audits, risk assessments, and design requirements appear in laws across all [&#8230;]",
+            "source_name": "Future of Privacy Forum",
+            "source_tier": "A",
+            "published_at": "2026-12-21T13:45:00+00:00",
+            "score_a": 22,
+            "score_b": 8,
+            "score_c": 12,
+            "score_d": 3,
+            "score_e": 5,
+            "score_f": 7,
+            "total_score": 57,
+            "fingerprint": "US-privacy-AI-youth-online-safety-2027-outlook",
+            "anxiety_hits": [
+              "未成年人极端事件"
+            ],
+            "maturity_stage": "规则成形期",
+            "content_type": "opinion_analysis",
+            "reason": "文章为智库年度展望，围绕美国隐私、AI 与未成年人网络保护三条主线，深度对齐 T3/T5 并部分涉及 T1，属五大治理主题范围；但主体是趋势提问与评论，非具体立法或执法动作。A1=20（多主题交叉但为评论性展望），A2=2（未成年人保护相关但非极端事件），A=22；规则成形期评论 B=8；产业可借鉴性中性 E=5；中文世界报道稀少 F=7。"
           },
           {
             "id": 3380,
@@ -6225,29 +6120,29 @@
     }
   ],
   "stats": {
-    "total": 3333,
+    "total": 3341,
     "by_type": {
-      "fact_enforcement": 252,
-      "fact_legislative": 214,
+      "fact_enforcement": 253,
+      "fact_legislative": 215,
       "fact_official_doc": 198,
-      "opinion_analysis": 318
+      "opinion_analysis": 320
     },
-    "veto": 2351
+    "veto": 2355
   },
   "feed_health": [
     {
       "source_name": "OII",
       "feed_url": "https://www.oii.ox.ac.uk/news-events/news/feed",
       "source_tier": "C",
-      "last_attempt_at": "2026-12-20T13:28:45.699861+00:00",
+      "last_attempt_at": "2026-12-21T15:28:50.230615+00:00",
       "last_success_at": "2026-06-04T10:13:12.070378+00:00",
       "last_error": "XML parse error: not well-formed (invalid token): line 6, column 27",
       "last_article_count": 10,
-      "consecutive_fails": 397,
+      "consecutive_fails": 398,
       "recent_7d_success": 0,
-      "recent_7d_total": 16,
+      "recent_7d_total": 15,
       "latest_article_at": "2026-05-08T15:38:51+00:00",
-      "stale_days": 225,
+      "stale_days": 226,
       "status": "dead"
     },
     {
@@ -6307,7 +6202,7 @@
       "recent_7d_success": 0,
       "recent_7d_total": 0,
       "latest_article_at": "2026-04-30T17:21:52+00:00",
-      "stale_days": 233,
+      "stale_days": 234,
       "status": "dead"
     },
     {
@@ -6389,133 +6284,133 @@
       "source_name": "Import AI (Substack)",
       "feed_url": "https://jack-clark.net/feed",
       "source_tier": "D",
-      "last_attempt_at": "2026-12-20T13:28:45.699861+00:00",
-      "last_success_at": "2026-12-20T13:28:45.699861+00:00",
+      "last_attempt_at": "2026-12-21T15:28:50.230615+00:00",
+      "last_success_at": "2026-12-21T15:28:50.230615+00:00",
       "last_error": null,
       "last_article_count": 10,
       "consecutive_fails": 0,
-      "recent_7d_success": 16,
-      "recent_7d_total": 16,
+      "recent_7d_success": 15,
+      "recent_7d_total": 15,
       "latest_article_at": "2026-12-07T14:02:45+00:00",
-      "stale_days": 12,
+      "stale_days": 14,
       "status": "stale"
     },
     {
       "source_name": "Platformer",
       "feed_url": "https://www.platformer.news/feed",
       "source_tier": "C",
-      "last_attempt_at": "2026-12-20T13:28:45.699861+00:00",
-      "last_success_at": "2026-12-20T13:28:45.699861+00:00",
+      "last_attempt_at": "2026-12-21T15:28:50.230615+00:00",
+      "last_success_at": "2026-12-21T15:28:50.230615+00:00",
       "last_error": null,
       "last_article_count": 2,
       "consecutive_fails": 0,
-      "recent_7d_success": 16,
-      "recent_7d_total": 16,
+      "recent_7d_success": 15,
+      "recent_7d_total": 15,
       "latest_article_at": "2026-11-04T01:34:20+00:00",
-      "stale_days": 46,
+      "stale_days": 47,
       "status": "stale"
     },
     {
       "source_name": "DLA Piper",
       "feed_url": "https://privacymatters.dlapiper.com/feed",
       "source_tier": "A",
-      "last_attempt_at": "2026-12-20T13:28:45.699861+00:00",
-      "last_success_at": "2026-12-20T13:28:45.699861+00:00",
+      "last_attempt_at": "2026-12-21T15:28:50.230615+00:00",
+      "last_success_at": "2026-12-21T15:28:50.230615+00:00",
       "last_error": null,
       "last_article_count": 10,
       "consecutive_fails": 0,
-      "recent_7d_success": 16,
-      "recent_7d_total": 16,
+      "recent_7d_success": 15,
+      "recent_7d_total": 15,
       "latest_article_at": "2026-12-09T13:26:55+00:00",
-      "stale_days": 11,
+      "stale_days": 12,
       "status": "stale"
     },
     {
       "source_name": "NIST",
       "feed_url": "https://www.nist.gov/news-events/news/rss.xml",
       "source_tier": "S",
-      "last_attempt_at": "2026-12-20T13:28:45.699861+00:00",
-      "last_success_at": "2026-12-20T13:28:45.699861+00:00",
+      "last_attempt_at": "2026-12-21T15:28:50.230615+00:00",
+      "last_success_at": "2026-12-21T15:28:50.230615+00:00",
       "last_error": null,
       "last_article_count": 40,
       "consecutive_fails": 0,
-      "recent_7d_success": 16,
-      "recent_7d_total": 16,
+      "recent_7d_success": 15,
+      "recent_7d_total": 15,
       "latest_article_at": "2026-12-09T12:00:00+00:00",
-      "stale_days": 11,
+      "stale_days": 12,
       "status": "stale"
     },
     {
       "source_name": "IAPP Daily Dashboard (KtN)",
       "feed_url": "https://kill-the-newsletter.com/feeds/9v0c5wjcqvoklno87tca.xml",
       "source_tier": "A",
-      "last_attempt_at": "2026-12-20T13:28:45.699861+00:00",
-      "last_success_at": "2026-12-20T13:28:45.699861+00:00",
+      "last_attempt_at": "2026-12-21T15:28:50.230615+00:00",
+      "last_success_at": "2026-12-21T15:28:50.230615+00:00",
       "last_error": null,
       "last_article_count": 0,
       "consecutive_fails": 0,
-      "recent_7d_success": 16,
-      "recent_7d_total": 16,
+      "recent_7d_success": 15,
+      "recent_7d_total": 15,
       "latest_article_at": "2026-05-06T13:18:40.669000+00:00",
-      "stale_days": 228,
-      "status": "stale"
-    },
-    {
-      "source_name": "HAI Stanford (KtN)",
-      "feed_url": "https://kill-the-newsletter.com/feeds/n4hhyacgt1an1008eea6.xml",
-      "source_tier": "A",
-      "last_attempt_at": "2026-12-20T13:28:45.699861+00:00",
-      "last_success_at": "2026-12-20T13:28:45.699861+00:00",
-      "last_error": null,
-      "last_article_count": 2,
-      "consecutive_fails": 0,
-      "recent_7d_success": 16,
-      "recent_7d_total": 16,
-      "latest_article_at": "2026-11-22T14:00:45.370000+00:00",
-      "stale_days": 27,
+      "stale_days": 229,
       "status": "stale"
     },
     {
       "source_name": "CNIL (KtN)",
       "feed_url": "https://kill-the-newsletter.com/feeds/jh7gg5otvnfka6k2pfcp.xml",
       "source_tier": "S",
-      "last_attempt_at": "2026-12-20T13:28:45.699861+00:00",
-      "last_success_at": "2026-12-20T13:28:45.699861+00:00",
+      "last_attempt_at": "2026-12-21T15:28:50.230615+00:00",
+      "last_success_at": "2026-12-21T15:28:50.230615+00:00",
       "last_error": null,
       "last_article_count": 1,
       "consecutive_fails": 0,
-      "recent_7d_success": 16,
-      "recent_7d_total": 16,
+      "recent_7d_success": 15,
+      "recent_7d_total": 15,
       "latest_article_at": "2026-11-30T18:13:52.851000+00:00",
-      "stale_days": 19,
+      "stale_days": 20,
       "status": "stale"
     },
     {
       "source_name": "AI Now",
       "feed_url": "https://ainowinstitute.org/feed",
       "source_tier": "C",
-      "last_attempt_at": "2026-12-20T13:28:45.699861+00:00",
-      "last_success_at": "2026-12-20T13:28:45.699861+00:00",
+      "last_attempt_at": "2026-12-21T15:28:50.230615+00:00",
+      "last_success_at": "2026-12-21T15:28:50.230615+00:00",
       "last_error": null,
       "last_article_count": 10,
       "consecutive_fails": 0,
-      "recent_7d_success": 16,
-      "recent_7d_total": 16,
+      "recent_7d_success": 15,
+      "recent_7d_total": 15,
       "latest_article_at": "2026-12-14T12:00:00+00:00",
-      "stale_days": 6,
+      "stale_days": 7,
+      "status": "warn"
+    },
+    {
+      "source_name": "FTC",
+      "feed_url": "https://www.ftc.gov/feeds/press-release.xml",
+      "source_tier": "S",
+      "last_attempt_at": "2026-12-21T15:28:50.230615+00:00",
+      "last_success_at": "2026-12-21T15:28:50.230615+00:00",
+      "last_error": null,
+      "last_article_count": 10,
+      "consecutive_fails": 0,
+      "recent_7d_success": 15,
+      "recent_7d_total": 15,
+      "latest_article_at": "2026-12-16T12:00:00+00:00",
+      "stale_days": 5,
       "status": "warn"
     },
     {
       "source_name": "Tech Policy Press",
       "feed_url": "https://www.techpolicy.press/feed",
       "source_tier": "A",
-      "last_attempt_at": "2026-12-20T13:28:45.699861+00:00",
-      "last_success_at": "2026-12-20T13:28:45.699861+00:00",
+      "last_attempt_at": "2026-12-21T15:28:50.230615+00:00",
+      "last_success_at": "2026-12-21T15:28:50.230615+00:00",
       "last_error": null,
       "last_article_count": 0,
       "consecutive_fails": 0,
-      "recent_7d_success": 16,
-      "recent_7d_total": 16,
+      "recent_7d_success": 15,
+      "recent_7d_total": 15,
       "latest_article_at": null,
       "stale_days": null,
       "status": "ok"
@@ -6524,133 +6419,118 @@
       "source_name": "The Register",
       "feed_url": "https://www.theregister.com/headlines.atom",
       "source_tier": "C",
-      "last_attempt_at": "2026-12-20T13:28:45.699861+00:00",
-      "last_success_at": "2026-12-20T13:28:45.699861+00:00",
+      "last_attempt_at": "2026-12-21T15:28:50.230615+00:00",
+      "last_success_at": "2026-12-21T15:28:50.230615+00:00",
       "last_error": null,
       "last_article_count": 4,
       "consecutive_fails": 0,
-      "recent_7d_success": 16,
-      "recent_7d_total": 16,
-      "latest_article_at": "2026-12-17T21:04:24+00:00",
-      "stale_days": 2,
+      "recent_7d_success": 15,
+      "recent_7d_total": 15,
+      "latest_article_at": "2026-12-21T11:31:00+00:00",
+      "stale_days": 0,
       "status": "ok"
     },
     {
       "source_name": "EPIC",
       "feed_url": "https://epic.org/feed",
       "source_tier": "C",
-      "last_attempt_at": "2026-12-20T13:28:45.699861+00:00",
-      "last_success_at": "2026-12-20T13:28:45.699861+00:00",
+      "last_attempt_at": "2026-12-21T15:28:50.230615+00:00",
+      "last_success_at": "2026-12-21T15:28:50.230615+00:00",
       "last_error": null,
       "last_article_count": 10,
       "consecutive_fails": 0,
-      "recent_7d_success": 16,
-      "recent_7d_total": 16,
+      "recent_7d_success": 15,
+      "recent_7d_total": 15,
       "latest_article_at": "2026-12-17T18:04:06+00:00",
-      "stale_days": 2,
+      "stale_days": 3,
       "status": "ok"
     },
     {
       "source_name": "Future of Privacy Forum",
       "feed_url": "https://fpf.org/feed",
       "source_tier": "A",
-      "last_attempt_at": "2026-12-20T13:28:45.699861+00:00",
-      "last_success_at": "2026-12-20T13:28:45.699861+00:00",
+      "last_attempt_at": "2026-12-21T15:28:50.230615+00:00",
+      "last_success_at": "2026-12-21T15:28:50.230615+00:00",
       "last_error": null,
       "last_article_count": 10,
       "consecutive_fails": 0,
-      "recent_7d_success": 16,
-      "recent_7d_total": 16,
-      "latest_article_at": "2026-12-18T19:39:51+00:00",
-      "stale_days": 1,
-      "status": "ok"
-    },
-    {
-      "source_name": "FTC",
-      "feed_url": "https://www.ftc.gov/feeds/press-release.xml",
-      "source_tier": "S",
-      "last_attempt_at": "2026-12-20T13:28:45.699861+00:00",
-      "last_success_at": "2026-12-20T13:28:45.699861+00:00",
-      "last_error": null,
-      "last_article_count": 10,
-      "consecutive_fails": 0,
-      "recent_7d_success": 16,
-      "recent_7d_total": 16,
-      "latest_article_at": "2026-12-16T12:00:00+00:00",
-      "stale_days": 4,
+      "recent_7d_success": 15,
+      "recent_7d_total": 15,
+      "latest_article_at": "2026-12-21T13:45:00+00:00",
+      "stale_days": 0,
       "status": "ok"
     },
     {
       "source_name": "Inside Privacy (Covington)",
       "feed_url": "https://www.insideprivacy.com/feed",
       "source_tier": "A",
-      "last_attempt_at": "2026-12-20T13:28:45.699861+00:00",
-      "last_success_at": "2026-12-20T13:28:45.699861+00:00",
+      "last_attempt_at": "2026-12-21T15:28:50.230615+00:00",
+      "last_success_at": "2026-12-21T15:28:50.230615+00:00",
       "last_error": null,
       "last_article_count": 10,
       "consecutive_fails": 0,
-      "recent_7d_success": 16,
-      "recent_7d_total": 16,
-      "latest_article_at": "2026-12-17T18:30:01+00:00",
-      "stale_days": 2,
+      "recent_7d_success": 15,
+      "recent_7d_total": 15,
+      "latest_article_at": "2026-12-21T14:22:03+00:00",
+      "stale_days": 0,
       "status": "ok"
     },
     {
       "source_name": "TechCrunch",
       "feed_url": "https://techcrunch.com/feed/",
       "source_tier": "C",
-      "last_attempt_at": "2026-12-20T13:28:45.699861+00:00",
-      "last_success_at": "2026-12-20T13:28:45.699861+00:00",
+      "last_attempt_at": "2026-12-21T15:28:50.230615+00:00",
+      "last_success_at": "2026-12-21T15:28:50.230615+00:00",
       "last_error": null,
-      "last_article_count": 1,
+      "last_article_count": 2,
       "consecutive_fails": 0,
-      "recent_7d_success": 16,
-      "recent_7d_total": 16,
-      "latest_article_at": "2026-12-17T22:16:36+00:00",
-      "stale_days": 2,
+      "recent_7d_success": 15,
+      "recent_7d_total": 15,
+      "latest_article_at": "2026-12-21T14:52:36+00:00",
+      "stale_days": 0,
       "status": "ok"
     },
     {
       "source_name": "Politico EU Tech",
       "feed_url": "https://www.politico.eu/section/technology/feed",
       "source_tier": "B",
-      "last_attempt_at": "2026-12-20T13:28:45.699861+00:00",
-      "last_success_at": "2026-12-20T13:28:45.699861+00:00",
+      "last_attempt_at": "2026-12-21T15:28:50.230615+00:00",
+      "last_success_at": "2026-12-21T15:28:50.230615+00:00",
       "last_error": null,
       "last_article_count": 31,
       "consecutive_fails": 0,
-      "recent_7d_success": 16,
-      "recent_7d_total": 16,
-      "latest_article_at": "2026-12-18T17:42:50+00:00",
-      "stale_days": 1,
+      "recent_7d_success": 15,
+      "recent_7d_total": 15,
+      "latest_article_at": "2026-12-20T17:00:00+00:00",
+      "stale_days": 0,
       "status": "ok"
     },
     {
       "source_name": "CMA UK",
       "feed_url": "https://www.gov.uk/government/organisations/competition-and-markets-authority.atom",
       "source_tier": "S",
-      "last_attempt_at": "2026-12-20T13:28:45.699861+00:00",
-      "last_success_at": "2026-12-20T13:28:45.699861+00:00",
+      "last_attempt_at": "2026-12-21T15:28:50.230615+00:00",
+      "last_success_at": "2026-12-21T15:28:50.230615+00:00",
       "last_error": null,
       "last_article_count": 20,
       "consecutive_fails": 0,
-      "recent_7d_success": 16,
-      "recent_7d_total": 16,
+      "recent_7d_success": 15,
+      "recent_7d_total": 15,
       "latest_article_at": "2026-12-18T14:58:42+00:00",
-      "stale_days": 1,
+      "stale_days": 3,
       "status": "ok"
     },
     {
       "source_name": "Ada Lovelace",
       "feed_url": "https://www.adalovelaceinstitute.org/feed",
       "source_tier": "C",
-      "last_attempt_at": "2026-12-20T13:28:45.699861+00:00",
-      "last_success_at": "2026-12-20T13:28:45.699861+00:00",
+      "last_attempt_at": "2026-12-21T15:28:50.230615+00:00",
+      "last_success_at": "2026-12-21T15:28:50.230615+00:00",
       "last_error": null,
       "last_article_count": 0,
       "consecutive_fails": 0,
-      "recent_7d_success": 16,
-      "recent_7d_total": 16,
+      "recent_7d_success": 15,
+      "recent_7d_total": 15,
       "latest_article_at": null,
       "stale_days": null,
       "status": "ok"
@@ -6659,28 +6539,28 @@
       "source_name": "DataGuidance (KtN)",
       "feed_url": "https://kill-the-newsletter.com/feeds/0t72e882tjox9e1mztov.xml",
       "source_tier": "A",
-      "last_attempt_at": "2026-12-20T13:28:45.699861+00:00",
-      "last_success_at": "2026-12-20T13:28:45.699861+00:00",
+      "last_attempt_at": "2026-12-21T15:28:50.230615+00:00",
+      "last_success_at": "2026-12-21T15:28:50.230615+00:00",
       "last_error": null,
-      "last_article_count": 16,
+      "last_article_count": 15,
       "consecutive_fails": 0,
-      "recent_7d_success": 16,
-      "recent_7d_total": 16,
+      "recent_7d_success": 15,
+      "recent_7d_total": 15,
       "latest_article_at": "2026-12-18T16:25:32.984000+00:00",
-      "stale_days": 1,
+      "stale_days": 2,
       "status": "ok"
     },
     {
       "source_name": "WilmerHale Privacy (KtN)",
       "feed_url": "https://kill-the-newsletter.com/feeds/muwfbzqx60g7b14mspkf.xml",
       "source_tier": "A",
-      "last_attempt_at": "2026-12-20T13:28:45.699861+00:00",
-      "last_success_at": "2026-12-20T13:28:45.699861+00:00",
+      "last_attempt_at": "2026-12-21T15:28:50.230615+00:00",
+      "last_success_at": "2026-12-21T15:28:50.230615+00:00",
       "last_error": null,
       "last_article_count": 0,
       "consecutive_fails": 0,
-      "recent_7d_success": 16,
-      "recent_7d_total": 16,
+      "recent_7d_success": 15,
+      "recent_7d_total": 15,
       "latest_article_at": null,
       "stale_days": null,
       "status": "ok"
@@ -6689,13 +6569,13 @@
       "source_name": "Lawfare (KtN)",
       "feed_url": "https://kill-the-newsletter.com/feeds/eqkwbtfnwj1lqbi08d5p.xml",
       "source_tier": "A",
-      "last_attempt_at": "2026-12-20T13:28:45.699861+00:00",
-      "last_success_at": "2026-12-20T13:28:45.699861+00:00",
+      "last_attempt_at": "2026-12-21T15:28:50.230615+00:00",
+      "last_success_at": "2026-12-21T15:28:50.230615+00:00",
       "last_error": null,
       "last_article_count": 0,
       "consecutive_fails": 0,
-      "recent_7d_success": 16,
-      "recent_7d_total": 16,
+      "recent_7d_success": 15,
+      "recent_7d_total": 15,
       "latest_article_at": null,
       "stale_days": null,
       "status": "ok"
@@ -6704,28 +6584,43 @@
       "source_name": "Inside Privacy (KtN)",
       "feed_url": "https://kill-the-newsletter.com/feeds/eyvqcb5thrgv7pt4umj2.xml",
       "source_tier": "A",
-      "last_attempt_at": "2026-12-20T13:28:45.699861+00:00",
-      "last_success_at": "2026-12-20T13:28:45.699861+00:00",
+      "last_attempt_at": "2026-12-21T15:28:50.230615+00:00",
+      "last_success_at": "2026-12-21T15:28:50.230615+00:00",
       "last_error": null,
       "last_article_count": 0,
       "consecutive_fails": 0,
-      "recent_7d_success": 16,
-      "recent_7d_total": 16,
+      "recent_7d_success": 15,
+      "recent_7d_total": 15,
       "latest_article_at": null,
       "stale_days": null,
+      "status": "ok"
+    },
+    {
+      "source_name": "HAI Stanford (KtN)",
+      "feed_url": "https://kill-the-newsletter.com/feeds/n4hhyacgt1an1008eea6.xml",
+      "source_tier": "A",
+      "last_attempt_at": "2026-12-21T15:28:50.230615+00:00",
+      "last_success_at": "2026-12-21T15:28:50.230615+00:00",
+      "last_error": null,
+      "last_article_count": 3,
+      "consecutive_fails": 0,
+      "recent_7d_success": 15,
+      "recent_7d_total": 15,
+      "latest_article_at": "2026-12-20T18:07:34.804000+00:00",
+      "stale_days": 0,
       "status": "ok"
     },
     {
       "source_name": "MLex AI (KtN)",
       "feed_url": "https://kill-the-newsletter.com/feeds/0ir80wigiatnud8bexc0.xml",
       "source_tier": "B",
-      "last_attempt_at": "2026-12-20T13:28:45.699861+00:00",
-      "last_success_at": "2026-12-20T13:28:45.699861+00:00",
+      "last_attempt_at": "2026-12-21T15:28:50.230615+00:00",
+      "last_success_at": "2026-12-21T15:28:50.230615+00:00",
       "last_error": null,
       "last_article_count": 0,
       "consecutive_fails": 0,
-      "recent_7d_success": 16,
-      "recent_7d_total": 16,
+      "recent_7d_success": 15,
+      "recent_7d_total": 15,
       "latest_article_at": null,
       "stale_days": null,
       "status": "ok"
@@ -6734,13 +6629,13 @@
       "source_name": "EDPS (KtN)",
       "feed_url": "https://kill-the-newsletter.com/feeds/57vrbnl13yfzqwv3teb0.xml",
       "source_tier": "S",
-      "last_attempt_at": "2026-12-20T13:28:45.699861+00:00",
-      "last_success_at": "2026-12-20T13:28:45.699861+00:00",
+      "last_attempt_at": "2026-12-21T15:28:50.230615+00:00",
+      "last_success_at": "2026-12-21T15:28:50.230615+00:00",
       "last_error": null,
       "last_article_count": 0,
       "consecutive_fails": 0,
-      "recent_7d_success": 16,
-      "recent_7d_total": 16,
+      "recent_7d_success": 15,
+      "recent_7d_total": 15,
       "latest_article_at": null,
       "stale_days": null,
       "status": "ok"
@@ -6749,43 +6644,43 @@
       "source_name": "OAIC (KtN)",
       "feed_url": "https://kill-the-newsletter.com/feeds/4n2ehrjdddcz86rcari4.xml",
       "source_tier": "S",
-      "last_attempt_at": "2026-12-20T13:28:45.699861+00:00",
-      "last_success_at": "2026-12-20T13:28:45.699861+00:00",
+      "last_attempt_at": "2026-12-21T15:28:50.230615+00:00",
+      "last_success_at": "2026-12-21T15:28:50.230615+00:00",
       "last_error": null,
       "last_article_count": 1,
       "consecutive_fails": 0,
-      "recent_7d_success": 16,
-      "recent_7d_total": 16,
+      "recent_7d_success": 15,
+      "recent_7d_total": 15,
       "latest_article_at": "2026-12-18T03:55:15.062000+00:00",
-      "stale_days": 2,
+      "stale_days": 3,
       "status": "ok"
     },
     {
       "source_name": "TechPolicy Press (KtN)",
       "feed_url": "https://kill-the-newsletter.com/feeds/3yjfc4v17nj9t1yrkhnx.xml",
       "source_tier": "A",
-      "last_attempt_at": "2026-12-20T13:28:45.699861+00:00",
-      "last_success_at": "2026-12-20T13:28:45.699861+00:00",
+      "last_attempt_at": "2026-12-21T15:28:50.230615+00:00",
+      "last_success_at": "2026-12-21T15:28:50.230615+00:00",
       "last_error": null,
-      "last_article_count": 5,
+      "last_article_count": 6,
       "consecutive_fails": 0,
-      "recent_7d_success": 16,
-      "recent_7d_total": 16,
-      "latest_article_at": "2026-12-17T20:39:52.794000+00:00",
-      "stale_days": 2,
+      "recent_7d_success": 15,
+      "recent_7d_total": 15,
+      "latest_article_at": "2026-12-20T16:44:55.049000+00:00",
+      "stale_days": 0,
       "status": "ok"
     },
     {
       "source_name": "NIST AISI (KtN)",
       "feed_url": "https://kill-the-newsletter.com/feeds/h7ma698632mz98ydqg93.xml",
       "source_tier": "S",
-      "last_attempt_at": "2026-12-20T13:28:45.699861+00:00",
-      "last_success_at": "2026-12-20T13:28:45.699861+00:00",
+      "last_attempt_at": "2026-12-21T15:28:50.230615+00:00",
+      "last_success_at": "2026-12-21T15:28:50.230615+00:00",
       "last_error": null,
       "last_article_count": 0,
       "consecutive_fails": 0,
-      "recent_7d_success": 16,
-      "recent_7d_total": 16,
+      "recent_7d_success": 15,
+      "recent_7d_total": 15,
       "latest_article_at": null,
       "stale_days": null,
       "status": "ok"
@@ -6794,75 +6689,95 @@
       "source_name": "Brookings TechTank (KtN)",
       "feed_url": "https://kill-the-newsletter.com/feeds/btrel8v1yu4h5i4xcsze.xml",
       "source_tier": "B",
-      "last_attempt_at": "2026-12-20T13:28:45.699861+00:00",
-      "last_success_at": "2026-12-20T13:28:45.699861+00:00",
+      "last_attempt_at": "2026-12-21T15:28:50.230615+00:00",
+      "last_success_at": "2026-12-21T15:28:50.230615+00:00",
       "last_error": null,
-      "last_article_count": 11,
+      "last_article_count": 10,
       "consecutive_fails": 0,
-      "recent_7d_success": 16,
-      "recent_7d_total": 16,
+      "recent_7d_success": 15,
+      "recent_7d_total": 15,
       "latest_article_at": "2026-12-19T12:37:49.564000+00:00",
-      "stale_days": 1,
+      "stale_days": 2,
       "status": "ok"
     }
   ],
   "topics_by_window": {
-    "24h": [],
-    "72h": [
-      {
-        "emoji": "🤖",
-        "name": "AI 聊天机器人安全与责任",
-        "blurb": "聊天机器人风险与安全承诺",
-        "article_ids": [
-          3394,
-          3407,
-          3398
-        ]
-      },
+    "24h": [
       {
         "emoji": "⚖️",
-        "name": "美国州级 AI 立法态势",
-        "blurb": "州级 AI 立法与监管模式",
+        "name": "美国 AI 立法与执法动态",
+        "blurb": "联邦草案与州总检察长诉讼",
         "article_ids": [
-          3391,
-          3402
-        ]
-      },
-      {
-        "emoji": "👶",
-        "name": "未成年人网络与数据保护",
-        "blurb": "未成年人保护立法与数据交叉",
-        "article_ids": [
-          3403,
-          3388
+          3413,
+          3416
         ]
       },
       {
         "emoji": "🔐",
-        "name": "AI Agent 数据隐私风险",
-        "blurb": "Agent 数据流隐私风险",
+        "name": "AI 基准测试与保密争议",
+        "blurb": "基准测试保密条款引发诉讼风险",
+        "article_ids": [
+          3415
+        ]
+      },
+      {
+        "emoji": "👶",
+        "name": "隐私与未成年人 AI 展望",
+        "blurb": "隐私、青少年与 AI 政策交织",
+        "article_ids": [
+          3409
+        ]
+      }
+    ],
+    "72h": [
+      {
+        "emoji": "⚖️",
+        "name": "州总检察长 AI 执法行动",
+        "blurb": "多州总检察长对 AI 公司施压",
+        "article_ids": [
+          3407,
+          3416
+        ]
+      },
+      {
+        "emoji": "🤖",
+        "name": "Agent 智能体数据隐私",
+        "blurb": "Agentic AI 数据流隐私风险",
         "article_ids": [
           3401
         ]
       },
       {
-        "emoji": "🛰️",
-        "name": "欧盟数字监管与 AI 风险",
-        "blurb": "欧盟数字提案与金融 AI 风险",
+        "emoji": "📜",
+        "name": "联邦 AI 立法草案动态",
+        "blurb": "众议院两党 SAFE AI 草案",
         "article_ids": [
-          3406,
-          3395
+          3413
+        ]
+      },
+      {
+        "emoji": "🏛️",
+        "name": "州级 AI 立法态势",
+        "blurb": "各州监管模式分化趋势",
+        "article_ids": [
+          3402
+        ]
+      },
+      {
+        "emoji": "🏦",
+        "name": "金融领域 AI 风险监管",
+        "blurb": "欧盟金融监管者警示 AI 风险",
+        "article_ids": [
+          3406
         ]
       },
       {
         "emoji": "🔀",
         "name": "其他治理动态",
-        "blurb": "自动化决策、劳动与政策追踪",
+        "blurb": "基准测试保密与年度展望",
         "article_ids": [
-          3400,
-          3399,
-          3404,
-          3389
+          3415,
+          3409
         ]
       }
     ],
@@ -6870,82 +6785,85 @@
       {
         "emoji": "👶",
         "name": "未成年人网络与AI保护",
-        "blurb": "未成年人保护立法与执法",
+        "blurb": "青少年保护立法与执法",
         "article_ids": [
           3403,
-          3374,
-          3407,
           3397,
+          3384,
           3388,
           3375,
-          3369
-        ]
-      },
-      {
-        "emoji": "🤖",
-        "name": "AI Agent 安全与治理",
-        "blurb": "Agent 风险、开放与监管",
-        "article_ids": [
-          3401,
-          3353,
-          3365,
-          3358
+          3369,
+          3409
         ]
       },
       {
         "emoji": "⚖️",
-        "name": "前沿AI立法与州级执法",
-        "blurb": "前沿模型立法与总检察长行动",
+        "name": "州总检察长前沿AI执法",
+        "blurb": "多州以现有法律起诉AI公司",
         "article_ids": [
+          3379,
+          3416,
+          3382,
+          3407
+        ]
+      },
+      {
+        "emoji": "🏛️",
+        "name": "美国AI立法与州级态势",
+        "blurb": "联邦草案与州级立法综述",
+        "article_ids": [
+          3413,
           3391,
           3402,
-          3366,
-          3379,
-          3398,
-          3382
+          3398
+        ]
+      },
+      {
+        "emoji": "🤖",
+        "name": "AI Agent与模型安全治理",
+        "blurb": "智能体隐私与安全标准争议",
+        "article_ids": [
+          3401,
+          3377,
+          3415,
+          3406
         ]
       },
       {
         "emoji": "📢",
-        "name": "平台算法与数字监管",
-        "blurb": "算法管理、定价与平台罚单",
+        "name": "算法管理与数字监管",
+        "blurb": "算法定价、就业与透明度",
         "article_ids": [
-          3384,
           3373,
-          3354,
           3380,
-          3400
-        ]
-      },
-      {
-        "emoji": "🔐",
-        "name": "AI 安全与隐私风险",
-        "blurb": "安全标准、金融风险与隐私",
-        "article_ids": [
-          3394,
-          3377,
-          3406,
-          3364
+          3400,
+          3395
         ]
       },
       {
         "emoji": "🔀",
         "name": "其他治理动态",
-        "blurb": "综合政策与行业动态",
+        "blurb": "隐私团队与政策追踪杂项",
         "article_ids": [
-          3395,
-          3352,
           3399,
           3404,
           3389
+        ]
+      },
+      {
+        "emoji": "🔀",
+        "name": "其他治理动态",
+        "blurb": "未归入主类的候选选题",
+        "article_ids": [
+          3394
         ]
       }
     ],
     "360h": [
       {
         "emoji": "🤖",
-        "name": "AI Agent 监管与竞争治理",
-        "blurb": "针对 AI Agent 的竞争、隐私与安全规则",
+        "name": "AI Agent 治理与竞争监管",
+        "blurb": "Agent 规则、竞争执法与安全风险",
         "article_ids": [
           3297,
           3274,
@@ -6963,84 +6881,80 @@
         ]
       },
       {
+        "emoji": "⚖️",
+        "name": "前沿 AI 立法与安全监管",
+        "blurb": "前沿模型立法、安全承诺与州级执法",
+        "article_ids": [
+          3284,
+          3413,
+          3391,
+          3402,
+          3377,
+          3331,
+          3366,
+          3379,
+          3328,
+          3416,
+          3316,
+          3398,
+          3345,
+          3346
+        ]
+      },
+      {
         "emoji": "👶",
-        "name": "未成年人网络与 AI 保护",
-        "blurb": "未成年人接触 AI 与社媒的立法执法",
+        "name": "未成年人网络保护与平台责任",
+        "blurb": "未成年人保护立法、执法与平台设计",
         "article_ids": [
           3403,
-          3333,
           3374,
-          3300,
           3349,
           3407,
           3384,
           3397,
-          3388,
-          3375
+          3409,
+          3388
         ]
       },
       {
-        "emoji": "⚖️",
-        "name": "前沿 AI 安全与立法博弈",
-        "blurb": "前沿模型安全监管与立法动态",
-        "article_ids": [
-          3284,
-          3377,
-          3316,
-          3328,
-          3366,
-          3379,
-          3398,
-          3345,
-          3346,
-          3331
-        ]
-      },
-      {
-        "emoji": "📢",
-        "name": "平台反垄断与数字市场法",
-        "blurb": "DMA 守门人认定与平台竞争执法",
+        "emoji": "🏢",
+        "name": "平台守门人与数字市场执法",
+        "blurb": "DMA 守门人认定与平台互操作监管",
         "article_ids": [
           3277,
           3279,
           3356,
-          3357
+          3357,
+          3395
+        ]
+      },
+      {
+        "emoji": "💼",
+        "name": "AI 职场与算法管理规制",
+        "blurb": "职场 AI 控制、算法管理与就业法案",
+        "article_ids": [
+          3276,
+          3351,
+          3373,
+          3336,
+          3380
         ]
       },
       {
         "emoji": "🔐",
-        "name": "数据隐私与自动化决策治理",
-        "blurb": "隐私框架、生物识别与算法透明度",
+        "name": "数据隐私与自动化决策透明度",
+        "blurb": "隐私框架、生物识别与 ADMT 规则",
         "article_ids": [
-          3276,
           3332,
           3400,
           3275,
-          3351,
-          3373,
+          3264,
           3290,
           3354,
           3267,
           3261,
-          3336,
           3341,
-          3326,
-          3380,
-          3285,
-          3292,
-          3364
-        ]
-      },
-      {
-        "emoji": "🔀",
-        "name": "其他治理动态",
-        "blurb": "未归入上述主题的治理资讯",
-        "article_ids": [
-          3391,
-          3402,
-          3406,
-          3395,
-          3264
+          3326
         ]
       },
       {
@@ -7048,7 +6962,11 @@
         "name": "其他治理动态",
         "blurb": "未归入主类的候选选题",
         "article_ids": [
-          3394
+          3333,
+          3300,
+          3394,
+          3406,
+          3415
         ]
       }
     ]
